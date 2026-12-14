@@ -8,7 +8,7 @@
       "name": "llmctl-baseline",
       "source": {
         "source": "local",
-        "path": "./plugins/llmctl-baseline-2026.11.1"
+        "path": "./plugins/llmctl-baseline-2026.12.1"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -44,7 +44,7 @@
       "name": "llmctl-product",
       "source": {
         "source": "local",
-        "path": "./plugins/llmctl-product-2026.9.3"
+        "path": "./plugins/llmctl-product-2026.12.1"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -80,7 +80,7 @@
       "name": "llmctl-workflow",
       "source": {
         "source": "local",
-        "path": "./plugins/llmctl-workflow-2026.10.1"
+        "path": "./plugins/llmctl-workflow-2026.12.1"
       },
       "policy": {
         "installation": "AVAILABLE",

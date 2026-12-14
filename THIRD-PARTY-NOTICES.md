@@ -9,7 +9,7 @@ Plugin bundles here vendor skills authored elsewhere, and adapt content from ups
 
 Each bundle's `apm.lock.yaml` records the upstream `repo_url`, the resolved commit, and a SHA-256 per file, and is the authoritative record of what that bundle actually contains.
 
-## llmctl-baseline-2026.11.1
+## llmctl-baseline-2026.12.1
 
 ### Vendored dependencies
 
@@ -79,7 +79,7 @@ Each file above is a **modification** of its upstream. Where the upstream is Apa
 
 Each file above is a **modification** of its upstream. Where the upstream is Apache-2.0 or CC-BY-SA-4.0, this line is the statement of changes those licences require.
 
-## llmctl-product-2026.9.3
+## llmctl-product-2026.12.1
 
 ### Adapted content
 
@@ -101,7 +101,7 @@ Each file above is a **modification** of its upstream. Where the upstream is Apa
 | --- | --- | --- | --- | --- |
 | `modern-python` | [trailofbits/skills](https://github.com/trailofbits/skills) | CC-BY-SA-4.0 | Trail of Bits | `123037ec8aed` |
 
-## llmctl-workflow-2026.10.1
+## llmctl-workflow-2026.12.1
 
 ### Vendored dependencies
 
@@ -141,6 +141,7 @@ Sources that shaped this work without imposing a condition — an idea, a struct
 | [agent-plugins.org](https://agent-plugins.org/plugin-authors/manifest) | — | not recorded | inspiration-only |
 | [agents.md](https://agents.md/) | — | not recorded | inspiration-only |
 | [agentskills.io](https://agentskills.io/) | Copyright the Agent Skills authors | Apache-2.0 | inspiration-only |
+| [claude.com](https://claude.com/docs/plugins/platform-support) | Anthropic | Proprietary | inspiration-only |
 | [code.claude.com](https://code.claude.com/docs/en/hooks) | Anthropic | Proprietary | inspiration-only |
 | [code.visualstudio.com](https://code.visualstudio.com/docs/agent-customization/hooks) | Microsoft Corporation | Proprietary | inspiration-only |
 | [developers.openai.com](https://developers.openai.com/plugins/build/plugins) | OpenAI | Proprietary | inspiration-only |
@@ -152,11 +153,14 @@ Sources that shaped this work without imposing a condition — an idea, a struct
 | [apljacob/travel-agent](https://github.com/apljacob/travel-agent) | Copyright (c) 2026 Jacob Cassar | CC-BY-NC-4.0 | structural-echo |
 | [arisng/github-copilot-fc](https://github.com/arisng/github-copilot-fc) | arisng | no licence | inspiration-only |
 | [dadav/helm-schema](https://github.com/dadav/helm-schema) | Copyright (c) 2023 dadav | MIT | inspiration-only |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | — | not recorded | inspiration-only |
 | [funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design) | Copyright (c) 2026 ungspirit | MIT | inspiration-only |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | Copyright GitHub, Inc. | MIT | inspiration-only |
+| [github/copilot-cli](https://github.com/github/copilot-cli) | — | not recorded | inspiration-only |
 | [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | Copyright (c) 2014 - 2022 Knut Sveidqvist | MIT | inspiration-only |
 | [microsoft/apm](https://github.com/microsoft/apm) | — | not recorded | inspiration-only |
 | [nager/Nager.Date](https://github.com/nager/Nager.Date) | — | not recorded | inspiration-only |
+| [nicobailon/pi-subagents](https://github.com/nicobailon/pi-subagents) | — | not recorded | inspiration-only |
 | [norwoodj/helm-docs](https://github.com/norwoodj/helm-docs) | norwoodj/helm-docs contributors | GPL-3.0 | inspiration-only |
 | [yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) | yetone/kill-ai-slop contributors | Apache-2.0 | inspiration-only |
 | [guykawasaki.com](https://guykawasaki.com/the_102030_rule/) | Guy Kawasaki, *The 10/20/30 Rule of PowerPoint* | no licence | inspiration-only |
