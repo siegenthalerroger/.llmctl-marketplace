@@ -9,7 +9,7 @@ Plugin bundles here vendor skills authored elsewhere, and adapt content from ups
 
 Each bundle's `apm.lock.yaml` records the upstream `repo_url`, the resolved commit, and a SHA-256 per file, and is the authoritative record of what that bundle actually contains.
 
-## llmctl-baseline-2026.12.6
+## llmctl-baseline-2026.12.7
 
 ### Vendored dependencies
 
@@ -142,11 +142,11 @@ Sources that shaped this work without imposing a condition — an idea, a struct
 | [agents.md](https://agents.md/) | — | not recorded | inspiration-only |
 | [agentskills.io](https://agentskills.io/) | Copyright the Agent Skills authors | Apache-2.0 | inspiration-only |
 | [claude.com](https://claude.com/docs/plugins/platform-support) | Anthropic | Proprietary | inspiration-only |
-| [code.claude.com](https://code.claude.com/docs/en/hooks) | Anthropic | Proprietary | inspiration-only |
+| [code.claude.com](https://code.claude.com/docs/en/plugins/loading) | Anthropic | Proprietary | inspiration-only |
 | [code.visualstudio.com](https://code.visualstudio.com/docs/agent-customization/hooks) | Microsoft Corporation | Proprietary | inspiration-only |
 | [developers.openai.com](https://developers.openai.com/plugins/build/plugins) | OpenAI | Proprietary | inspiration-only |
 | [docs.astral.sh](https://docs.astral.sh/uv/guides/scripts/) | — | not recorded | inspiration-only |
-| [docs.github.com](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-hooks) | GitHub, Inc. | Proprietary | inspiration-only |
+| [docs.github.com](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-plugin-reference) | GitHub, Inc. | Proprietary | inspiration-only |
 | [docs.python.org](https://docs.python.org/3/library/argparse.html) | — | not recorded | inspiration-only |
 | [Myndex/apca-w3](https://github.com/Myndex/apca-w3) | Copyright © 2019-2023 Andrew Somers and/or Myndex™. All Rights Reserved. | W3C-20150513 | inspiration-only |
 | [Vinayak-Shukla-03/anti-ai-slop](https://github.com/Vinayak-Shukla-03/anti-ai-slop) | Copyright (c) 2026 Vinayak Shukla | MIT | inspiration-only |
