@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/mermaid-check.py\" \"${CLAUDE_PLUGIN_ROOT}/skills/authoring-mermaid-diagrams/scripts/check-mermaid.mjs\"",
+            "timeout": 20,
+            "type": "command"
+          }
+        ],
+        "matcher": "Write|Edit|MultiEdit|apply_patch|create|edit|write"
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/always-on-instructions.py\" \"${CLAUDE_PLUGIN_ROOT}/instructions/code-style.instructions.md\" \"${CLAUDE_PLUGIN_ROOT}/instructions/writing-style.instructions.md\" \"${CLAUDE_PLUGIN_ROOT}/instructions/working-style.instructions.md\" \"${CLAUDE_PLUGIN_ROOT}/instructions/documentation.instructions.md\" \"${CLAUDE_PLUGIN_ROOT}/instructions/meta.instructions.md\" \"${CLAUDE_PLUGIN_ROOT}/instructions/troubleshooting.instructions.md\"",
+            "timeout": 10,
+            "type": "command"
+          }
+        ]
+      }
+    ]
+  }
+}
