@@ -198,6 +198,8 @@ For each story, plus accessibility ACs:
 - [ ] Text scales to 200% without breaking layout or losing content
 ```
 
+Once the PRD is updated, tell the user the next step: return to the **Product Manager** agent to review and finalise the PRD.
+
 ---
 
 ## Escalate to Human When

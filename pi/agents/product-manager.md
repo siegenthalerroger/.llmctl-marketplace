@@ -101,6 +101,8 @@ When you have enough to write the PRD skeleton but user flows need more depth, w
 Next step: Engage the **UX Expert** to expand the persona, journey, and story sections using the data above.
 ```
 
+Then tell the user the next step: select the **UX Expert** agent to expand the persona, journey and story sections from the note. It writes into the PRD and sends the user back here to finalise it.
+
 ---
 
 ## Pre-Write Structural Confirmation
