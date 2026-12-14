@@ -1,0 +1,72 @@
+pack:
+  format: claude-plugin
+  target: claude
+  packed_at: '2026-12-14T17:43:50.318021+00:00'
+  bundle_files:
+    .mcp.json: aa1f61e98e478e28662eeeff7915ed73bf3cfa611f17025d3b4602545417bff6
+    instructions/helm.instructions.md: 59abb77c86bf6858d1bce97d2c1659814ca3a481efbe29094b81981d11c00625
+    instructions/tf.instructions.md: 304971eb9e0f55ea5e52ff4c04f4968a041162dc68db4d22b090416d7d90674a
+    plugin.json: 0ed83bdab667c4d0f1d292ee3ef9715269bafc267b77f64ae80ccae905f46cc1
+    skills/helm-charts/SKILL.md: f665bf552276bead333b38457bb537997282a6641d339dfee4b2eef220a961fb
+    skills/helm-templates/SKILL.md: 6f63f9da8952a6e3b1316f9db3fe03e53f5831131967799f2116d55463a075a7
+    skills/helm-values/SKILL.md: d9c19f2382a829e528030891286c0c0013ba6ad0632fdbe7996cbb4badcb1fae
+    skills/helm-values/references/helm-docs-comments.md: 7b09e6ec85f3b2f1340c3e89566e1ed0d96e7ed2f8c6f8cdfd8bf28e96bb9138
+    skills/helm-values/references/helm-schema-annotations.md: d2a9f6b818b9f64490ada9e8f82de89e17bb3e06abd188c43256481a17d5213e
+    skills/k8s-standards/SKILL.md: 686ad1324349162822127cd95fc7d699bc555e6f9acb77c43f5add84f58e6d2d
+    skills/terraform-skill/LICENSE: a53c0d83ddc48483ed6d7946b27a5e5430f1cb247320ad33e00016e7bebe2437
+    skills/terraform-skill/SKILL.md: 70c0038375d3738b4ecfca1016add39ef48a206cbed653c9a1cb336026a5e384
+    skills/terraform-skill/references/ci-cd-workflows.md: 3ebb9a1d1e88c1f321381a0c179b9f9701e5dc0376bd6fac889feac4dd2de6c4
+    skills/terraform-skill/references/code-intelligence-lsp.md: ee5f167d265948960f37dddb393e8473f67090e68e1f2be612db9d1c02e7434e
+    skills/terraform-skill/references/code-patterns.md: 791e4cb2ed1097fd0b7ddfec94da5440a2ea79bc521c36c6f2fc7e54a14eb1a1
+    skills/terraform-skill/references/module-patterns.md: 1d98ddc72dca8be36e12ee669c2ba605d255fc5f67ad42e0ee23314e7fe05a3d
+    skills/terraform-skill/references/quick-reference.md: 07fefaa3d3f84ef53129dc61a081415291d396666d9a613b0a9820e92ca1dd8e
+    skills/terraform-skill/references/security-compliance.md: 9db93c0a08001ec759b380855afd9378a9b6f452c0f875415c7509888038a2b8
+    skills/terraform-skill/references/state-management.md: 9912a56d21df2ddc12f9dbda6fa8f9712c16d85e7030991f3011971f999ecc64
+    skills/terraform-skill/references/testing-frameworks.md: a35483a965a649603065882498587c62a2badc373a05d6e6620b19eb8dcb425f
+    skills/tf-standards/SKILL.md: 8635bc057416b79aaac7446028fae02ab9722fab8bfebf5d4a8bcd0300073dd4
+    skills/tf-standards/references/opentofu-patterns.md: c03102a38215cf4a9d73f6abaa8229a324cb60e5041878eafbff6b37c2b2ef58
+    skills/tf-standards/references/organization.md: b2d6e1231a09999bb5cfb8a024b5f3ae3a4c0d6b578814dab0d2e15077cbf004
+    skills/tf-standards/references/provider-config.md: 94a641ac0664c5ba81d39d24e78f04897fc47c9144e4d1006807a69cb47b3919
+    skills/tf-standards/references/restful-provider.md: d5bdfbf9df191c4acf604607ce732737a51cb3bf3a1819ab69c32df6fe21e8c4
+    skills/tf-standards/references/variables.md: b4a4098a2f998cbb4be211b2643724eb2b8e0446d4b9841e362e29735a3faa4c
+  renderings: {}
+lockfile_version: '4'
+apm_version: 0.40.3
+dependencies:
+- repo_url: antonbabenko/terraform-skill
+  name: terraform-skill
+  host: github.com
+  resolved_commit: 0a3a4a66e99001347d36a41e10260a825be3ab62
+  resolved_ref: 0a3a4a66e99001347d36a41e10260a825be3ab62
+  version: unknown
+  virtual_path: skills/terraform-skill
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .claude/skills/terraform-skill
+  - .claude/skills/terraform-skill/LICENSE
+  - .claude/skills/terraform-skill/SKILL.md
+  - .claude/skills/terraform-skill/references/ci-cd-workflows.md
+  - .claude/skills/terraform-skill/references/code-intelligence-lsp.md
+  - .claude/skills/terraform-skill/references/code-patterns.md
+  - .claude/skills/terraform-skill/references/module-patterns.md
+  - .claude/skills/terraform-skill/references/quick-reference.md
+  - .claude/skills/terraform-skill/references/security-compliance.md
+  - .claude/skills/terraform-skill/references/state-management.md
+  - .claude/skills/terraform-skill/references/testing-frameworks.md
+  deployed_file_hashes:
+    .claude/skills/terraform-skill/LICENSE: sha256:a53c0d83ddc48483ed6d7946b27a5e5430f1cb247320ad33e00016e7bebe2437
+    .claude/skills/terraform-skill/SKILL.md: sha256:70c0038375d3738b4ecfca1016add39ef48a206cbed653c9a1cb336026a5e384
+    .claude/skills/terraform-skill/references/ci-cd-workflows.md: sha256:3ebb9a1d1e88c1f321381a0c179b9f9701e5dc0376bd6fac889feac4dd2de6c4
+    .claude/skills/terraform-skill/references/code-intelligence-lsp.md: sha256:ee5f167d265948960f37dddb393e8473f67090e68e1f2be612db9d1c02e7434e
+    .claude/skills/terraform-skill/references/code-patterns.md: sha256:791e4cb2ed1097fd0b7ddfec94da5440a2ea79bc521c36c6f2fc7e54a14eb1a1
+    .claude/skills/terraform-skill/references/module-patterns.md: sha256:1d98ddc72dca8be36e12ee669c2ba605d255fc5f67ad42e0ee23314e7fe05a3d
+    .claude/skills/terraform-skill/references/quick-reference.md: sha256:07fefaa3d3f84ef53129dc61a081415291d396666d9a613b0a9820e92ca1dd8e
+    .claude/skills/terraform-skill/references/security-compliance.md: sha256:9db93c0a08001ec759b380855afd9378a9b6f452c0f875415c7509888038a2b8
+    .claude/skills/terraform-skill/references/state-management.md: sha256:9912a56d21df2ddc12f9dbda6fa8f9712c16d85e7030991f3011971f999ecc64
+    .claude/skills/terraform-skill/references/testing-frameworks.md: sha256:a35483a965a649603065882498587c62a2badc373a05d6e6620b19eb8dcb425f
+  content_hash: sha256:4aaa784ef50e41d39e4728024fea882cbd96499964f9d6097fa55890d4ef1aa6
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:a53c0d83ddc48483ed6d7946b27a5e5430f1cb247320ad33e00016e7bebe2437

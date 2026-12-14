@@ -1,0 +1,39 @@
+pack:
+  format: claude-plugin
+  target: claude
+  packed_at: '2026-12-14T17:43:47.263063+00:00'
+  bundle_files:
+    plugin.json: 65445605f4a2bf75c6e8693ac416db0e02fc946c6d08e55a22faf980b7cd0ef3
+    skills/colour/SKILL.md: 5ea694916c67bd34379758734a5bdfb980e31895eafb3cdff993cf723d49f26a
+    skills/colour/references/data-encoding.md: 9578d597c11319166cd5e5ed31675bdbd9839b16a7f1e96279cf33c88977fd0a
+    skills/colour/references/implementation.md: 6934ca5474b12d0b0722c562f8c6be1ac7148c0a3aceed4fe231219d6936f767
+    skills/colour/scripts/check-contrast.py: 0675294fa0506afc07eb971d6dbbbac955ed90803c25ffef142542c244a80784
+    skills/dataviz/SKILL.md: 1f19edc64ef815c00e0b0ae58d513acee20f4d7b1736702a61afbb23a6513eab
+    skills/dataviz/references/chart-rules.md: ef9484ca447b0f2c122cc29d21972e374da9cac5273da1c411b88ad5e18a5ff4
+    skills/dataviz/references/editorial-dataviz.md: 3f51bce72a3fb875168c18b04bf7945b135291cfae1403ea0d21f511f770f6a2
+    skills/dataviz/references/tufte-principles.md: 08397bef8b82594eee5401107df5e7b5e06ce05a4f3192ba677ecb874f056868
+    skills/design-direction/SKILL.md: ee8f56093344d157bddadf7e65fc7d76ca3c8c796aacf5515a76fc14c74f642d
+    skills/design-direction/references/ai-tells.md: 38b60016d9e46a0be44de88a4a3fd3a897776c1b665687583c1079d820450357
+    skills/identity/SKILL.md: 89e3097bc79e33d8e75b2161b6e133aebc9b52b732acd9ccdf384625c1aedb76
+    skills/identity/references/anti-patterns.md: 1a5c6fc107c107a78b5707874fc420623af14b846fe9e3a68da0ec3962e9ea51
+    skills/identity/references/color-systems.md: 11989802aedd62440027dccebd0fc526f5bbe4eb196fc5dd938b36e58de944b2
+    skills/identity/references/evaluation-framework.md: 3811aae6b4e4d0bd4e3bcf5b5b1f4942f8340036012ed739b53bd95105b32378
+    skills/identity/references/masters-philosophy.md: e004d3b3cf4aec6d7ce4e40166bb7a5f4bdf6c47228235df81962f53d4dca149
+    skills/identity/references/systems-thinking.md: 92d3d2b9467e4c81a81a3e713b56fbdc5929a8d79ff1eb36f9d04f8f596382ec
+    skills/layout/SKILL.md: 70e60e013cc49955ee34454b57eb2f8291b4e8b95d3d0a81e08ffaed50f7f356
+    skills/layout/references/anti-patterns.md: 98fb62a3c74e01f0f65cb789831aa0c4f162f2aea6f21684683aed621931a3c7
+    skills/layout/references/context-questionnaire.md: c4168d2c05c816b8927e351c82b36d864a61b6a2d3b27058f6134a225e194c2a
+    skills/layout/references/digital-editorial.md: e25fd4c367f4cb9c2bbfcb0b9c3007b582540c2e6194dea5d635948a533bec78
+    skills/layout/references/editorial-design.md: ba14262a366088cfa77d3d79c99c00a75837d1b1636433460555a1d2649d8e48
+    skills/layout/references/grid-systems.md: 6a8a6dfd929f8a0464f3274b9b3120f9a7bedeb23fa24d7a531438968dca22ff
+    skills/presentation/SKILL.md: 339fdfffc5cb100f073908fd5376a1ed390f93cd0a9fce42f394f8be94412d70
+    skills/presentation/references/structures.md: 8b55784330928d1d0d8476a704a34a5c8ed2072937e16d08611f0ae4e086c810
+    skills/typography/SKILL.md: f97bed669c6e775d009ecfce43352de21247eaae32c3a69799b759c9f376d64b
+    skills/typography/references/craft-details.md: 6160e15a5263b0eb8287fd1d4c6a533c8b7751de1561f958c71a8a94f434fb84
+    skills/typography/references/type-scale.md: e9f13479706b8db5e8accade7d42a48d1c367ae806bf8ee76fd414ff28dca225
+    skills/typography/references/web-typography.md: 4457440d1d40aad905662c464411f3a30e6e20caece1c60e62a5e639d8ac3104
+    skills/typography/scripts/check-type.py: 2e17ca142595b4b354e5d4716b93d3ba3244acc19781b61d8e29cdc00d722617
+  renderings: {}
+lockfile_version: '1'
+apm_version: 0.40.3
+dependencies: []

@@ -1,0 +1,44 @@
+{
+  "name": "llmctl-baseline",
+  "version": "2026.12.5",
+  "description": "Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.",
+  "author": {
+    "name": "siegenthalerroger",
+    "url": "https://github.com/siegenthalerroger"
+  },
+  "license": "Apache-2.0 AND CC-BY-SA-4.0 AND MIT",
+  "homepage": "https://github.com/siegenthalerroger/.llmctl-marketplace",
+  "repository": "https://github.com/siegenthalerroger/.llmctl",
+  "keywords": [
+    "behaviour",
+    "output",
+    "skills",
+    "hooks",
+    "connectors",
+    "mcp",
+    "research",
+    "troubleshooting",
+    "planning",
+    "diagrams"
+  ],
+  "hooks": "./hooks.json",
+  "displayName": "llmctl Baseline",
+  "userConfig": {
+    "context7_api_key": {
+      "type": "string",
+      "title": "CONTEXT7_API_KEY",
+      "description": "Sent to the context7 MCP server (headers). Leave empty to use the server without it.",
+      "sensitive": true,
+      "default": ""
+    }
+  },
+  "mcpServers": {
+    "context7": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp",
+      "headers": {
+        "CONTEXT7_API_KEY": "${user_config.context7_api_key}"
+      }
+    }
+  }
+}

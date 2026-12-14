@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "llmctl-design",
+  "version": "2026.12.2",
+  "description": "Collaborative design work; direction-setting, colour, typography and presentation skills, plus layout, identity and data-visualisation practice.",
+  "author": {
+    "name": "siegenthalerroger",
+    "url": "https://github.com/siegenthalerroger"
+  },
+  "homepage": "https://github.com/siegenthalerroger/.llmctl-marketplace",
+  "repository": "https://github.com/siegenthalerroger/.llmctl",
+  "license": "CC-BY-SA-4.0 AND MIT",
+  "keywords": [
+    "skills",
+    "design",
+    "colour",
+    "typography",
+    "layout",
+    "data-visualisation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "llmctl Design",
+        "shortDescription": "Collaborative design work; direction-setting, colour, typography and presentation skills, plus layout, identity and data-visualisation practice.",
+        "longDescription": "Collaborative design work; direction-setting, colour, typography and presentation skills, plus layout, identity and data-visualisation practice.",
+        "developerName": "siegenthalerroger",
+        "category": "Design",
+        "capabilities": [
+          "Skills"
+        ],
+        "websiteURL": "https://github.com/siegenthalerroger/.llmctl-marketplace"
+      }
+    }
+  }
+}

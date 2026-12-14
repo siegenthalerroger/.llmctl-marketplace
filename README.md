@@ -29,6 +29,8 @@ Start with [Before you start](#before-you-start), then choose your setup:
 
 `baseline` is the general starting point. Add `workflow` for code work, and the domain plugins where they fit.
 
+`llmctl-travel` requires `llmctl-baseline`, whose research skill and agent it hands work to. Claude Code installs it with `llmctl-travel`, at the same scope (so a user-scope `llmctl-baseline` gets a second, project-scope entry when you install `llmctl-travel` for one project), and refuses to disable it while `llmctl-travel` needs it. It does let you uninstall it with a warning, after which `llmctl-travel` stops loading; run `claude plugin install llmctl-travel@llmctl-marketplace` again to restore `llmctl-baseline`. Pi installs every plugin. Everywhere else, including Claude Desktop and claude.ai, install `llmctl-baseline` yourself. Other plugins mention skills or agents from plugins they do not require only where they say what to do without them.
+
 Each plugin carries a calendar version, `YYYY.M.N` — the year, the month, and which release of that package it was within the month. The catalogue in [apm.yml](apm.yml) lists what is published.
 
 ## Before you start
@@ -103,6 +105,8 @@ codex plugin list
 
 Start a new Codex session after installation. Within a session, `/plugins` opens the plugin browser.
 
+`llmctl-baseline` adds its [always-on instructions](#always-on-instructions) with a session-start hook, and Codex runs a plugin's hook only after you approve it. Open `/hooks`, choose **Session start**, select the `llmctl-baseline` hook marked *new* and trust it, then start a new session. Codex asks again whenever the plugin's files change, including after every update, and marks the hook *modified*; until you approve it, the hook does not run and nothing else changes.
+
 ### Claude Code
 
 Install [Claude Code](https://code.claude.com/docs/en/setup), then run:
@@ -120,6 +124,14 @@ If you already have a Claude Code conversation open, use these commands there in
 ```
 
 Start a new session after installation. Use `/plugin` to browse and manage plugins. Claude Code does not update plugins from this marketplace on its own: turn on auto-update for it in `/plugin`, or run `claude plugin marketplace update llmctl-marketplace` followed by `claude plugin update PLUGIN_NAME@llmctl-marketplace`.
+
+`llmctl-baseline` includes the Context7 documentation server, which works without an API key at a lower rate limit. To use your [Context7 key](https://context7.com/dashboard), run `/plugin configure llmctl-baseline@llmctl-marketplace` in a session, or in your shell:
+
+```sh
+echo '{"context7_api_key": "YOUR_KEY"}' | claude plugin configure llmctl-baseline@llmctl-marketplace --values-stdin
+```
+
+Claude Code keeps the key in its credential store. Start a new session afterwards. In other assistants the plugin's Context7 server runs without a key; to use one there, add the server yourself with your key in a `CONTEXT7_API_KEY` header.
 
 For Claude Code on the web, add the plugins to your claude.ai account at [claude.ai/customize/plugins](https://claude.ai/customize/plugins) instead. Cloud sessions load none of the plugins installed on your computer, and do not pick up marketplaces a repository lists in its settings.
 
@@ -185,7 +197,7 @@ For Pi, `--target pi` installs one plugin's skills, commands and MCP servers fro
 
 ## What to expect
 
-Skills and commands are the main content to expect from these bundles everywhere. What else loads depends on the assistant:
+Skills and commands are the main content to expect from these bundles everywhere. A command such as `reflect` or `plan-trip` is a slash command in Claude Code and Pi and a skill you invoke by name elsewhere: in Codex mention it with its full name, such as `$llmctl-baseline:reflect`, in GitHub Copilot type `/` and its name. The assistant does not start it on its own. What else loads depends on the assistant:
 
 | Assistant | Agents | Model and effort per agent | Tool limits per agent |
 | --- | --- | --- | --- |
@@ -223,7 +235,7 @@ They run in Claude Code and need `python3` on your PATH (`mermaid-check` also ne
 
 ## Always-on instructions
 
-`llmctl-baseline` carries always-on instructions: its writing and working style. No plugin host loads instruction files from a plugin, so the plugin adds them to each session with a session-start hook instead. Claude Code runs that hook. GitHub Copilot CLI and Codex have not been checked yet, and Claude on the web, desktop chat and mobile, ChatGPT and Copilot Chat on github.com run no plugin hooks. Where the hook does not run, copy the plugin's section from [ALWAYS_ON_INSTRUCTIONS.md](ALWAYS_ON_INSTRUCTIONS.md) into your personal settings:
+`llmctl-baseline` carries always-on instructions: its writing and working style. No plugin host loads instruction files from a plugin, so the plugin adds them to each session with a session-start hook instead, together with a short index of its file-specific conventions (documentation and agent-guidance files). The file-specific conventions of `llmctl-python` and `llmctl-ops` are not added this way; their skills load when the assistant judges them relevant. Claude Code runs that hook. Codex runs it once you have trusted it in `/hooks` ([Codex CLI](#codex-cli)). GitHub Copilot CLI has not been checked yet, and Claude on the web, desktop chat and mobile, ChatGPT and Copilot Chat on github.com run no plugin hooks. Where the hook does not run, copy the plugin's section from [ALWAYS_ON_INSTRUCTIONS.md](ALWAYS_ON_INSTRUCTIONS.md) into your personal settings:
 
 | Where you work | Paste into |
 | --- | --- |
