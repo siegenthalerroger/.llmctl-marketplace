@@ -8,7 +8,7 @@
       "name": "llmctl-baseline",
       "source": {
         "source": "local",
-        "path": "./plugins/llmctl-baseline-2026.12.3"
+        "path": "./plugins/llmctl-baseline-2026.12.4"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -56,7 +56,7 @@
       "name": "llmctl-python",
       "source": {
         "source": "local",
-        "path": "./plugins/llmctl-python-2026.12.1"
+        "path": "./plugins/llmctl-python-2026.12.2"
       },
       "policy": {
         "installation": "AVAILABLE",

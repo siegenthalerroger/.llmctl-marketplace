@@ -208,6 +208,19 @@ Explore has no shell or search tool there, so it can only read files it is point
 
 **Codex.** ³ Codex plugins cannot carry agents yet. Each plugin with agents includes them as Codex role files: copy one from `plugins/<plugin>-<version>/com.openai/agents/<agent>.toml` in this repository into your project's `.codex/agents/`. Codex runs the agent with your session's permissions.
 
+## Edit checks
+
+Two plugins run a small check after the assistant edits a file. They stay silent unless they find something.
+
+| Plugin | Check | What it does |
+| --- | --- | --- |
+| `llmctl-baseline` | `mermaid-check` | After a Markdown edit, reports errors in its Mermaid diagrams |
+| `llmctl-python` | `ruff-format` | After a Python edit, formats the file with ruff if your project uses ruff and has it installed |
+
+To switch a check off, set `LLMCTL_HOOKS_OFF` to its name before starting the assistant, for example `LLMCTL_HOOKS_OFF=ruff-format`. Separate several names with commas, or use `all`.
+
+They run in Claude Code and need `python3` on your PATH (`mermaid-check` also needs Node.js). Codex does not run plugin hooks from these bundles yet, GitHub Copilot CLI has not been seen running them, and Pi support is in progress.
+
 ## Always-on instructions
 
 `llmctl-baseline` carries always-on instructions: its writing and working style. No plugin host loads instruction files from a plugin, so the plugin adds them to each session with a session-start hook instead. Claude Code runs that hook. GitHub Copilot CLI and Codex have not been checked yet, and Claude on the web, desktop chat and mobile, ChatGPT and Copilot Chat on github.com run no plugin hooks. Where the hook does not run, copy the plugin's section from [ALWAYS_ON_INSTRUCTIONS.md](ALWAYS_ON_INSTRUCTIONS.md) into your personal settings:

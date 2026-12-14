@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "llmctl-baseline",
+  "version": "2026.12.4",
+  "description": "Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.",
+  "author": {
+    "name": "siegenthalerroger",
+    "url": "https://github.com/siegenthalerroger"
+  },
+  "homepage": "https://github.com/siegenthalerroger/.llmctl-marketplace",
+  "repository": "https://github.com/siegenthalerroger/.llmctl",
+  "license": "Apache-2.0 AND CC-BY-SA-4.0 AND MIT",
+  "keywords": [
+    "behaviour",
+    "output",
+    "skills",
+    "hooks",
+    "connectors",
+    "mcp",
+    "research",
+    "troubleshooting",
+    "planning",
+    "diagrams"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "llmctl Baseline",
+        "shortDescription": "Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.",
+        "longDescription": "Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.",
+        "developerName": "siegenthalerroger",
+        "category": "Productivity",
+        "capabilities": [
+          "Skills",
+          "MCP"
+        ],
+        "websiteURL": "https://github.com/siegenthalerroger/.llmctl-marketplace"
+      }
+    }
+  }
+}
