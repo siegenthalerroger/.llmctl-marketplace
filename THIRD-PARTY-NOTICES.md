@@ -9,7 +9,7 @@ Plugin bundles here vendor skills authored elsewhere, and adapt content from ups
 
 Each bundle's `apm.lock.yaml` records the upstream `repo_url`, the resolved commit, and a SHA-256 per file, and is the authoritative record of what that bundle actually contains.
 
-## llmctl-baseline-2026.12.1
+## llmctl-baseline-2026.12.2
 
 ### Vendored dependencies
 
@@ -35,7 +35,7 @@ Each bundle's `apm.lock.yaml` records the upstream `repo_url`, the resolved comm
 
 Each file above is a **modification** of its upstream. Where the upstream is Apache-2.0 or CC-BY-SA-4.0, this line is the statement of changes those licences require.
 
-## llmctl-design-2026.10.2
+## llmctl-design-2026.12.1
 
 ### Adapted content
 
@@ -63,7 +63,7 @@ Each file above is a **modification** of its upstream. Where the upstream is Apa
 
 Each file above is a **modification** of its upstream. Where the upstream is Apache-2.0 or CC-BY-SA-4.0, this line is the statement of changes those licences require.
 
-## llmctl-ops-2026.10.1
+## llmctl-ops-2026.12.1
 
 ### Vendored dependencies
 
@@ -79,7 +79,7 @@ Each file above is a **modification** of its upstream. Where the upstream is Apa
 
 Each file above is a **modification** of its upstream. Where the upstream is Apache-2.0 or CC-BY-SA-4.0, this line is the statement of changes those licences require.
 
-## llmctl-product-2026.12.1
+## llmctl-product-2026.12.2
 
 ### Adapted content
 
@@ -93,7 +93,7 @@ Each file above is a **modification** of its upstream. Where the upstream is Apa
 
 Each file above is a **modification** of its upstream. Where the upstream is Apache-2.0 or CC-BY-SA-4.0, this line is the statement of changes those licences require.
 
-## llmctl-python-2026.9.4
+## llmctl-python-2026.12.1
 
 ### Vendored dependencies
 
@@ -101,7 +101,7 @@ Each file above is a **modification** of its upstream. Where the upstream is Apa
 | --- | --- | --- | --- | --- |
 | `modern-python` | [trailofbits/skills](https://github.com/trailofbits/skills) | CC-BY-SA-4.0 | Trail of Bits | `123037ec8aed` |
 
-## llmctl-workflow-2026.12.1
+## llmctl-workflow-2026.12.2
 
 ### Vendored dependencies
 

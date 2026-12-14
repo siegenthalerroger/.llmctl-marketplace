@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "llmctl-ops",
+  "version": "2026.12.1",
+  "description": "Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.",
+  "author": {
+    "name": "siegenthalerroger",
+    "url": "https://github.com/siegenthalerroger"
+  },
+  "homepage": "https://github.com/siegenthalerroger/.llmctl-marketplace",
+  "repository": "https://github.com/siegenthalerroger/.llmctl",
+  "license": "Apache-2.0 AND CC-BY-SA-4.0 AND MIT",
+  "keywords": [
+    "skills",
+    "instructions",
+    "connectors",
+    "mcp",
+    "devops",
+    "kubernetes",
+    "helm",
+    "terraform",
+    "opentofu"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "llmctl Ops",
+        "shortDescription": "Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.",
+        "longDescription": "Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.",
+        "developerName": "siegenthalerroger",
+        "category": "DevOps",
+        "capabilities": [
+          "Skills",
+          "MCP"
+        ],
+        "websiteURL": "https://github.com/siegenthalerroger/.llmctl-marketplace"
+      }
+    }
+  }
+}

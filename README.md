@@ -11,6 +11,7 @@ Start with [Before you start](#before-you-start), then choose your setup:
 | Codex in the terminal | [Codex CLI](#codex-cli) |
 | Claude Code | [Claude Code](#claude-code) |
 | GitHub Copilot CLI or the GitHub Copilot app | [GitHub Copilot](#github-copilot) |
+| GitHub Copilot in VS Code | [VS Code](#vs-code) |
 | Pi | [Pi](#pi) |
 | A project managed with APM | [APM](#apm) |
 
@@ -23,6 +24,7 @@ Start with [Before you start](#before-you-start), then choose your setup:
 | `llmctl-ops` | Helm, Kubernetes and OpenTofu/Terraform |
 | `llmctl-product` | Writing epic and feature PRDs |
 | `llmctl-design` | Design direction, colour, typography and presentations |
+| `llmctl-python` | Modern Python: source standards, single-file scripts, and uv, ruff and ty tooling |
 | `llmctl-travel` | Destination timing checks, trip planning, entry requirements and itineraries |
 
 `baseline` is the general starting point. Add `workflow` for code work, and the domain plugins where they fit.
@@ -117,7 +119,9 @@ If you already have a Claude Code conversation open, use these commands there in
 /plugin install PLUGIN_NAME@llmctl-marketplace
 ```
 
-Start a new session after installation. Use `/plugin` to browse and manage plugins.
+Start a new session after installation. Use `/plugin` to browse and manage plugins. Claude Code does not update plugins from this marketplace on its own: turn on auto-update for it in `/plugin`, or run `claude plugin marketplace update llmctl-marketplace` followed by `claude plugin update PLUGIN_NAME@llmctl-marketplace`.
+
+For Claude Code on the web, add the plugins to your claude.ai account at [claude.ai/customize/plugins](https://claude.ai/customize/plugins) instead. Cloud sessions load none of the plugins installed on your computer, and do not pick up marketplaces a repository lists in its settings.
 
 ### GitHub Copilot
 
@@ -130,14 +134,44 @@ copilot plugin install PLUGIN_NAME@llmctl-marketplace
 
 Start a new session after installation. `/agents` lists the plugin's agents as `PLUGIN_NAME:agent-name`. The [GitHub Copilot app](https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app) is built on the CLI and uses the same plugins; add the marketplace from its **Customize** page.
 
+### VS Code
+
+In VS Code with GitHub Copilot and the `chat.plugins.enabled` setting on, open this link to add the marketplace, then install plugins from the **Agent Customizations** editor:
+
+```text
+vscode://chat-plugin/add-marketplace?ref=siegenthalerroger%2F.llmctl-marketplace
+```
+
+To install one plugin directly, open this link with `PLUGIN_NAME` replaced:
+
+```text
+vscode://chat-plugin/install?source=siegenthalerroger%2F.llmctl-marketplace&plugin=PLUGIN_NAME
+```
+
 ### Pi
 
-[Pi](https://github.com/earendil-works/pi) installs the whole marketplace as one package, with the skills, commands and agents of every plugin. It cannot install a single plugin; turn off what you do not want with `pi config`. Agents need the [pi-subagents](https://github.com/nicobailon/pi-subagents) extension.
+[Pi](https://github.com/earendil-works/pi) installs the whole marketplace as one package, with the skills, commands and agents of every plugin. Agents need the [pi-subagents](https://github.com/nicobailon/pi-subagents) extension.
 
 ```sh
 pi install git:github.com/siegenthalerroger/.llmctl-marketplace
 pi install npm:pi-subagents
 ```
+
+To load only some plugins' skills and commands, replace the package's entry in `~/.pi/agent/settings.json` with the object form, one pattern per plugin. Agents are not filtered this way; turn them off with `pi config`.
+
+```json
+{
+  "packages": [
+    {
+      "source": "git:github.com/siegenthalerroger/.llmctl-marketplace",
+      "skills": ["plugins/llmctl-baseline-*/**", "plugins/llmctl-travel-*/**"],
+      "prompts": ["plugins/llmctl-baseline-*/**", "plugins/llmctl-travel-*/**"]
+    }
+  ]
+}
+```
+
+Pi has MCP built in, but the package configures no servers. Add the ones a plugin lists to `.pi/mcp.json` or with `pi mcp add`; APM's `--target pi` writes them for you.
 
 ### APM
 
@@ -146,6 +180,8 @@ pi install npm:pi-subagents
 ```sh
 apm install siegenthalerroger/.llmctl/packages/baseline --target claude
 ```
+
+For Pi, `--target pi` installs one plugin's skills, commands and MCP servers from its source package, which the Pi marketplace route cannot do. Agents are not included; use the [Pi](#pi) route for those.
 
 ## What to expect
 
@@ -168,13 +204,13 @@ Plan and Code Reviewer are meant to be read-only but keep their shell, so only t
 { "subagents": { "agentOverrides": { "explore": { "model": "provider/model-id" } } } }
 ```
 
-Explore has no shell or search tool there, so it can only read files it is pointed at. Agents get no MCP tools without pi-mcp-adapter.
+Explore has no shell or search tool there, so it can only read files it is pointed at. An agent gets only the MCP tools its own definition selects from the servers you have configured.
 
 **Codex.** ³ Codex plugins cannot carry agents yet. Each plugin with agents includes them as Codex role files: copy one from `plugins/<plugin>-<version>/com.openai/agents/<agent>.toml` in this repository into your project's `.codex/agents/`. Codex runs the agent with your session's permissions.
 
 ## Always-on instructions
 
-Some plugins carry always-on instructions, such as `llmctl-baseline`'s writing and working style. No plugin host loads instruction files, and hosts that support plugins don't apply them from these bundles yet. To use them, copy the section for each plugin you installed from [ALWAYS_ON_INSTRUCTIONS.md](ALWAYS_ON_INSTRUCTIONS.md) into your personal settings:
+`llmctl-baseline` carries always-on instructions: its writing and working style. No plugin host loads instruction files from a plugin, so the plugin adds them to each session with a session-start hook instead. Claude Code runs that hook. GitHub Copilot CLI and Codex have not been checked yet, and Claude on the web, desktop chat and mobile, ChatGPT and Copilot Chat on github.com run no plugin hooks. Where the hook does not run, copy the plugin's section from [ALWAYS_ON_INSTRUCTIONS.md](ALWAYS_ON_INSTRUCTIONS.md) into your personal settings:
 
 | Where you work | Paste into |
 | --- | --- |

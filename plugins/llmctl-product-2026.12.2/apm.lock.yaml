@@ -1,0 +1,14 @@
+pack:
+  format: claude-plugin
+  target: claude
+  packed_at: '2026-12-14T14:28:36.186503+00:00'
+  bundle_files:
+    agents/product-manager.agent.md: 78559ba83bca33c10121f6ab740a37b904c0f83d9dd2ba6e79574f32f5023797
+    agents/ux-expert.agent.md: 4140d5b23fe6971a91bddfb7e3f18f616ec34ad2e2b11de3ce23253af8b65416
+    plugin.json: 6dcbd1980b3e47e74756ee898103ce7bf3b676bebae92b6419613718e78a7ac5
+    skills/prd-epic/SKILL.md: 3705623d239a4bd6b008d4dcbbcd7d33736f8a67d76505b352dd4faaedad5f49
+    skills/prd-feature/SKILL.md: 4f392b1428d531421c62d5e49aec32314baa6ae2b2cd935fa1f2a716d1e67e61
+  renderings: {}
+lockfile_version: '1'
+apm_version: 0.40.3
+dependencies: []
