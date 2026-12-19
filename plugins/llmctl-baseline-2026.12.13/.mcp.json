@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "github": {
+      "args": [
+        "mcp"
+      ],
+      "command": "gh",
+      "type": "stdio"
+    }
+  }
+}

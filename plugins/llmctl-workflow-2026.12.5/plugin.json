@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "llmctl-workflow",
+  "version": "2026.12.5",
+  "description": "Consistent code delivery from AI agents. Test-driven development, git worktrees, merge-conflict resolution, receiving code review and lint pipelines, plus a code-reviewer agent.",
+  "author": {
+    "name": "siegenthalerroger",
+    "url": "https://github.com/siegenthalerroger"
+  },
+  "homepage": "https://github.com/siegenthalerroger/.llmctl-marketplace",
+  "repository": "https://github.com/siegenthalerroger/.llmctl",
+  "license": "Apache-2.0 AND CC-BY-SA-4.0 AND MIT",
+  "keywords": [
+    "skills",
+    "agents",
+    "tdd",
+    "code-review",
+    "git-worktrees",
+    "merge-conflicts",
+    "linting"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "llmctl Workflow",
+        "shortDescription": "Consistent code delivery from AI agents. Test-driven development, git worktrees, merge-conflict resolution, receiving code review and lint pipelines, plus a code-reviewer agent.",
+        "longDescription": "Consistent code delivery from AI agents. Test-driven development, git worktrees, merge-conflict resolution, receiving code review and lint pipelines, plus a code-reviewer agent.",
+        "developerName": "siegenthalerroger",
+        "category": "Development",
+        "capabilities": [
+          "Skills",
+          "MCP"
+        ],
+        "websiteURL": "https://github.com/siegenthalerroger/.llmctl-marketplace"
+      }
+    }
+  }
+}

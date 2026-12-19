@@ -6,60 +6,60 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 | Plugin | Version | Skills | Agents | Prompts |
 | --- | --- | --- | --- | --- |
-| [`llmctl-baseline`](#llmctl-baseline) | 2026.12.12 | 10 | 5 | 2 |
+| [`llmctl-baseline`](#llmctl-baseline) | 2026.12.13 | 10 | 5 | 2 |
 | [`llmctl-design`](#llmctl-design) | 2026.12.2 | 7 | 0 | 0 |
 | [`llmctl-ops`](#llmctl-ops) | 2026.12.3 | 6 | 0 | 0 |
-| [`llmctl-product`](#llmctl-product) | 2026.12.4 | 2 | 2 | 0 |
+| [`llmctl-product`](#llmctl-product) | 2026.12.5 | 2 | 2 | 0 |
 | [`llmctl-python`](#llmctl-python) | 2026.12.4 | 3 | 0 | 0 |
 | [`llmctl-travel`](#llmctl-travel) | 2026.12.4 | 4 | 0 | 1 |
-| [`llmctl-workflow`](#llmctl-workflow) | 2026.12.4 | 5 | 1 | 0 |
+| [`llmctl-workflow`](#llmctl-workflow) | 2026.12.5 | 5 | 1 | 0 |
 
 ## llmctl-baseline
 
-2026.12.12. Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
+2026.12.13. Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
 
 ### Skills
 
 | Skill | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`authoring-mermaid-diagrams`](plugins/llmctl-baseline-2026.12.12/skills/authoring-mermaid-diagrams/SKILL.md) | Authors, repairs and validates Mermaid diagrams — flowcharts, sequence, class, ER, state, C4, Gantt, mindmap and git graphs — with the right diagram type, config and accessibility header. | ✓ | ✓ | ✓ | ✓ |
-| [`batch-task-execution`](plugins/llmctl-baseline-2026.12.12/skills/batch-task-execution/SKILL.md) | Plans and runs a batch of tasks from a todo list, a backlog or a request with several items, confirming the list, parallelising safely and catching overlapping changes. | ✓ | ✓ | ✓ | ✓ |
-| [`complex-research`](plugins/llmctl-baseline-2026.12.12/skills/complex-research/SKILL.md) | Delegates research that needs many sources — web searches, documentation, repositories — to a researcher agent and turns its findings into a synthesis. | ✓ | ✓ | ✓ | ✓ |
-| [`grill-me`](plugins/llmctl-baseline-2026.12.12/skills/grill-me/SKILL.md) | A relentless interview to sharpen a plan or design. | ✓ | ✓ | ✓ | ✓ |
-| [`grilling`](plugins/llmctl-baseline-2026.12.12/skills/grilling/SKILL.md) | Grill the user relentlessly about a plan, decision, or idea. | ✓ | ✓ | ✓ | ✓ |
-| [`humanizer`](plugins/llmctl-baseline-2026.12.12/skills/humanizer/SKILL.md) | Remove signs of AI-generated writing from text. | ✓ | ✓ | ✓ | ✓ |
-| [`install-doctor`](plugins/llmctl-baseline-2026.12.12/skills/install-doctor/SKILL.md) | Checks installed llmctl plugins against the latest published versions and reports stale or misplaced llmctl files. | ✓ | ✓ | ✓ | ✓ |
-| [`meta-harness`](plugins/llmctl-baseline-2026.12.12/skills/meta-harness/SKILL.md) | Authoring guide for hooks (*.hook.json), MCP servers (apm.yml) and plugin bundles (plugin.json, marketplaces). | ✓ | ✓ | ✓ | ✓ |
-| [`meta-steering`](plugins/llmctl-baseline-2026.12.12/skills/meta-steering/SKILL.md) | Authoring guide for skills, agents, instructions and prompts: frontmatter, description shape, discovery budgets, provenance. | ✓ | ✓ | ✓ | ✓ |
-| [`troubleshooting`](plugins/llmctl-baseline-2026.12.12/skills/troubleshooting/SKILL.md) | Diagnoses failures to their root cause before anything is changed: failing or hanging commands, tool quirks, version skew and Docker container problems. | ✓ | ✓ | ✓ | ✓ |
+| [`authoring-mermaid-diagrams`](plugins/llmctl-baseline-2026.12.13/skills/authoring-mermaid-diagrams/SKILL.md) | Authors, repairs and validates Mermaid diagrams — flowcharts, sequence, class, ER, state, C4, Gantt, mindmap and git graphs — with the right diagram type, config and accessibility header. | ✓ | ✓ | ✓ | ✓ |
+| [`batch-task-execution`](plugins/llmctl-baseline-2026.12.13/skills/batch-task-execution/SKILL.md) | Plans and runs a batch of tasks from a todo list, a backlog or a request with several items, confirming the list, parallelising safely and catching overlapping changes. | ✓ | ✓ | ✓ | ✓ |
+| [`complex-research`](plugins/llmctl-baseline-2026.12.13/skills/complex-research/SKILL.md) | Delegates research that needs many sources — web searches, documentation, repositories — to a researcher agent and turns its findings into a synthesis. | ✓ | ✓ | ✓ | ✓ |
+| [`grill-me`](plugins/llmctl-baseline-2026.12.13/skills/grill-me/SKILL.md) | A relentless interview to sharpen a plan or design. | ✓ | ✓ | ✓ | ✓ |
+| [`grilling`](plugins/llmctl-baseline-2026.12.13/skills/grilling/SKILL.md) | Grill the user relentlessly about a plan, decision, or idea. | ✓ | ✓ | ✓ | ✓ |
+| [`humanizer`](plugins/llmctl-baseline-2026.12.13/skills/humanizer/SKILL.md) | Remove signs of AI-generated writing from text. | ✓ | ✓ | ✓ | ✓ |
+| [`install-doctor`](plugins/llmctl-baseline-2026.12.13/skills/install-doctor/SKILL.md) | Checks installed llmctl plugins against the latest published versions and reports stale or misplaced llmctl files. | ✓ | ✓ | ✓ | ✓ |
+| [`meta-harness`](plugins/llmctl-baseline-2026.12.13/skills/meta-harness/SKILL.md) | Authoring guide for hooks (*.hook.json), MCP servers (apm.yml) and plugin bundles (plugin.json, marketplaces). | ✓ | ✓ | ✓ | ✓ |
+| [`meta-steering`](plugins/llmctl-baseline-2026.12.13/skills/meta-steering/SKILL.md) | Authoring guide for skills, agents, instructions and prompts: frontmatter, description shape, discovery budgets, provenance. | ✓ | ✓ | ✓ | ✓ |
+| [`troubleshooting`](plugins/llmctl-baseline-2026.12.13/skills/troubleshooting/SKILL.md) | Diagnoses failures to their root cause before anything is changed: failing or hanging commands, tool quirks, version skew and Docker container problems. | ✓ | ✓ | ✓ | ✓ |
 
 ### Agents
 
 | Agent | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`executor-broad`](plugins/llmctl-baseline-2026.12.12/agents/executor-broad.agent.md) | Carries out well-specified work that spans several components, systems or many files — code, configuration, infrastructure as code, documentation or specs. | ✓ | ✓ | copy | ✓ |
-| [`executor-focused`](plugins/llmctl-baseline-2026.12.12/agents/executor-focused.agent.md) | Carries out well-specified, tightly scoped work inside one component quickly and cheaply — code, configuration, infrastructure as code, documentation or specs. | ✓ | ✓ | copy | ✓ |
-| [`explore`](plugins/llmctl-baseline-2026.12.12/agents/explore.agent.md) | Explores a codebase read-only and answers questions about it, keeping the search out of the main conversation. | ✓ | ✓ | copy | ✓ |
-| [`plan`](plugins/llmctl-baseline-2026.12.12/agents/plan.agent.md) | Researches a goal, clarifies scope with the user and writes a detailed multi-step implementation plan for the executor agents. | ✓ | ✓ | copy | ✓ |
-| [`researcher-advanced`](plugins/llmctl-baseline-2026.12.12/agents/researcher-advanced.agent.md) | Researches complex questions across the web, documentation and repositories and writes a validated, synthesised report. | ✓ | ✓ | copy | ✓ |
+| [`executor-broad`](plugins/llmctl-baseline-2026.12.13/agents/executor-broad.agent.md) | Carries out well-specified work that spans several components, systems or many files — code, configuration, infrastructure as code, documentation or specs. | ✓ | ✓ | copy | ✓ |
+| [`executor-focused`](plugins/llmctl-baseline-2026.12.13/agents/executor-focused.agent.md) | Carries out well-specified, tightly scoped work inside one component quickly and cheaply — code, configuration, infrastructure as code, documentation or specs. | ✓ | ✓ | copy | ✓ |
+| [`explore`](plugins/llmctl-baseline-2026.12.13/agents/explore.agent.md) | Explores a codebase read-only and answers questions about it, keeping the search out of the main conversation. | ✓ | ✓ | copy | ✓ |
+| [`plan`](plugins/llmctl-baseline-2026.12.13/agents/plan.agent.md) | Researches a goal, clarifies scope with the user and writes a detailed multi-step implementation plan for the executor agents. | ✓ | ✓ | copy | ✓ |
+| [`researcher-advanced`](plugins/llmctl-baseline-2026.12.13/agents/researcher-advanced.agent.md) | Researches complex questions across the web, documentation and repositories and writes a validated, synthesised report. | ✓ | ✓ | copy | ✓ |
 
 ### Prompts
 
 | Prompt | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`/reflect`](plugins/llmctl-baseline-2026.12.12/commands/reflect.md) | Reflects on the current conversation and folds what it taught back into the steering files that produced the behaviour, tracing a file installed from a plugin marketplace to the source it was packed from. | ✓ | ✓ | ✓ | ✓ |
-| [`/setup-mcp`](plugins/llmctl-baseline-2026.12.12/commands/setup-mcp.md) | Converts MCP server definitions — pasted config or an mcp.json path — into an apm.yml dependencies.mcp block with every secret moved to a ${VAR} placeholder. | ✓ | ✓ | ✓ | ✓ |
+| [`/reflect`](plugins/llmctl-baseline-2026.12.13/commands/reflect.md) | Reflects on the current conversation and folds what it taught back into the steering files that produced the behaviour, tracing a file installed from a plugin marketplace to the source it was packed from. | ✓ | ✓ | ✓ | ✓ |
+| [`/setup-mcp`](plugins/llmctl-baseline-2026.12.13/commands/setup-mcp.md) | Converts MCP server definitions — pasted config or an mcp.json path — into an apm.yml dependencies.mcp block with every secret moved to a ${VAR} placeholder. | ✓ | ✓ | ✓ | ✓ |
 
 ### Instructions
 
 | Instruction | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`code-style`](plugins/llmctl-baseline-2026.12.12/instructions/code-style.instructions.md) | Always-on conventions for code that is written, changed or reviewed: names and structure carry the explanation, a comment that says what code does is fixed by renaming or extracting, and the comments that remain say… Every session (always-on). | hook | ✓ |  | extension |
-| [`documentation`](plugins/llmctl-baseline-2026.12.12/instructions/documentation.instructions.md) | Technical-documentation conventions: link to authoritative sources instead of restating them, document patterns rather than volatile lists, and update every referring document when a doc changes scope. Files matching `**/*.md, **/*.mdx, **/*.rst, **/*.adoc`. | hook | ✓ |  |  |
-| [`meta`](plugins/llmctl-baseline-2026.12.12/instructions/meta.instructions.md) | Workflow and writing rules for changing steering files: edit sources never installed mirrors, load the owning meta skill first, and budget every added rule. Files matching `**/*.agent.md, **/SKILL.md, **/*.prompt.md, **/*.instructions.md, CLAUDE.md, AGENTS.md, **/*.hook.json, **/plugin.json, **/.apm/**`. | hook | ✓ |  |  |
-| [`troubleshooting`](plugins/llmctl-baseline-2026.12.12/instructions/troubleshooting.instructions.md) | Loads the troubleshooting skill before any diagnosis. Files matching `**`. | hook | ✓ |  |  |
-| [`working-style`](plugins/llmctl-baseline-2026.12.12/instructions/working-style.instructions.md) | Always-on conventions for how to approach a request: asking is welcome and guessing what the user meant is not, so check what you can yourself, ask what only the user can settle, and until they answer do only the work… Every session (always-on). | hook | ✓ |  | extension |
-| [`writing-style`](plugins/llmctl-baseline-2026.12.12/instructions/writing-style.instructions.md) | Always-on prose conventions for every reply and every written artifact: lead with the answer, give a conversational question the bare answer, close finished work with only what the work itself cannot show, offer the… Every session (always-on). | hook | ✓ |  | extension |
+| [`code-style`](plugins/llmctl-baseline-2026.12.13/instructions/code-style.instructions.md) | Always-on conventions for code that is written, changed or reviewed: names and structure carry the explanation, a comment that says what code does is fixed by renaming or extracting, and the comments that remain say… Every session (always-on). | hook | ✓ |  | extension |
+| [`documentation`](plugins/llmctl-baseline-2026.12.13/instructions/documentation.instructions.md) | Technical-documentation conventions: link to authoritative sources instead of restating them, document patterns rather than volatile lists, and update every referring document when a doc changes scope. Files matching `**/*.md, **/*.mdx, **/*.rst, **/*.adoc`. | hook | ✓ |  |  |
+| [`meta`](plugins/llmctl-baseline-2026.12.13/instructions/meta.instructions.md) | Workflow and writing rules for changing steering files: edit sources never installed mirrors, load the owning meta skill first, and budget every added rule. Files matching `**/*.agent.md, **/SKILL.md, **/*.prompt.md, **/*.instructions.md, CLAUDE.md, AGENTS.md, **/*.hook.json, **/plugin.json, **/.apm/**`. | hook | ✓ |  |  |
+| [`troubleshooting`](plugins/llmctl-baseline-2026.12.13/instructions/troubleshooting.instructions.md) | Loads the troubleshooting skill before any diagnosis. Files matching `**`. | hook | ✓ |  |  |
+| [`working-style`](plugins/llmctl-baseline-2026.12.13/instructions/working-style.instructions.md) | Always-on conventions for how to approach a request: asking is welcome and guessing what the user meant is not, so check what you can yourself, ask what only the user can settle, and until they answer do only the work… Every session (always-on). | hook | ✓ |  | extension |
+| [`writing-style`](plugins/llmctl-baseline-2026.12.13/instructions/writing-style.instructions.md) | Always-on prose conventions for every reply and every written artifact: lead with the answer, give a conversational question the bare answer, close finished work with only what the work itself cannot show, offer the… Every session (always-on). | hook | ✓ |  | extension |
 
 ### Hooks
 
@@ -67,6 +67,12 @@ A harness column is marked where the bundle carries the copy that harness reads:
 | --- | --- | --- | --- | --- | --- |
 | `PostToolUse: mermaid-check.py` |  | ✓ | ✓ | ✓ | ✓ |
 | `SessionStart: always-on-instructions.py` | Adds the code-style, writing-style, working-style, documentation, meta, troubleshooting instructions to each session. | ✓ | ✓ | ✓ | ✓ |
+
+### MCP servers
+
+| MCP server | What it does | Claude | Copilot | Codex | Pi |
+| --- | --- | --- | --- | --- | --- |
+| `github` | stdio: `gh mcp` | ✓ | ✓ | ✓ | ✓ |
 
 ## llmctl-design
 
@@ -117,21 +123,21 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-product
 
-2026.12.4. Epic and feature PRD authoring, plus product-manager and UX-expert agents. Very Barebones!
+2026.12.5. Epic and feature PRD authoring, plus product-manager and UX-expert agents. Very Barebones!
 
 ### Skills
 
 | Skill | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`prd-epic`](plugins/llmctl-product-2026.12.4/skills/prd-epic/SKILL.md) | Writes and reviews epic-level PRDs typed as platform, engine or domain, checking structure, compactness, consistency, journey completeness and metric quality. | ✓ | ✓ | ✓ | ✓ |
-| [`prd-feature`](plugins/llmctl-product-2026.12.4/skills/prd-feature/SKILL.md) | Writes and reviews feature-level PRDs derived from a parent epic, so personas, workflows, requirements and UX depth inherit the epic's type (platform, engine or domain). | ✓ | ✓ | ✓ | ✓ |
+| [`prd-epic`](plugins/llmctl-product-2026.12.5/skills/prd-epic/SKILL.md) | Writes and reviews epic-level PRDs typed as platform, engine or domain, checking structure, compactness, consistency, journey completeness and metric quality. | ✓ | ✓ | ✓ | ✓ |
+| [`prd-feature`](plugins/llmctl-product-2026.12.5/skills/prd-feature/SKILL.md) | Writes and reviews feature-level PRDs derived from a parent epic, so personas, workflows, requirements and UX depth inherit the epic's type (platform, engine or domain). | ✓ | ✓ | ✓ | ✓ |
 
 ### Agents
 
 | Agent | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`product-manager`](plugins/llmctl-product-2026.12.4/agents/product-manager.agent.md) | Runs interactive product discovery with the user and writes an epic or feature PRD, classifying the work as platform, engine or domain and covering user needs, success metrics, scope and feature breakdown. | ✓ | ✓ | copy | ✓ |
-| [`ux-expert`](plugins/llmctl-product-2026.12.4/agents/ux-expert.agent.md) | Develops the UX section of a feature PRD through dialogue with the user: jobs-to-be-done, personas, user journeys and flows, written straight into the PRD. | ✓ | ✓ | copy | ✓ |
+| [`product-manager`](plugins/llmctl-product-2026.12.5/agents/product-manager.agent.md) | Runs interactive product discovery with the user and writes an epic or feature PRD, classifying the work as platform, engine or domain and covering user needs, success metrics, scope and feature breakdown. | ✓ | ✓ | copy | ✓ |
+| [`ux-expert`](plugins/llmctl-product-2026.12.5/agents/ux-expert.agent.md) | Develops the UX section of a feature PRD through dialogue with the user: jobs-to-be-done, personas, user journeys and flows, written straight into the PRD. | ✓ | ✓ | copy | ✓ |
 
 ## llmctl-python
 
@@ -189,20 +195,20 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-workflow
 
-2026.12.4. Consistent code delivery from AI agents. Test-driven development, git worktrees, merge-conflict resolution, receiving code review and lint pipelines, plus a code-reviewer agent.
+2026.12.5. Consistent code delivery from AI agents. Test-driven development, git worktrees, merge-conflict resolution, receiving code review and lint pipelines, plus a code-reviewer agent.
 
 ### Skills
 
 | Skill | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`lint-fix`](plugins/llmctl-workflow-2026.12.4/skills/lint-fix/SKILL.md) | Detect project linting and validation tools, build an execution pipeline, run all tools to zero errors, and fix issues using an atomic fix protocol. | ✓ | ✓ | ✓ | ✓ |
-| [`receiving-code-review`](plugins/llmctl-workflow-2026.12.4/skills/receiving-code-review/SKILL.md) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or… | ✓ | ✓ | ✓ | ✓ |
-| [`resolving-merge-conflicts`](plugins/llmctl-workflow-2026.12.4/skills/resolving-merge-conflicts/SKILL.md) | Use when you need to resolve an in-progress git merge/rebase conflict. | ✓ | ✓ | ✓ | ✓ |
-| [`tdd`](plugins/llmctl-workflow-2026.12.4/skills/tdd/SKILL.md) | Test-driven development. | ✓ | ✓ | ✓ | ✓ |
-| [`using-git-worktrees`](plugins/llmctl-workflow-2026.12.4/skills/using-git-worktrees/SKILL.md) | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback | ✓ | ✓ | ✓ | ✓ |
+| [`lint-fix`](plugins/llmctl-workflow-2026.12.5/skills/lint-fix/SKILL.md) | Detect project linting and validation tools, build an execution pipeline, run all tools to zero errors, and fix issues using an atomic fix protocol. | ✓ | ✓ | ✓ | ✓ |
+| [`receiving-code-review`](plugins/llmctl-workflow-2026.12.5/skills/receiving-code-review/SKILL.md) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or… | ✓ | ✓ | ✓ | ✓ |
+| [`resolving-merge-conflicts`](plugins/llmctl-workflow-2026.12.5/skills/resolving-merge-conflicts/SKILL.md) | Use when you need to resolve an in-progress git merge/rebase conflict. | ✓ | ✓ | ✓ | ✓ |
+| [`tdd`](plugins/llmctl-workflow-2026.12.5/skills/tdd/SKILL.md) | Test-driven development. | ✓ | ✓ | ✓ | ✓ |
+| [`using-git-worktrees`](plugins/llmctl-workflow-2026.12.5/skills/using-git-worktrees/SKILL.md) | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback | ✓ | ✓ | ✓ | ✓ |
 
 ### Agents
 
 | Agent | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`code-reviewer`](plugins/llmctl-workflow-2026.12.4/agents/code-reviewer.agent.md) | Reviews completed implementation work read-only, comparing the diff against the plan and reporting bugs, regressions and actionable findings with severity and file references. | ✓ | ✓ | copy | ✓ |
+| [`code-reviewer`](plugins/llmctl-workflow-2026.12.5/agents/code-reviewer.agent.md) | Reviews completed implementation work read-only, comparing the diff against the plan and reporting bugs, regressions and actionable findings with severity and file references. | ✓ | ✓ | copy | ✓ |
