@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "llmctl-baseline",
-  "version": "2026.12.13",
+  "version": "2026.12.14",
   "description": "Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.",
   "author": {
     "name": "siegenthalerroger",
