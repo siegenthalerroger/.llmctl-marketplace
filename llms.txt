@@ -13,26 +13,26 @@ Plugins for Claude Code, GitHub Copilot, Codex and Pi. Each plugin is a director
 
 ## Plugins
 
-- [llmctl-baseline](plugins/llmctl-baseline-2026.12.14/): Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
+- [llmctl-baseline](plugins/llmctl-baseline-2026.12.15/): Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
 - [llmctl-design](plugins/llmctl-design-2026.12.2/): Collaborative design work; direction-setting, colour, typography and presentation skills, plus layout, identity and data-visualisation practice.
 - [llmctl-ops](plugins/llmctl-ops-2026.12.3/): Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.
 - [llmctl-product](plugins/llmctl-product-2026.12.5/): Epic and feature PRD authoring, plus product-manager and UX-expert agents. Very Barebones!
 - [llmctl-python](plugins/llmctl-python-2026.12.4/): Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
 - [llmctl-travel](plugins/llmctl-travel-2026.12.4/): Take the busy-work out of travel planning. Destination timing checks against holidays and major events, entry requirements, itineraries, and flight, hotel, ferry and stay search connectors.
-- [llmctl-workflow](plugins/llmctl-workflow-2026.12.5/): Consistent code delivery from AI agents. Test-driven development, git worktrees, merge-conflict resolution, receiving code review and lint pipelines, plus a code-reviewer agent.
+- [llmctl-workflow](plugins/llmctl-workflow-2026.12.6/): Consistent code delivery from AI agents. Test-driven development, git worktrees, merge-conflict resolution, receiving code review and lint pipelines, plus a code-reviewer agent.
 
 ## Skills
 
-- [llmctl-baseline:authoring-mermaid-diagrams](plugins/llmctl-baseline-2026.12.14/skills/authoring-mermaid-diagrams/SKILL.md): Authors, repairs and validates Mermaid diagrams — flowcharts, sequence, class, ER, state, C4, Gantt, mindmap and git graphs — with the right diagram type, config and accessibility header.
-- [llmctl-baseline:batch-task-execution](plugins/llmctl-baseline-2026.12.14/skills/batch-task-execution/SKILL.md): Plans and runs a batch of tasks from a todo list, a backlog or a request with several items, confirming the list, parallelising safely and catching overlapping changes.
-- [llmctl-baseline:complex-research](plugins/llmctl-baseline-2026.12.14/skills/complex-research/SKILL.md): Delegates research that needs many sources — web searches, documentation, repositories — to a researcher agent and turns its findings into a synthesis.
-- [llmctl-baseline:grill-me](plugins/llmctl-baseline-2026.12.14/skills/grill-me/SKILL.md): A relentless interview to sharpen a plan or design.
-- [llmctl-baseline:grilling](plugins/llmctl-baseline-2026.12.14/skills/grilling/SKILL.md): Grill the user relentlessly about a plan, decision, or idea.
-- [llmctl-baseline:humanizer](plugins/llmctl-baseline-2026.12.14/skills/humanizer/SKILL.md): Remove signs of AI-generated writing from text.
-- [llmctl-baseline:install-doctor](plugins/llmctl-baseline-2026.12.14/skills/install-doctor/SKILL.md): Checks installed llmctl plugins against the latest published versions and reports stale or misplaced llmctl files.
-- [llmctl-baseline:meta-harness](plugins/llmctl-baseline-2026.12.14/skills/meta-harness/SKILL.md): Authoring guide for hooks (*.hook.json), MCP servers (apm.yml) and plugin bundles (plugin.json, marketplaces).
-- [llmctl-baseline:meta-steering](plugins/llmctl-baseline-2026.12.14/skills/meta-steering/SKILL.md): Authoring guide for skills, agents, instructions and prompts: frontmatter, description shape, discovery budgets, provenance.
-- [llmctl-baseline:troubleshooting](plugins/llmctl-baseline-2026.12.14/skills/troubleshooting/SKILL.md): Diagnoses failures to their root cause before anything is changed: failing or hanging commands, tool quirks, version skew and Docker container problems.
+- [llmctl-baseline:authoring-mermaid-diagrams](plugins/llmctl-baseline-2026.12.15/skills/authoring-mermaid-diagrams/SKILL.md): Authors, repairs and validates Mermaid diagrams — flowcharts, sequence, class, ER, state, C4, Gantt, mindmap and git graphs — with the right diagram type, config and accessibility header.
+- [llmctl-baseline:batch-task-execution](plugins/llmctl-baseline-2026.12.15/skills/batch-task-execution/SKILL.md): Plans and runs a batch of tasks from a todo list, a backlog or a request with several items, confirming the list, parallelising safely and catching overlapping changes.
+- [llmctl-baseline:complex-research](plugins/llmctl-baseline-2026.12.15/skills/complex-research/SKILL.md): Delegates research that needs many sources — web searches, documentation, repositories — to a researcher agent and turns its findings into a synthesis.
+- [llmctl-baseline:grill-me](plugins/llmctl-baseline-2026.12.15/skills/grill-me/SKILL.md): A relentless interview to sharpen a plan or design.
+- [llmctl-baseline:grilling](plugins/llmctl-baseline-2026.12.15/skills/grilling/SKILL.md): Grill the user relentlessly about a plan, decision, or idea.
+- [llmctl-baseline:humanizer](plugins/llmctl-baseline-2026.12.15/skills/humanizer/SKILL.md): Remove signs of AI-generated writing from text.
+- [llmctl-baseline:install-doctor](plugins/llmctl-baseline-2026.12.15/skills/install-doctor/SKILL.md): Checks installed llmctl plugins against the latest published versions and reports stale or misplaced llmctl files.
+- [llmctl-baseline:meta-harness](plugins/llmctl-baseline-2026.12.15/skills/meta-harness/SKILL.md): Authoring guide for hooks (*.hook.json), MCP servers (apm.yml) and plugin bundles (plugin.json, marketplaces).
+- [llmctl-baseline:meta-steering](plugins/llmctl-baseline-2026.12.15/skills/meta-steering/SKILL.md): Authoring guide for skills, agents, instructions and prompts: frontmatter, description shape, discovery budgets, provenance.
+- [llmctl-baseline:troubleshooting](plugins/llmctl-baseline-2026.12.15/skills/troubleshooting/SKILL.md): Diagnoses failures to their root cause before anything is changed: failing or hanging commands, tool quirks, version skew and Docker container problems.
 - [llmctl-design:colour](plugins/llmctl-design-2026.12.2/skills/colour/SKILL.md): Derives colour palettes from perceptual reasoning — lightness, chroma and hue as separate axes — rather than named harmony rules, and covers how colours affect each other and the viewer, with colour-vision-deficiency…
 - [llmctl-design:dataviz](plugins/llmctl-design-2026.12.2/skills/dataviz/SKILL.md): Design Machines data visualization and information graphics philosophy rooted in graphical integrity, data-ink efficiency, and editorial integration.
 - [llmctl-design:design-direction](plugins/llmctl-design-2026.12.2/skills/design-direction/SKILL.md): Sets the visual direction for design work, deriving palette, type and layout register from the subject, audience and medium instead of a house default, and screens the result for generic AI-looking tells.
@@ -55,27 +55,27 @@ Plugins for Claude Code, GitHub Copilot, Codex and Pi. Each plugin is a director
 - [llmctl-travel:itinerary-authoring](plugins/llmctl-travel-2026.12.4/skills/itinerary-authoring/SKILL.md): Writes day-by-day travel itineraries that hold up on the day: a named anchor and a backup per day, honest travel times, opening-hour and closed-day checks, deliberate rest, and a reservation tracker whose deadlines are…
 - [llmctl-travel:travel-entry-requirements](plugins/llmctl-travel-2026.12.4/skills/travel-entry-requirements/SKILL.md): Establishes whether a traveller may enter a destination: visas and travel authorisations (ESTA, ETA, ETIAS, EES), passport validity, the Schengen 90-in-180 count, vaccination and health rules, customs limits and…
 - [llmctl-travel:trip-planning](plugins/llmctl-travel-2026.12.4/skills/trip-planning/SKILL.md): Takes a trip from a vague idea to a booked plan: intake, the destination-timing check before dates are fixed, two or three positioned options, logistics, itinerary and a reservation tracker with deadlines.
-- [llmctl-workflow:lint-fix](plugins/llmctl-workflow-2026.12.5/skills/lint-fix/SKILL.md): Detect project linting and validation tools, build an execution pipeline, run all tools to zero errors, and fix issues using an atomic fix protocol.
-- [llmctl-workflow:receiving-code-review](plugins/llmctl-workflow-2026.12.5/skills/receiving-code-review/SKILL.md): Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or…
-- [llmctl-workflow:resolving-merge-conflicts](plugins/llmctl-workflow-2026.12.5/skills/resolving-merge-conflicts/SKILL.md): Use when you need to resolve an in-progress git merge/rebase conflict.
-- [llmctl-workflow:tdd](plugins/llmctl-workflow-2026.12.5/skills/tdd/SKILL.md): Test-driven development.
-- [llmctl-workflow:using-git-worktrees](plugins/llmctl-workflow-2026.12.5/skills/using-git-worktrees/SKILL.md): Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback
+- [llmctl-workflow:lint-fix](plugins/llmctl-workflow-2026.12.6/skills/lint-fix/SKILL.md): Detect project linting and validation tools, build an execution pipeline, run all tools to zero errors, and fix issues using an atomic fix protocol.
+- [llmctl-workflow:receiving-code-review](plugins/llmctl-workflow-2026.12.6/skills/receiving-code-review/SKILL.md): Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or…
+- [llmctl-workflow:resolving-merge-conflicts](plugins/llmctl-workflow-2026.12.6/skills/resolving-merge-conflicts/SKILL.md): Use when you need to resolve an in-progress git merge/rebase conflict.
+- [llmctl-workflow:tdd](plugins/llmctl-workflow-2026.12.6/skills/tdd/SKILL.md): Test-driven development.
+- [llmctl-workflow:using-git-worktrees](plugins/llmctl-workflow-2026.12.6/skills/using-git-worktrees/SKILL.md): Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback
 
 ## Agents
 
-- [llmctl-baseline:executor-broad](plugins/llmctl-baseline-2026.12.14/agents/executor-broad.agent.md): Carries out well-specified work that spans several components, systems or many files — code, configuration, infrastructure as code, documentation or specs.
-- [llmctl-baseline:executor-focused](plugins/llmctl-baseline-2026.12.14/agents/executor-focused.agent.md): Carries out well-specified, tightly scoped work inside one component quickly and cheaply — code, configuration, infrastructure as code, documentation or specs.
-- [llmctl-baseline:explore](plugins/llmctl-baseline-2026.12.14/agents/explore.agent.md): Explores a codebase read-only and answers questions about it, keeping the search out of the main conversation.
-- [llmctl-baseline:plan](plugins/llmctl-baseline-2026.12.14/agents/plan.agent.md): Researches a goal, clarifies scope with the user and writes a detailed multi-step implementation plan for the executor agents.
-- [llmctl-baseline:researcher-advanced](plugins/llmctl-baseline-2026.12.14/agents/researcher-advanced.agent.md): Researches complex questions across the web, documentation and repositories and writes a validated, synthesised report.
+- [llmctl-baseline:executor-broad](plugins/llmctl-baseline-2026.12.15/agents/executor-broad.agent.md): Carries out well-specified work that spans several components, systems or many files — code, configuration, infrastructure as code, documentation or specs.
+- [llmctl-baseline:executor-focused](plugins/llmctl-baseline-2026.12.15/agents/executor-focused.agent.md): Carries out well-specified, tightly scoped work inside one component quickly and cheaply — code, configuration, infrastructure as code, documentation or specs.
+- [llmctl-baseline:explore](plugins/llmctl-baseline-2026.12.15/agents/explore.agent.md): Explores a codebase read-only and answers questions about it, keeping the search out of the main conversation.
+- [llmctl-baseline:plan](plugins/llmctl-baseline-2026.12.15/agents/plan.agent.md): Researches a goal, clarifies scope with the user and writes a detailed multi-step implementation plan for the executor agents.
+- [llmctl-baseline:researcher-advanced](plugins/llmctl-baseline-2026.12.15/agents/researcher-advanced.agent.md): Researches complex questions across the web, documentation and repositories and writes a validated, synthesised report.
 - [llmctl-product:product-manager](plugins/llmctl-product-2026.12.5/agents/product-manager.agent.md): Runs interactive product discovery with the user and writes an epic or feature PRD, classifying the work as platform, engine or domain and covering user needs, success metrics, scope and feature breakdown.
 - [llmctl-product:ux-expert](plugins/llmctl-product-2026.12.5/agents/ux-expert.agent.md): Develops the UX section of a feature PRD through dialogue with the user: jobs-to-be-done, personas, user journeys and flows, written straight into the PRD.
-- [llmctl-workflow:code-reviewer](plugins/llmctl-workflow-2026.12.5/agents/code-reviewer.agent.md): Reviews completed implementation work read-only, comparing the diff against the plan and reporting bugs, regressions and actionable findings with severity and file references.
+- [llmctl-workflow:code-reviewer](plugins/llmctl-workflow-2026.12.6/agents/code-reviewer.agent.md): Reviews completed implementation work read-only, comparing the diff against the plan and reporting bugs, regressions and actionable findings with severity and file references.
 
 ## Prompts
 
-- [llmctl-baseline:/reflect](plugins/llmctl-baseline-2026.12.14/commands/reflect.md): Reflects on the current conversation and folds what it taught back into the steering files that produced the behaviour, tracing a file installed from a plugin marketplace to the source it was packed from.
-- [llmctl-baseline:/setup-mcp](plugins/llmctl-baseline-2026.12.14/commands/setup-mcp.md): Converts MCP server definitions — pasted config or an mcp.json path — into an apm.yml dependencies.mcp block with every secret moved to a ${VAR} placeholder.
+- [llmctl-baseline:/reflect](plugins/llmctl-baseline-2026.12.15/commands/reflect.md): Reflects on the current conversation and folds what it taught back into the steering files that produced the behaviour, tracing a file installed from a plugin marketplace to the source it was packed from.
+- [llmctl-baseline:/setup-mcp](plugins/llmctl-baseline-2026.12.15/commands/setup-mcp.md): Converts MCP server definitions — pasted config or an mcp.json path — into an apm.yml dependencies.mcp block with every secret moved to a ${VAR} placeholder.
 - [llmctl-travel:/plan-trip](plugins/llmctl-travel-2026.12.4/commands/plan-trip.md): Starts a trip plan from a brief: intake, the destination timing check before dates are fixed, positioned options, logistics, itinerary and a dated reservation tracker.
 
 ## Optional

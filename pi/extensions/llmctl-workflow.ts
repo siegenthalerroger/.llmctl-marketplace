@@ -41,7 +41,7 @@ interface Plugin {
 
 const PLUGIN: Plugin = {
 	"name": "llmctl-workflow",
-	"root": "plugins/llmctl-workflow-2026.12.5",
+	"root": "plugins/llmctl-workflow-2026.12.6",
 	"instructions": "",
 	"mcpServers": {
 		"context7": {
