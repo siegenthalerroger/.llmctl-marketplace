@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "llmctl-ops",
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "description": "Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.",
   "author": {
     "name": "siegenthalerroger",

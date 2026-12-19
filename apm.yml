@@ -36,8 +36,8 @@ marketplace:
       description: Collaborative design work; direction-setting, colour, typography and presentation skills, plus layout, identity and data-visualisation practice.
       category: Design
     - name: llmctl-ops
-      source: ./plugins/llmctl-ops-2026.12.2
-      version: 2026.12.2
+      source: ./plugins/llmctl-ops-2026.12.3
+      version: 2026.12.3
       description: Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.
       category: DevOps
     - name: llmctl-product

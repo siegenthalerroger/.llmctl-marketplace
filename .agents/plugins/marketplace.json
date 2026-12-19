@@ -32,7 +32,7 @@
       "name": "llmctl-ops",
       "source": {
         "source": "local",
-        "path": "./plugins/llmctl-ops-2026.12.2"
+        "path": "./plugins/llmctl-ops-2026.12.3"
       },
       "policy": {
         "installation": "AVAILABLE",

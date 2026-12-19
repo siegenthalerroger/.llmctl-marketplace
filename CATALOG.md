@@ -8,7 +8,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 | --- | --- | --- | --- | --- |
 | [`llmctl-baseline`](#llmctl-baseline) | 2026.12.11 | 10 | 5 | 2 |
 | [`llmctl-design`](#llmctl-design) | 2026.12.2 | 7 | 0 | 0 |
-| [`llmctl-ops`](#llmctl-ops) | 2026.12.2 | 6 | 0 | 0 |
+| [`llmctl-ops`](#llmctl-ops) | 2026.12.3 | 6 | 0 | 0 |
 | [`llmctl-product`](#llmctl-product) | 2026.12.4 | 2 | 2 | 0 |
 | [`llmctl-python`](#llmctl-python) | 2026.12.4 | 3 | 0 | 0 |
 | [`llmctl-travel`](#llmctl-travel) | 2026.12.4 | 4 | 0 | 1 |
@@ -86,25 +86,26 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-ops
 
-2026.12.2. Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.
+2026.12.3. Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.
 
 ### Skills
 
 | Skill | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`helm-charts`](plugins/llmctl-ops-2026.12.2/skills/helm-charts/SKILL.md) | Helm chart structure, dependencies, library charts and failed installs or upgrades: Chart.yaml, subcharts, third-party charts, and why a release is not taking effect. | ✓ | ✓ | ✓ | ✓ |
-| [`helm-templates`](plugins/llmctl-ops-2026.12.2/skills/helm-templates/SKILL.md) | Authors Helm chart templates: named templates in _helpers.tpl, Go template patterns (include, toYaml, nindent), whitespace control, Helm hooks and template linting and unit tests. | ✓ | ✓ | ✓ | ✓ |
-| [`helm-values`](plugins/llmctl-ops-2026.12.2/skills/helm-values/SKILL.md) | Authors values.yaml in Helm charts with the helm-docs comment and helm-schema annotation every value needs, and generates values.schema.json and the README from them. | ✓ | ✓ | ✓ | ✓ |
-| [`k8s-standards`](plugins/llmctl-ops-2026.12.2/skills/k8s-standards/SKILL.md) | Configuration standards for Kubernetes manifests: naming, labels, annotations, security contexts, resource requests and limits, probes and rollout strategies. | ✓ | ✓ | ✓ | ✓ |
-| [`terraform-skill`](plugins/llmctl-ops-2026.12.2/skills/terraform-skill/SKILL.md) | Use when writing, reviewing, or debugging Terraform/OpenTofu modules, tests, CI, scans, or state ops - diagnoses failure mode (identity churn, secrets, blast radius, CI drift, state corruption) with version-aware guards. | ✓ | ✓ | ✓ | ✓ |
-| [`tf-standards`](plugins/llmctl-ops-2026.12.2/skills/tf-standards/SKILL.md) | Authoring conventions for OpenTofu and Terraform source: provider version pinning and authentication, variables and tfvars defaults and validation, OpenTofu-native syntax, and file and module layout. | ✓ | ✓ | ✓ | ✓ |
+| [`helm-charts`](plugins/llmctl-ops-2026.12.3/skills/helm-charts/SKILL.md) | Helm chart structure, dependencies, library charts and failed installs or upgrades: Chart.yaml, subcharts, third-party charts, and why a release is not taking effect. | ✓ | ✓ | ✓ | ✓ |
+| [`helm-templates`](plugins/llmctl-ops-2026.12.3/skills/helm-templates/SKILL.md) | Authors Helm chart templates: named templates in _helpers.tpl, Go template patterns (include, toYaml, nindent), whitespace control, Helm hooks and template linting and unit tests. | ✓ | ✓ | ✓ | ✓ |
+| [`helm-values`](plugins/llmctl-ops-2026.12.3/skills/helm-values/SKILL.md) | Authors values.yaml in Helm charts with the helm-docs comment and helm-schema annotation every value needs, and generates values.schema.json and the README from them. | ✓ | ✓ | ✓ | ✓ |
+| [`k8s-standards`](plugins/llmctl-ops-2026.12.3/skills/k8s-standards/SKILL.md) | Configuration standards for Kubernetes manifests: naming, labels, annotations, security contexts, resource requests and limits, probes and rollout strategies. | ✓ | ✓ | ✓ | ✓ |
+| [`terraform-skill`](plugins/llmctl-ops-2026.12.3/skills/terraform-skill/SKILL.md) | Use when writing, reviewing, or debugging Terraform/OpenTofu modules, tests, CI, scans, or state ops - diagnoses failure mode (identity churn, secrets, blast radius, CI drift, state corruption) with version-aware guards. | ✓ | ✓ | ✓ | ✓ |
+| [`tf-standards`](plugins/llmctl-ops-2026.12.3/skills/tf-standards/SKILL.md) | Authoring conventions for OpenTofu and Terraform source: provider version pinning and authentication, variables and tfvars defaults and validation, OpenTofu-native syntax, and file and module layout. | ✓ | ✓ | ✓ | ✓ |
 
 ### Instructions
 
 | Instruction | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`helm`](plugins/llmctl-ops-2026.12.2/instructions/helm.instructions.md) | Loads the Helm chart, template and values skills before any edit. Files matching `**/Chart.yaml, **/*.tpl, **/values.yaml, **/templates/**/*.yaml`. |  | ✓ |  |  |
-| [`tf`](plugins/llmctl-ops-2026.12.2/instructions/tf.instructions.md) | Loads the Terraform/OpenTofu standards skill before any edit, plus the operational skill for state, plan/apply and provider-upgrade work. Files matching `**/*.tofu, **/*.tf`. |  | ✓ |  |  |
+| [`helm`](plugins/llmctl-ops-2026.12.3/instructions/helm.instructions.md) | Loads the Helm chart, template, values and Kubernetes standards skills before any edit. Files matching `**/Chart.yaml, **/*.tpl, **/values.yaml, **/templates/**/*.yaml`. |  | ✓ |  |  |
+| [`k8s`](plugins/llmctl-ops-2026.12.3/instructions/k8s.instructions.md) | Loads the Kubernetes standards skill before any edit. Files matching `**/kustomization.yaml, **/kustomization.yml, **/k8s/**/*.yaml, **/k8s/**/*.yml, **/manifests/**/*.yaml, **/manifests/**/*.yml, **/kustomize/**/*.yaml, **/kustomize/**/*.yml, **/overlays/**/*.yaml, **/overlays/**/*.yml, **/base/**/*.yaml, **/base/**/*.yml`. |  | ✓ |  |  |
+| [`tf`](plugins/llmctl-ops-2026.12.3/instructions/tf.instructions.md) | Loads the Terraform/OpenTofu standards skill before any edit, plus the operational skill for state, plan/apply and provider-upgrade work. Files matching `**/*.tofu, **/*.tf`. |  | ✓ |  |  |
 
 ### MCP servers
 

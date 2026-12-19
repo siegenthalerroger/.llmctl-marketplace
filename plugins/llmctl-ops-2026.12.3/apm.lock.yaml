@@ -1,12 +1,13 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-14T17:43:50.318021+00:00'
+  packed_at: '2026-12-19T12:22:29.132222+00:00'
   bundle_files:
     .mcp.json: aa1f61e98e478e28662eeeff7915ed73bf3cfa611f17025d3b4602545417bff6
-    instructions/helm.instructions.md: 59abb77c86bf6858d1bce97d2c1659814ca3a481efbe29094b81981d11c00625
+    instructions/helm.instructions.md: a8945f225170d42e3fc907a2145d2dbb426291876aab75cb062f4a651faf7d58
+    instructions/k8s.instructions.md: ebc8c9cd289a85bf272842a91eef230fc96864510b33909e5f0591dce675285c
     instructions/tf.instructions.md: 304971eb9e0f55ea5e52ff4c04f4968a041162dc68db4d22b090416d7d90674a
-    plugin.json: 0ed83bdab667c4d0f1d292ee3ef9715269bafc267b77f64ae80ccae905f46cc1
+    plugin.json: 5ac3eceadea025de8213591c8e805102ae974343604d570398f188d7dcd60959
     skills/helm-charts/SKILL.md: f665bf552276bead333b38457bb537997282a6641d339dfee4b2eef220a961fb
     skills/helm-templates/SKILL.md: 6f63f9da8952a6e3b1316f9db3fe03e53f5831131967799f2116d55463a075a7
     skills/helm-values/SKILL.md: d9c19f2382a829e528030891286c0c0013ba6ad0632fdbe7996cbb4badcb1fae
