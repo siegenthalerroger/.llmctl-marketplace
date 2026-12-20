@@ -5,7 +5,7 @@ The always-on instructions each plugin carries, for pasting into the personal se
 ## llmctl-baseline
 
 ```markdown
-<!-- llmctl-always-on llmctl-baseline 2026.12.16 sha256:977b7e025dbb -->
+<!-- llmctl-always-on llmctl-baseline 2026.12.17 sha256:977b7e025dbb -->
 
 # Code Style
 
