@@ -13,8 +13,8 @@ Plugins for Claude Code, GitHub Copilot, Codex and Pi. Each plugin is a director
 
 ## Plugins
 
-- [llmctl-baseline](plugins/llmctl-baseline-2026.12.17/): Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
-- [llmctl-design](plugins/llmctl-design-2026.12.2/): Collaborative design work; direction-setting, colour, typography and presentation skills, plus layout, identity and data-visualisation practice.
+- [llmctl-baseline](plugins/llmctl-baseline-2026.12.18/): Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
+- [llmctl-design](plugins/llmctl-design-2026.12.3/): Collaborative design work; direction-setting, colour, typography and presentation skills, plus layout, identity and data-visualisation practice.
 - [llmctl-ops](plugins/llmctl-ops-2026.12.3/): Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.
 - [llmctl-product](plugins/llmctl-product-2026.12.5/): Epic and feature PRD authoring, plus product-manager and UX-expert agents. Very Barebones!
 - [llmctl-python](plugins/llmctl-python-2026.12.4/): Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
@@ -23,23 +23,23 @@ Plugins for Claude Code, GitHub Copilot, Codex and Pi. Each plugin is a director
 
 ## Skills
 
-- [llmctl-baseline:authoring-mermaid-diagrams](plugins/llmctl-baseline-2026.12.17/skills/authoring-mermaid-diagrams/SKILL.md): Authors, repairs and validates Mermaid diagrams — flowcharts, sequence, class, ER, state, C4, Gantt, mindmap and git graphs — with the right diagram type, config and accessibility header.
-- [llmctl-baseline:batch-task-execution](plugins/llmctl-baseline-2026.12.17/skills/batch-task-execution/SKILL.md): Plans and runs a batch of tasks from a todo list, a backlog or a request with several items, confirming the list, parallelising safely and catching overlapping changes.
-- [llmctl-baseline:complex-research](plugins/llmctl-baseline-2026.12.17/skills/complex-research/SKILL.md): Delegates research that needs many sources — web searches, documentation, repositories — to a researcher agent and turns its findings into a synthesis.
-- [llmctl-baseline:grill-me](plugins/llmctl-baseline-2026.12.17/skills/grill-me/SKILL.md): A relentless interview to sharpen a plan or design.
-- [llmctl-baseline:grilling](plugins/llmctl-baseline-2026.12.17/skills/grilling/SKILL.md): Grill the user relentlessly about a plan, decision, or idea.
-- [llmctl-baseline:humanizer](plugins/llmctl-baseline-2026.12.17/skills/humanizer/SKILL.md): Remove signs of AI-generated writing from text.
-- [llmctl-baseline:install-doctor](plugins/llmctl-baseline-2026.12.17/skills/install-doctor/SKILL.md): Checks installed llmctl plugins against the latest published versions and reports stale or misplaced llmctl files.
-- [llmctl-baseline:meta-harness](plugins/llmctl-baseline-2026.12.17/skills/meta-harness/SKILL.md): Authoring guide for hooks (*.hook.json), MCP servers (apm.yml) and plugin bundles (plugin.json, marketplaces).
-- [llmctl-baseline:meta-steering](plugins/llmctl-baseline-2026.12.17/skills/meta-steering/SKILL.md): Authoring guide for skills, agents, instructions and prompts: frontmatter, description shape, discovery budgets, provenance.
-- [llmctl-baseline:troubleshooting](plugins/llmctl-baseline-2026.12.17/skills/troubleshooting/SKILL.md): Diagnoses failures to their root cause before anything is changed: failing or hanging commands, tool quirks, version skew and Docker container problems.
-- [llmctl-design:colour](plugins/llmctl-design-2026.12.2/skills/colour/SKILL.md): Derives colour palettes from perceptual reasoning — lightness, chroma and hue as separate axes — rather than named harmony rules, and covers how colours affect each other and the viewer, with colour-vision-deficiency…
-- [llmctl-design:dataviz](plugins/llmctl-design-2026.12.2/skills/dataviz/SKILL.md): Design Machines data visualization and information graphics philosophy rooted in graphical integrity, data-ink efficiency, and editorial integration.
-- [llmctl-design:design-direction](plugins/llmctl-design-2026.12.2/skills/design-direction/SKILL.md): Sets the visual direction for design work, deriving palette, type and layout register from the subject, audience and medium instead of a house default, and screens the result for generic AI-looking tells.
-- [llmctl-design:identity](plugins/llmctl-design-2026.12.2/skills/identity/SKILL.md): Design Machines identity and logo design philosophy rooted in bold simplicity, systematic thinking, and cultural resonance.
-- [llmctl-design:layout](plugins/llmctl-design-2026.12.2/skills/layout/SKILL.md): Design Machines editorial layout and art direction philosophy rooted in grid systems, reader-centered design, and visual storytelling.
-- [llmctl-design:presentation](plugins/llmctl-design-2026.12.2/skills/presentation/SKILL.md): Builds presentations argument-first — one assertion per slide, titles that state the finding, a narrative sequence — and sets each slide for a room: reading distance, ambient light, projected contrast.
-- [llmctl-design:typography](plugins/llmctl-design-2026.12.2/skills/typography/SKILL.md): Sets type by deriving the scale, measure, leading and pairing from the medium, reading distance and content instead of a default face or ratio.
+- [llmctl-baseline:authoring-mermaid-diagrams](plugins/llmctl-baseline-2026.12.18/skills/authoring-mermaid-diagrams/SKILL.md): Authors, repairs and validates Mermaid diagrams — flowcharts, sequence, class, ER, state, C4, Gantt, mindmap and git graphs — with the right diagram type, config and accessibility header.
+- [llmctl-baseline:batch-task-execution](plugins/llmctl-baseline-2026.12.18/skills/batch-task-execution/SKILL.md): Plans and runs a batch of tasks from a todo list, a backlog or a request with several items, confirming the list, parallelising safely and catching overlapping changes.
+- [llmctl-baseline:complex-research](plugins/llmctl-baseline-2026.12.18/skills/complex-research/SKILL.md): Delegates research that needs many sources — web searches, documentation, repositories — to a researcher agent and turns its findings into a synthesis.
+- [llmctl-baseline:grill-me](plugins/llmctl-baseline-2026.12.18/skills/grill-me/SKILL.md): A relentless interview to sharpen a plan or design.
+- [llmctl-baseline:grilling](plugins/llmctl-baseline-2026.12.18/skills/grilling/SKILL.md): Grill the user relentlessly about a plan, decision, or idea.
+- [llmctl-baseline:humanizer](plugins/llmctl-baseline-2026.12.18/skills/humanizer/SKILL.md): Remove signs of AI-generated writing from text.
+- [llmctl-baseline:install-doctor](plugins/llmctl-baseline-2026.12.18/skills/install-doctor/SKILL.md): Checks installed llmctl plugins against the latest published versions and reports stale or misplaced llmctl files.
+- [llmctl-baseline:meta-harness](plugins/llmctl-baseline-2026.12.18/skills/meta-harness/SKILL.md): Authoring guide for hooks (*.hook.json), MCP servers (apm.yml) and plugin bundles (plugin.json, marketplaces).
+- [llmctl-baseline:meta-steering](plugins/llmctl-baseline-2026.12.18/skills/meta-steering/SKILL.md): Authoring guide for skills, agents, instructions and prompts: frontmatter, description shape, discovery budgets, provenance.
+- [llmctl-baseline:troubleshooting](plugins/llmctl-baseline-2026.12.18/skills/troubleshooting/SKILL.md): Diagnoses failures to their root cause before anything is changed: failing or hanging commands, tool quirks, version skew and Docker container problems.
+- [llmctl-design:building-presentations](plugins/llmctl-design-2026.12.3/skills/building-presentations/SKILL.md): Builds presentations argument-first — one assertion per slide, titles that state the finding, a narrative sequence — and sets each slide for a room: reading distance, ambient light, projected contrast.
+- [llmctl-design:choosing-design-direction](plugins/llmctl-design-2026.12.3/skills/choosing-design-direction/SKILL.md): Sets the visual direction for design work, deriving palette, type and layout register from the subject, audience and medium instead of a house default, and screens the result for generic AI-looking tells.
+- [llmctl-design:deriving-colour-palettes](plugins/llmctl-design-2026.12.3/skills/deriving-colour-palettes/SKILL.md): Derives colour palettes from perceptual reasoning — lightness, chroma and hue as separate axes — rather than named harmony rules, and covers how colours affect each other and the viewer, with colour-vision-deficiency…
+- [llmctl-design:designing-page-layouts](plugins/llmctl-design-2026.12.3/skills/designing-page-layouts/SKILL.md): Editorial layout and art direction philosophy rooted in grid systems, reader-centered design, and visual storytelling.
+- [llmctl-design:designing-typography](plugins/llmctl-design-2026.12.3/skills/designing-typography/SKILL.md): Sets type by deriving the scale, measure, leading and pairing from the medium, reading distance and content instead of a default face or ratio.
+- [llmctl-design:designing-visual-identities](plugins/llmctl-design-2026.12.3/skills/designing-visual-identities/SKILL.md): Identity and logo design philosophy rooted in bold simplicity, systematic thinking, and cultural resonance.
+- [llmctl-design:visualising-data](plugins/llmctl-design-2026.12.3/skills/visualising-data/SKILL.md): Data visualization and information graphics philosophy rooted in graphical integrity, data-ink efficiency, and editorial integration.
 - [llmctl-ops:helm-charts](plugins/llmctl-ops-2026.12.3/skills/helm-charts/SKILL.md): Helm chart structure, dependencies, library charts and failed installs or upgrades: Chart.yaml, subcharts, third-party charts, and why a release is not taking effect.
 - [llmctl-ops:helm-templates](plugins/llmctl-ops-2026.12.3/skills/helm-templates/SKILL.md): Authors Helm chart templates: named templates in _helpers.tpl, Go template patterns (include, toYaml, nindent), whitespace control, Helm hooks and template linting and unit tests.
 - [llmctl-ops:helm-values](plugins/llmctl-ops-2026.12.3/skills/helm-values/SKILL.md): Authors values.yaml in Helm charts with the helm-docs comment and helm-schema annotation every value needs, and generates values.schema.json and the README from them.
@@ -63,19 +63,19 @@ Plugins for Claude Code, GitHub Copilot, Codex and Pi. Each plugin is a director
 
 ## Agents
 
-- [llmctl-baseline:executor-broad](plugins/llmctl-baseline-2026.12.17/agents/executor-broad.agent.md): Carries out well-specified work that spans several components, systems or many files — code, configuration, infrastructure as code, documentation or specs.
-- [llmctl-baseline:executor-focused](plugins/llmctl-baseline-2026.12.17/agents/executor-focused.agent.md): Carries out well-specified, tightly scoped work inside one component quickly and cheaply — code, configuration, infrastructure as code, documentation or specs.
-- [llmctl-baseline:explore](plugins/llmctl-baseline-2026.12.17/agents/explore.agent.md): Explores a codebase read-only and answers questions about it, keeping the search out of the main conversation.
-- [llmctl-baseline:plan](plugins/llmctl-baseline-2026.12.17/agents/plan.agent.md): Researches a goal, clarifies scope with the user and writes a detailed multi-step implementation plan for the executor agents.
-- [llmctl-baseline:researcher-advanced](plugins/llmctl-baseline-2026.12.17/agents/researcher-advanced.agent.md): Researches complex questions across the web, documentation and repositories and writes a validated, synthesised report.
+- [llmctl-baseline:executor-broad](plugins/llmctl-baseline-2026.12.18/agents/executor-broad.agent.md): Carries out well-specified work that spans several components, systems or many files — code, configuration, infrastructure as code, documentation or specs.
+- [llmctl-baseline:executor-focused](plugins/llmctl-baseline-2026.12.18/agents/executor-focused.agent.md): Carries out well-specified, tightly scoped work inside one component quickly and cheaply — code, configuration, infrastructure as code, documentation or specs.
+- [llmctl-baseline:explore](plugins/llmctl-baseline-2026.12.18/agents/explore.agent.md): Explores a codebase read-only and answers questions about it, keeping the search out of the main conversation.
+- [llmctl-baseline:plan](plugins/llmctl-baseline-2026.12.18/agents/plan.agent.md): Researches a goal, clarifies scope with the user and writes a detailed multi-step implementation plan for the executor agents.
+- [llmctl-baseline:researcher-advanced](plugins/llmctl-baseline-2026.12.18/agents/researcher-advanced.agent.md): Researches complex questions across the web, documentation and repositories and writes a validated, synthesised report.
 - [llmctl-product:product-manager](plugins/llmctl-product-2026.12.5/agents/product-manager.agent.md): Runs interactive product discovery with the user and writes an epic or feature PRD, classifying the work as platform, engine or domain and covering user needs, success metrics, scope and feature breakdown.
 - [llmctl-product:ux-expert](plugins/llmctl-product-2026.12.5/agents/ux-expert.agent.md): Develops the UX section of a feature PRD through dialogue with the user: jobs-to-be-done, personas, user journeys and flows, written straight into the PRD.
 - [llmctl-workflow:code-reviewer](plugins/llmctl-workflow-2026.12.6/agents/code-reviewer.agent.md): Reviews completed implementation work read-only, comparing the diff against the plan and reporting bugs, regressions and actionable findings with severity and file references.
 
 ## Prompts
 
-- [llmctl-baseline:/reflect](plugins/llmctl-baseline-2026.12.17/commands/reflect.md): Reflects on the current conversation and folds what it taught back into the steering files that produced the behaviour, tracing a file installed from a plugin marketplace to the source it was packed from.
-- [llmctl-baseline:/setup-mcp](plugins/llmctl-baseline-2026.12.17/commands/setup-mcp.md): Converts MCP server definitions — pasted config or an mcp.json path — into an apm.yml dependencies.mcp block with every secret moved to a ${VAR} placeholder.
+- [llmctl-baseline:/reflect](plugins/llmctl-baseline-2026.12.18/commands/reflect.md): Reflects on the current conversation and folds what it taught back into the steering files that produced the behaviour, tracing a file installed from a plugin marketplace to the source it was packed from.
+- [llmctl-baseline:/setup-mcp](plugins/llmctl-baseline-2026.12.18/commands/setup-mcp.md): Converts MCP server definitions — pasted config or an mcp.json path — into an apm.yml dependencies.mcp block with every secret moved to a ${VAR} placeholder.
 - [llmctl-travel:/plan-trip](plugins/llmctl-travel-2026.12.4/commands/plan-trip.md): Starts a trip plan from a brief: intake, the destination timing check before dates are fixed, positioned options, logistics, itinerary and a dated reservation tracker.
 
 ## Optional
