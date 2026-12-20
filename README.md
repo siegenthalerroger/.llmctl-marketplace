@@ -33,6 +33,16 @@ Start with [Before you start](#before-you-start), then choose your setup:
 
 Each plugin carries a calendar version, `YYYY.M.N` — the year, the month, and which release of that package it was within the month. The catalogue in [apm.yml](apm.yml) lists what is published, and [CHANGELOG.md](CHANGELOG.md) what changed in each plugin's recent releases.
 
+## Language servers
+
+`llmctl-python` and `llmctl-ops` declare language servers, which the assistant starts so it sees type and schema errors after an edit. Each binary must be on the `PATH` of the shell that starts the assistant:
+
+- Python: `uv`. The `ty` server starts through `uvx`.
+- Ops Helm and YAML: `helm_ls` serves the YAML files and `.tpl` templates. Install it from its own release, since it is not on npm. Install `yaml-language-server` from npm with `npm install -g yaml-language-server`: `helm_ls` starts it by name, so `npx` is not enough.
+- Ops OpenTofu: `tofu-ls` from its own release, since it is not on npm.
+
+A missing binary costs only that server: the rest of the plugin works, and Claude Code lists the server under Errors in `/plugin`. Each file extension goes to one server, so with `llmctl-ops` installed `helm_ls` serves every YAML file, in place of any other YAML server. Claude Code does not start language servers in cloud sessions.
+
 ## Before you start
 
 Install or update the assistant you want to use and sign in to it. For ChatGPT desktop and the terminal options below, you also need [Git](https://git-scm.com/downloads) so the app can download the marketplace.

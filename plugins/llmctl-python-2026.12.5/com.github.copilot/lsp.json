@@ -1,0 +1,15 @@
+{
+  "lspServers": {
+    "ty": {
+      "command": "uvx",
+      "fileExtensions": {
+        ".py": "python",
+        ".pyi": "python"
+      },
+      "args": [
+        "ty",
+        "server"
+      ]
+    }
+  }
+}

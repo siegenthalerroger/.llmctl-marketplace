@@ -1,0 +1,25 @@
+{
+  "lspServers": {
+    "helm": {
+      "command": "helm_ls",
+      "fileExtensions": {
+        ".tpl": "helm",
+        ".yaml": "helm",
+        ".yml": "helm"
+      },
+      "args": [
+        "serve"
+      ]
+    },
+    "opentofu": {
+      "command": "tofu-ls",
+      "fileExtensions": {
+        ".tf": "opentofu",
+        ".tfvars": "opentofu-vars"
+      },
+      "args": [
+        "serve"
+      ]
+    }
+  }
+}

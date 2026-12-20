@@ -41,7 +41,7 @@ interface Plugin {
 
 const PLUGIN: Plugin = {
 	"name": "llmctl-python",
-	"root": "plugins/llmctl-python-2026.12.4",
+	"root": "plugins/llmctl-python-2026.12.5",
 	"instructions": "",
 	"mcpServers": {},
 	"mcpSourceNames": {},

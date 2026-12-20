@@ -41,7 +41,7 @@ interface Plugin {
 
 const PLUGIN: Plugin = {
 	"name": "llmctl-travel",
-	"root": "plugins/llmctl-travel-2026.12.4",
+	"root": "plugins/llmctl-travel-2026.12.5",
 	"instructions": "",
 	"mcpServers": {
 		"airbnb": {

@@ -41,7 +41,7 @@ interface Plugin {
 
 const PLUGIN: Plugin = {
 	"name": "llmctl-ops",
-	"root": "plugins/llmctl-ops-2026.12.3",
+	"root": "plugins/llmctl-ops-2026.12.4",
 	"instructions": "",
 	"mcpServers": {
 		"aws-knowledge-mcp": {
