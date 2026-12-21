@@ -6,7 +6,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 | Plugin | Version | Skills | Agents | Prompts |
 | --- | --- | --- | --- | --- |
-| [`llmctl-baseline`](#llmctl-baseline) | 2026.12.23 | 10 | 5 | 3 |
+| [`llmctl-baseline`](#llmctl-baseline) | 2026.12.24 | 10 | 5 | 3 |
 | [`llmctl-design`](#llmctl-design) | 2026.12.5 | 7 | 0 | 0 |
 | [`llmctl-ops`](#llmctl-ops) | 2026.12.5 | 6 | 0 | 0 |
 | [`llmctl-product`](#llmctl-product) | 2026.12.7 | 2 | 2 | 0 |
@@ -16,7 +16,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-baseline
 
-2026.12.23. Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
+2026.12.24. Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
 
 ### Skills
 
