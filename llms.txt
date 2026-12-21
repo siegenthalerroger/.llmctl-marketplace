@@ -75,6 +75,7 @@ Plugins for Claude Code, GitHub Copilot, Codex and Pi. Each plugin is a director
 ## Prompts
 
 - [llmctl-baseline:/reflect](plugins/llmctl-baseline/commands/reflect.md): Reflects on the current conversation and folds what it taught back into the steering files that produced the behaviour, tracing a file installed from a plugin marketplace to the source it was packed from.
+- [llmctl-baseline:/setup-lsp](plugins/llmctl-baseline/commands/setup-lsp.md): Converts language server definitions — server names, a pasted LSP config or a path to one — into an apm.yml dependencies.lsp block.
 - [llmctl-baseline:/setup-mcp](plugins/llmctl-baseline/commands/setup-mcp.md): Converts MCP server definitions — pasted config or an mcp.json path — into an apm.yml dependencies.mcp block with every secret moved to a ${VAR} placeholder.
 - [llmctl-travel:/plan-trip](plugins/llmctl-travel/commands/plan-trip.md): Starts a trip plan from a brief: intake, the destination timing check before dates are fixed, positioned options, logistics, itinerary and a dated reservation tracker.
 

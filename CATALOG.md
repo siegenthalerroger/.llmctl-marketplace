@@ -6,7 +6,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 | Plugin | Version | Skills | Agents | Prompts |
 | --- | --- | --- | --- | --- |
-| [`llmctl-baseline`](#llmctl-baseline) | 2026.12.22 | 10 | 5 | 2 |
+| [`llmctl-baseline`](#llmctl-baseline) | 2026.12.23 | 10 | 5 | 3 |
 | [`llmctl-design`](#llmctl-design) | 2026.12.5 | 7 | 0 | 0 |
 | [`llmctl-ops`](#llmctl-ops) | 2026.12.5 | 6 | 0 | 0 |
 | [`llmctl-product`](#llmctl-product) | 2026.12.7 | 2 | 2 | 0 |
@@ -16,7 +16,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-baseline
 
-2026.12.22. Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
+2026.12.23. Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
 
 ### Skills
 
@@ -48,6 +48,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 | Prompt | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
 | [`/reflect`](plugins/llmctl-baseline/commands/reflect.md) | Reflects on the current conversation and folds what it taught back into the steering files that produced the behaviour, tracing a file installed from a plugin marketplace to the source it was packed from. | ✓ | ✓ | ✓ | ✓ |
+| [`/setup-lsp`](plugins/llmctl-baseline/commands/setup-lsp.md) | Converts language server definitions — server names, a pasted LSP config or a path to one — into an apm.yml dependencies.lsp block. | ✓ | ✓ | ✓ | ✓ |
 | [`/setup-mcp`](plugins/llmctl-baseline/commands/setup-mcp.md) | Converts MCP server definitions — pasted config or an mcp.json path — into an apm.yml dependencies.mcp block with every secret moved to a ${VAR} placeholder. | ✓ | ✓ | ✓ | ✓ |
 
 ### Instructions

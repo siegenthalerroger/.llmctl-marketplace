@@ -1,6 +1,6 @@
 {
   "name": "llmctl-marketplace",
-  "version": "2026.12.22",
+  "version": "2026.12.23",
   "private": true,
   "description": "Published plugin marketplace for the .llmctl agent steering collection.",
   "license": "MIT AND CC-BY-SA-4.0",
@@ -11,6 +11,7 @@
     "skills": [
       "./plugins/*/skills",
       "!plugins/llmctl-baseline/skills/reflect",
+      "!plugins/llmctl-baseline/skills/setup-lsp",
       "!plugins/llmctl-baseline/skills/setup-mcp",
       "!plugins/llmctl-travel/skills/plan-trip"
     ],
