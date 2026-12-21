@@ -1,9 +1,9 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-21T15:06:30.749729+00:00'
+  packed_at: '2026-12-21T18:06:07.016731+00:00'
   bundle_files:
-    .claude-plugin/plugin.json: 42909a904f79600dd71a3d111b09c0d76caff26fb273039ef4a0405f0d46562b
+    .claude-plugin/plugin.json: 941c8ee5949cbf0f715f27dd91c0790e0887e641d4777453adfaa2485e62158a
     .mcp.json: bec572127a6cded874a630872b9b9927660e6eb34aefefe9d1d4054162278038
     agents/executor-broad.agent.md: b796813e83874465788bf441662dba06c3aef14f600dae2173633dab819e147c
     agents/executor-focused.agent.md: a90e1aa73a23953c8bf6187e6f48fb51eebc653e43587b1b60e53bb4d4da7859
@@ -11,7 +11,7 @@ pack:
     agents/plan.agent.md: f4a55150e931c2d05f221dc7ba8215af5366918fca5b355194ad1d362ce9147c
     agents/researcher-advanced.agent.md: e9ff224223ceee98ff9f9cea63c21cd14115e66889962d300e26f3233852f562
     commands/reflect.md: d143aa6d9f4c584a36ee61279ad4b6172c8ce05340440c080f6f5441fe9bbbd2
-    commands/setup-mcp.md: 12ed2ba242ef70df45fb275b4a2fdba0d83091d62a7c66238ed860a8bc091b6f
+    commands/setup-mcp.md: 885672d45b21cadec5489cf8f471285e1ac165cbaff77a4da21baec2ca533976
     hooks.json: bd38b066f5ad35a900484b31084e669a62fddc6849d7953f996c5a1497c5d1a6
     hooks/scripts/always-on-instructions.py: c1f5b4a35d64c9e54bf2ac04f7ffab611c2c0b2b342c3450ffb0cbbd72625a19
     hooks/scripts/mermaid-check.py: 834163e21948158d1f150f275522f4e08ea6600e2c00400a40948e4a509a86e9
@@ -21,7 +21,7 @@ pack:
     instructions/troubleshooting.instructions.md: 60d1019f226a20e7a9910a21253f0704cf4762b29eb20bc6c8769aa8cab3f8de
     instructions/working-style.instructions.md: 3d5138743f3d148c12a81359b3cc58779d2f1f3c1f95eaa24d30350cb2631659
     instructions/writing-style.instructions.md: 5f7370ba88202cfc0b086c8ba103aca85cd71724d064eeb56db80b4e2a69db9a
-    plugin.json: 42909a904f79600dd71a3d111b09c0d76caff26fb273039ef4a0405f0d46562b
+    plugin.json: 941c8ee5949cbf0f715f27dd91c0790e0887e641d4777453adfaa2485e62158a
     skills/authoring-mermaid-diagrams/SKILL.md: 916dfafd2e9d7fc4f07cee0453e741f0c64b42276a34edc70d5de2eda88d9beb
     skills/authoring-mermaid-diagrams/references/diagram-types.md: f7a3162cc76934bf88129c6a0c8b0483587e4c72cc0977e2b0bc4119499cf3d6
     skills/authoring-mermaid-diagrams/references/styling-and-theming.md: bbba28e0c07cabf649bb31ea369b84a203270b1db8fb7d3543ad6f41fd673fcc
