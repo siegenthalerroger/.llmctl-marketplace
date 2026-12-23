@@ -10,7 +10,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 | [`llmctl-design`](#llmctl-design) | 2026.12.6 | 7 | 0 | 0 |
 | [`llmctl-ops`](#llmctl-ops) | 2026.12.6 | 6 | 0 | 0 |
 | [`llmctl-product`](#llmctl-product) | 2026.12.8 | 2 | 2 | 0 |
-| [`llmctl-python`](#llmctl-python) | 2026.12.7 | 3 | 0 | 0 |
+| [`llmctl-python`](#llmctl-python) | 2026.12.8 | 3 | 0 | 0 |
 | [`llmctl-travel`](#llmctl-travel) | 2026.12.7 | 4 | 0 | 1 |
 | [`llmctl-workflow`](#llmctl-workflow) | 2026.12.9 | 5 | 1 | 0 |
 
@@ -142,21 +142,21 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-python
 
-2026.12.7. Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
+2026.12.8. Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
 
 ### Skills
 
 | Skill | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
 | [`modern-python`](plugins/llmctl-python/skills/modern-python/SKILL.md) | Configures Python projects with modern tooling (uv, ruff, ty). | ✓ |  | ✓ | ✓ |
-| [`python-scripts`](plugins/llmctl-python/skills/python-scripts/SKILL.md) | Single-file Python script discipline: PEP 723 inline metadata as the only way a script declares dependencies, an executable shebang, locking, argument, stream and exit-code conventions, and when a script should become… | ✓ |  | ✓ | ✓ |
-| [`python-standards`](plugins/llmctl-python/skills/python-standards/SKILL.md) | Authoring conventions for Python source: typing, data modelling, module and API boundaries, error handling, resource and subprocess safety, logging and the choice of concurrency model. | ✓ |  | ✓ | ✓ |
+| [`python-scripts`](plugins/llmctl-python/skills/python-scripts/SKILL.md) | Single-file Python scripts: PEP 723 inline metadata as the only way a script declares dependencies, running and locking with uv, argument, stream and exit-code conventions, dry-run gating, and when a script becomes a… | ✓ |  | ✓ | ✓ |
+| [`python-standards`](plugins/llmctl-python/skills/python-standards/SKILL.md) | Python source-text conventions: language level from requires-python, typing, data modelling, module and API boundaries, errors, resources and subprocesses, logging, concurrency, tests and naming. | ✓ |  | ✓ | ✓ |
 
 ### Instructions
 
 | Instruction | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
-| [`python`](plugins/llmctl-python/instructions/python.instructions.md) | Loads the Python standards and script skills before any edit, plus the tooling skill for pyproject and uv work. Files matching `**/*.py, **/*.pyi, **/pyproject.toml`. |  | ✓ |  |  |
+| [`python`](plugins/llmctl-python/instructions/python.instructions.md) | Loads the Python standards core before editing .py or .pyi files, and the script or tooling skills only when the task needs them. Files matching `**/*.py, **/*.pyi, **/pyproject.toml`. |  | ✓ |  |  |
 
 ### Hooks
 

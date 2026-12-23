@@ -4,6 +4,27 @@ What changed in the marketplace's Pi package, one section per package version, n
 
 ## 2026.12.26 (2026-12-23)
 
+### llmctl-python 2026.12.8 (2026-12-23)
+
+Commits in `packages/python` since llmctl-python@2026.12.7.
+
+##### Features
+
+- feat(python): refresh the skills for Python 3.15 and uv 0.14 (`0abab79`)
+
+##### Fixes
+
+- fix(python): respect ruff exclusions and report its error in the format hook (`4931787`)
+
+#### Release notes
+
+##### #143 feat(python): refresh the skills for Python 3.15 and uv 0.14
+
+- `python-standards` is a shorter core with a task index. New references cover the language by release (3.12 to 3.15, including valid syntax that looks wrong) and testing.
+- `python-scripts` now runs locked scripts with `--locked`, puts a date cutoff in the metadata block, and explains why ty reports a script's imports as unresolved.
+- The loader requires only the standards core; the script and tooling skills load when the task needs them.
+- The `ruff-format` hook leaves files your project excludes alone, and passes ruff's own error message to the model.
+
 ### llmctl-baseline 2026.12.26 (2026-12-23)
 
 No commits in `packages/baseline` since llmctl-baseline@2026.12.25. Re-packed for packer layout 5 (it was 4) with no content change: the files the packer writes into every bundle beside the package's own content changed shape, and a plugin host only picks up a bundle whose version moved; the package's content did not change.

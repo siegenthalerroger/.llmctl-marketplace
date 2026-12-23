@@ -93,7 +93,7 @@ Each file above is a **modification** of its upstream. Where the upstream is Apa
 
 Each file above is a **modification** of its upstream. Where the upstream is Apache-2.0 or CC-BY-SA-4.0, this line is the statement of changes those licences require.
 
-## llmctl-python-2026.12.7
+## llmctl-python-2026.12.8
 
 ### Vendored dependencies
 
@@ -141,17 +141,18 @@ Sources that shaped this work without imposing a condition — an idea, a struct
 | [agent-plugins.org](https://agent-plugins.org/specification) | — | not recorded | inspiration-only |
 | [agents.md](https://agents.md/) | — | not recorded | inspiration-only |
 | [agentskills.io](https://agentskills.io/) | Copyright the Agent Skills authors | Apache-2.0 | inspiration-only |
+| [arxiv.org](https://arxiv.org/abs/2612.02421) | — | not recorded | inspiration-only |
 | [claude.com](https://claude.com/docs/plugins/platform-support) | Anthropic | Proprietary | inspiration-only |
 | [code.claude.com](https://code.claude.com/docs/en/plugins/loading) | Anthropic | Proprietary | inspiration-only |
 | [code.visualstudio.com](https://code.visualstudio.com/docs/agent-customization/hooks) | Microsoft Corporation | Proprietary | inspiration-only |
 | [developers.openai.com](https://developers.openai.com/plugins/build/plugins) | OpenAI | Proprietary | inspiration-only |
-| [docs.astral.sh](https://docs.astral.sh/uv/guides/scripts/) | — | not recorded | inspiration-only |
 | [docs.github.com](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-plugin-reference) | GitHub, Inc. | Proprietary | inspiration-only |
-| [docs.python.org](https://docs.python.org/3/library/argparse.html) | — | not recorded | inspiration-only |
 | [Myndex/apca-w3](https://github.com/Myndex/apca-w3) | Copyright © 2019-2023 Andrew Somers and/or Myndex™. All Rights Reserved. | W3C-20150513 | inspiration-only |
 | [Vinayak-Shukla-03/anti-ai-slop](https://github.com/Vinayak-Shukla-03/anti-ai-slop) | Copyright (c) 2026 Vinayak Shukla | MIT | inspiration-only |
 | [apljacob/travel-agent](https://github.com/apljacob/travel-agent) | Copyright (c) 2026 Jacob Cassar | CC-BY-NC-4.0 | structural-echo |
 | [arisng/github-copilot-fc](https://github.com/arisng/github-copilot-fc) | arisng | no licence | inspiration-only |
+| [astral-sh/ty](https://github.com/astral-sh/ty) | — | not recorded | inspiration-only |
+| [astral-sh/uv](https://github.com/astral-sh/uv) | — | not recorded | inspiration-only |
 | [dadav/helm-schema](https://github.com/dadav/helm-schema) | Copyright (c) 2023 dadav | MIT | inspiration-only |
 | [earendil-works/pi](https://github.com/earendil-works/pi) | — | not recorded | inspiration-only |
 | [funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design) | Copyright (c) 2026 ungspirit | MIT | inspiration-only |
@@ -162,6 +163,9 @@ Sources that shaped this work without imposing a condition — an idea, a struct
 | [nager/Nager.Date](https://github.com/nager/Nager.Date) | — | not recorded | inspiration-only |
 | [nicobailon/pi-subagents](https://github.com/nicobailon/pi-subagents) | — | not recorded | inspiration-only |
 | [norwoodj/helm-docs](https://github.com/norwoodj/helm-docs) | norwoodj/helm-docs contributors | GPL-3.0 | inspiration-only |
+| [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | — | not recorded | inspiration-only |
+| [python/cpython](https://github.com/python/cpython) | — | not recorded | inspiration-only |
+| [python/peps](https://github.com/python/peps) | — | not recorded | inspiration-only |
 | [yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) | yetone/kill-ai-slop contributors | Apache-2.0 | inspiration-only |
 | [guykawasaki.com](https://guykawasaki.com/the_102030_rule/) | Guy Kawasaki, *The 10/20/30 Rule of PowerPoint* | no licence | inspiration-only |
 | [helm.sh](https://helm.sh/docs/topics/charts/) | Copyright (c) 2017 Microsoft Corporation | MIT | inspiration-only |
@@ -173,7 +177,6 @@ Sources that shaped this work without imposing a condition — an idea, a struct
 | [openlibrary.org/isbn/9780321811981](https://openlibrary.org/isbn/9780321811981) | Garr Reynolds, *Presentation Zen*, 2nd ed. (New Riders, 2012) | no licence | inspiration-only |
 | [openlibrary.org/isbn/9780470632017](https://openlibrary.org/isbn/9780470632017) | Nancy Duarte, *Resonate* (Wiley, 2010) | no licence | inspiration-only |
 | [packaging.python.org](https://packaging.python.org/en/latest/specifications/inline-script-metadata/) | — | not recorded | inspiration-only |
-| [peps.python.org](https://peps.python.org/pep-0723/) | — | not recorded | inspiration-only |
 | [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) | Anthropic | Proprietary | inspiration-only |
 | [typing.python.org](https://typing.python.org/en/latest/spec/) | — | not recorded | inspiration-only |
 | [www.openholidaysapi.org](https://www.openholidaysapi.org/en/) | — | not recorded | inspiration-only |

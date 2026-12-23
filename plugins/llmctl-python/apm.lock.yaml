@@ -1,14 +1,14 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-23T07:06:21.221702+00:00'
+  packed_at: '2026-12-23T07:09:11.645972+00:00'
   bundle_files:
-    .claude-plugin/plugin.json: 5f8ab8ddb80d989fcbba145ca8379b1634fffc641fb33fccb59500983f6f9ef5
+    .claude-plugin/plugin.json: d0cd5b89227359c94e8f983dbb5ad08454261d63799e9d45886167d6594a3ebe
     .lsp.json: d146d0dbb707bf1f98a64765a927058c9a48aa79a6ebc89c1621d1a1882d7540
     hooks.json: ba5be5e5028129cc5ceec97be678a9c71eb22a237d16a2c752006fbd4eb120ec
-    hooks/scripts/ruff-format.py: 222551ff966f56596a15826e602cf29dbd3281308f286501f1ac14c18964adba
-    instructions/python.instructions.md: c14dd33e33eff80408b0ac552faf9923933f2ef6fbd0bf07adb5afb1ddbde471
-    plugin.json: 5f8ab8ddb80d989fcbba145ca8379b1634fffc641fb33fccb59500983f6f9ef5
+    hooks/scripts/ruff-format.py: 4a0a71851c6e0b345ab2c9bf874befa42b47ad496cf3edde3d28daa323884104
+    instructions/python.instructions.md: 6a835fbf31524f3ba9bd1f56940f211c9bd0e4baa7fb7ad4c0d27be88ed81ce2
+    plugin.json: d0cd5b89227359c94e8f983dbb5ad08454261d63799e9d45886167d6594a3ebe
     skills/modern-python/LICENSE: 7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297
     skills/modern-python/SKILL.md: ef774b925eb1d1fc12e4f5ddc3f5ad925ecd795315827447228c70cc44c6170c
     skills/modern-python/agents/openai.yaml: f56c544187af5bd3c76f1cd082619644090ab7b6d8abe77d4d3115d39dced5c1
@@ -24,13 +24,15 @@ pack:
     skills/modern-python/references/uv-commands.md: 348cd69e8c780a0c7d54a2fac3c2956c7efe5630229782753da1685416672cdc
     skills/modern-python/templates/dependabot.yml: a85ede8ff9cc3a2f63cb1fba24e65c36a5885ecc95722af15157dc5258f28a12
     skills/modern-python/templates/pre-commit-config.yaml: 18efd067e75cba5fc71705c2f90c548a03c3cded4cd2a7f9b4a1d617e115db0d
-    skills/python-scripts/SKILL.md: 6d2b83df8327adcd69daf581f538dbc645841eeda23d1a5d5942a174bd078dab
-    skills/python-scripts/references/inline-metadata.md: 30e40489731c4168191e8fad47bab1eb3cf8da17ec349407d0bb786299c60e50
-    skills/python-scripts/references/script-template.md: b54fbe7aeb7f5ac09fd8aee004eadcbc0e02380462cb0aaa78a844c3f8e4dd83
-    skills/python-standards/SKILL.md: 388eb10620e4c5f70d0430b5456e22c63a33560380792327a836e0e0673b5297
-    skills/python-standards/references/design.md: 446921fec49ea8aab4b21872d18553a0ae54af1a3aad0be63cbb6d9d83af394d
-    skills/python-standards/references/runtime.md: 399530b0514fa865258bf142254c3788023d1d978fcc01cb50aa815f2eb2d5ee
-    skills/python-standards/references/typing.md: 54afffcc8f46579defe200a3a46c550fc66e37683b7df2dcb6d6545109f94871
+    skills/python-scripts/SKILL.md: 33486b8c85115e1207b9f587afd10532f278fcc4d85af8319feeb90d04e7e2b1
+    skills/python-scripts/references/inline-metadata.md: 6716bdf65328ae8561e72c9553fe6360e8856981b2199a077aa8a780feafb64f
+    skills/python-scripts/references/script-template.md: be9e7baeccdfc95eeb709605ea60227589e7b80558ec75d150841ad4db3dcf09
+    skills/python-standards/SKILL.md: 7b3f0e125ca01e936820ce90214c9d8509181aee1bb9593419fb50d23a9044cb
+    skills/python-standards/references/design.md: fd58ed1e332c1f7fad22e9e788ed1be5c5c510bd7b91fc94cccd4d28828ba123
+    skills/python-standards/references/language-level.md: 18284385d2093fbb167131a7aad436fff161a4cb05687be03e6a7ba95a0263f8
+    skills/python-standards/references/runtime.md: ae4da813a83936e1a1ea4aff3794c498d97b393125e39bab91c59ece1bffc7f0
+    skills/python-standards/references/testing.md: d69165c6429e436272a7042f51c85f975b982de53f8efb86c69f3f519c78659d
+    skills/python-standards/references/typing.md: f619d5303a60944e9efb0854a06b294b3980ef3f22ff006b25682af170d5871e
   renderings: {}
 lockfile_version: '4'
 apm_version: 1.0.0
