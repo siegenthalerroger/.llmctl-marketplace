@@ -1,6 +1,6 @@
 {
   "name": "llmctl-ops",
-  "version": "2026.12.5",
+  "version": "2026.12.6",
   "description": "Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.",
   "author": {
     "name": "siegenthalerroger",

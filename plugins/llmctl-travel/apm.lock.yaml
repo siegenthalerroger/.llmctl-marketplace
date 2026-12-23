@@ -1,11 +1,11 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-21T15:06:49.679862+00:00'
+  packed_at: '2026-12-23T07:06:24.176750+00:00'
   bundle_files:
     .mcp.json: 3d36449bec02673f6453a8f084f6149c54732251e028d0dd72969e64d0c5af9f
     commands/plan-trip.md: e929e5d4e012fb52bb05f548c6a5fc771071e2eea19917881644f2eaff6b7276
-    plugin.json: d15e22916c9f559f0fcf86455ca68d0268881699d6c6ca75c960491cd6d4692a
+    plugin.json: 95e8a814d4d943d3c20cd7621ef5d69d0cfb48ad23412e14307ba4611da88d61
     skills/destination-calendar/SKILL.md: de43b5cd13dba74132b1b899560155fcb9969c4924fe123a6a9418feac04bdc1
     skills/destination-calendar/references/event-classes.md: 146a52956c2deb52043c0389afee8ead79e14e55f0e401e64cc0479146b2673c
     skills/destination-calendar/references/search-protocol.md: bfc7886f118453651b59376d655d61a9efa422e57b00150116ac95b84d65f283

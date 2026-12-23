@@ -1,11 +1,11 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-21T15:06:54.057842+00:00'
+  packed_at: '2026-12-23T07:06:27.657439+00:00'
   bundle_files:
     .mcp.json: 02f0e207cef2924b89c94e1f83931ba6b1ccc2d5f38403d2dd092131549eb29f
     agents/code-reviewer.agent.md: 5bba7bd99d3af2613d2eb901c214f12c5b59a868520ecdbe8462604444ea0ad0
-    plugin.json: 6a1f1dd3cf1e172b1817e47ec4e51ad7bc66704162c2bd847c7c1c8b594e207f
+    plugin.json: c3245b5629dc6bb74383ba211977bd80d907182125ca91575c0bb41be113f683
     skills/lint-fix/LICENSE: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     skills/lint-fix/SKILL.md: bd7f86143dbf4ec5eaa27de51633cf67a9e204d0a276bf11f52ef91c2cbd3a44
     skills/lint-fix/references/fix-protocol.md: e8bdaae655da27144c3e8fa3d810908569a0d3659790d279c95d0468e511cea7
