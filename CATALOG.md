@@ -8,6 +8,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 | --- | --- | --- | --- | --- |
 | [`llmctl-baseline`](#llmctl-baseline) | 2026.12.26 | 10 | 5 | 3 |
 | [`llmctl-design`](#llmctl-design) | 2026.12.6 | 7 | 0 | 0 |
+| [`llmctl-go`](#llmctl-go) | 2026.12.1 | 4 | 0 | 1 |
 | [`llmctl-ops`](#llmctl-ops) | 2026.12.6 | 6 | 0 | 0 |
 | [`llmctl-product`](#llmctl-product) | 2026.12.8 | 2 | 2 | 0 |
 | [`llmctl-python`](#llmctl-python) | 2026.12.8 | 3 | 0 | 0 |
@@ -90,6 +91,31 @@ A harness column is marked where the bundle carries the copy that harness reads:
 | [`designing-typography`](plugins/llmctl-design/skills/designing-typography/SKILL.md) | Sets type by deriving the scale, measure, leading and pairing from the medium, reading distance and content instead of a default face or ratio. | ✓ |  | ✓ | ✓ |
 | [`designing-visual-identities`](plugins/llmctl-design/skills/designing-visual-identities/SKILL.md) | Identity and logo design philosophy rooted in bold simplicity, systematic thinking, and cultural resonance. | ✓ |  | ✓ | ✓ |
 | [`visualising-data`](plugins/llmctl-design/skills/visualising-data/SKILL.md) | Data visualization and information graphics philosophy rooted in graphical integrity, data-ink efficiency, and editorial integration. | ✓ |  | ✓ | ✓ |
+
+## llmctl-go
+
+2026.12.1. Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.
+
+### Skills
+
+| Skill | What it does | Claude | Copilot | Codex | Pi |
+| --- | --- | --- | --- | --- | --- |
+| [`go-concurrency-lifecycle`](plugins/llmctl-go/skills/go-concurrency-lifecycle/SKILL.md) | Use for in-process Go concurrency ownership, cancellation, races, leaks, synchronization, and bounds. | ✓ |  | ✓ | ✓ |
+| [`go-scripts`](plugins/llmctl-go/skills/go-scripts/SKILL.md) | Single-file Go programs run with go run or the sh polyglot line: stdlib-only imports, invocation, the go run exit-code collapse, //go:build helper files inside a module, and the move into a module. | ✓ |  | ✓ | ✓ |
+| [`go-standards`](plugins/llmctl-go/skills/go-standards/SKILL.md) | Go source-text conventions: language level from the go directive, types and zero values, package and API boundaries, errors, resources, concurrency and context, logging, test policy and naming. | ✓ |  | ✓ | ✓ |
+| [`go-tooling`](plugins/llmctl-go/skills/go-tooling/SKILL.md) | Go project tooling: go.mod go and toolchain lines, the tool directive, golangci-lint v2, govulncheck, test and build flags, GoReleaser config, and task-runner and CI entry points. | ✓ |  | ✓ | ✓ |
+
+### Prompts
+
+| Prompt | What it does | Claude | Copilot | Codex | Pi |
+| --- | --- | --- | --- | --- | --- |
+| [`/go-version-bump`](plugins/llmctl-go/commands/go-version-bump.md) | Raises a Go module's go directive to a target release in its own commit, runs go fix and the check set. | ✓ |  | ✓ | ✓ |
+
+### Instructions
+
+| Instruction | What it does | Claude | Copilot | Codex | Pi |
+| --- | --- | --- | --- | --- | --- |
+| [`go`](plugins/llmctl-go/instructions/go.instructions.md) | Loads the Go standards core before editing .go, go.mod or go.work files, and the script or tooling skills only when the task needs them. Files matching `**/*.go, **/go.mod, **/go.work`. |  | ✓ |  |  |
 
 ## llmctl-ops
 

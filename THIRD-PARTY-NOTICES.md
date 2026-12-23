@@ -63,6 +63,30 @@ Each file above is a **modification** of its upstream. Where the upstream is Apa
 
 Each file above is a **modification** of its upstream. Where the upstream is Apache-2.0 or CC-BY-SA-4.0, this line is the statement of changes those licences require.
 
+## llmctl-go-2026.12.1
+
+### Vendored dependencies
+
+| Skill | Upstream | Licence | Copyright | Commit |
+| --- | --- | --- | --- | --- |
+| `go-concurrency-lifecycle` | [ashwingopalsamy/golangskills.com](https://github.com/ashwingopalsamy/golangskills.com) | Apache-2.0 | Copyright 2026 Ashwin Gopalsamy | `5ecddc0c30ab` |
+
+### Adapted content
+
+| File | Licensed as | Upstream | Upstream licence | Copyright |
+| --- | --- | --- | --- | --- |
+| `skills/go-standards/SKILL.md` | CC-BY-SA-4.0 | [xobotyi/cc-foundry](https://github.com/xobotyi/cc-foundry) — [`plugins/golang/skills/golang/SKILL.md#L117-L137`](https://github.com/xobotyi/cc-foundry/blob/a112645863b7423438173367b3f8d8b1c3471b09/plugins/golang/skills/golang/SKILL.md#L117-L137) | MIT (partly-derived) | Copyright (c) 2026 Anton Zinovyev |
+| `skills/go-standards/references/project-skills.md` | CC-BY-SA-4.0 | [spf13/go-skills](https://github.com/spf13/go-skills) — [`afero/SKILL.md`](https://github.com/spf13/go-skills/blob/383c2f8916313b7f1260a6d15d92a468e4ecc89e/afero/SKILL.md) | MIT (partly-derived) | Copyright (c) 2026 Steve Francia |
+| `skills/go-standards/references/project-skills.md` | CC-BY-SA-4.0 | [spf13/go-skills](https://github.com/spf13/go-skills) — [`cobra-viper/SKILL.md`](https://github.com/spf13/go-skills/blob/383c2f8916313b7f1260a6d15d92a468e4ecc89e/cobra-viper/SKILL.md) | MIT (partly-derived) | Copyright (c) 2026 Steve Francia |
+| `skills/go-standards/references/project-skills.md` | CC-BY-SA-4.0 | [spf13/go-skills](https://github.com/spf13/go-skills) — [`go-release/SKILL.md`](https://github.com/spf13/go-skills/blob/383c2f8916313b7f1260a6d15d92a468e4ecc89e/go-release/SKILL.md) | MIT (partly-derived) | Copyright (c) 2026 Steve Francia |
+| `skills/go-standards/references/runtime.md` | CC-BY-SA-4.0 | [cosmix/loom](https://github.com/cosmix/loom) — [`skills/loom-golang/SKILL.md`](https://github.com/cosmix/loom/blob/41ad00a80704553c36a93bea5eb25b1603457bd9/skills/loom-golang/SKILL.md) | MIT (partly-derived) | Copyright (c) 2026 Dimosthenis Kaponis |
+| `skills/go-standards/references/runtime.md` | CC-BY-SA-4.0 | [leeovery/agentic-skills](https://github.com/leeovery/agentic-skills) — [`go/skills/go-errors/SKILL.md#L59-L72`](https://github.com/leeovery/agentic-skills/blob/8fa2f27054d05ce007c37b09f60594c032543c12/go/skills/go-errors/SKILL.md#L59-L72) | MIT (partly-derived) | Copyright (c) 2025 Lee Overy |
+| `skills/go-standards/references/runtime.md` | CC-BY-SA-4.0 | [spf13/go-skills](https://github.com/spf13/go-skills) — [`go/SKILL.md`](https://github.com/spf13/go-skills/blob/383c2f8916313b7f1260a6d15d92a468e4ecc89e/go/SKILL.md) | MIT (partly-derived) | Copyright (c) 2026 Steve Francia |
+| `skills/go-tooling/references/testing.md` | CC-BY-SA-4.0 | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) — [`skills/golang-testing/SKILL.md#L145-L171`](https://github.com/samber/cc-skills-golang/blob/545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf/skills/golang-testing/SKILL.md#L145-L171) | MIT (partly-derived) | Copyright (c) 2026 Samuel Berthe |
+| `skills/go-tooling/references/testing.md` | CC-BY-SA-4.0 | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) — [`skills/golang-testing/SKILL.md#L265`](https://github.com/samber/cc-skills-golang/blob/545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf/skills/golang-testing/SKILL.md#L265) | MIT (partly-derived) | Copyright (c) 2026 Samuel Berthe |
+
+Each file above is a **modification** of its upstream. Where the upstream is Apache-2.0 or CC-BY-SA-4.0, this line is the statement of changes those licences require.
+
 ## llmctl-ops-2026.12.6
 
 ### Vendored dependencies
@@ -142,22 +166,29 @@ Sources that shaped this work without imposing a condition — an idea, a struct
 | [agents.md](https://agents.md/) | — | not recorded | inspiration-only |
 | [agentskills.io](https://agentskills.io/) | Copyright the Agent Skills authors | Apache-2.0 | inspiration-only |
 | [arxiv.org](https://arxiv.org/abs/2612.02421) | — | not recorded | inspiration-only |
+| [book.kubebuilder.io](https://book.kubebuilder.io/cronjob-tutorial/writing-tests) | — | not recorded | inspiration-only |
 | [claude.com](https://claude.com/docs/plugins/platform-support) | Anthropic | Proprietary | inspiration-only |
 | [code.claude.com](https://code.claude.com/docs/en/plugins/loading) | Anthropic | Proprietary | inspiration-only |
 | [code.visualstudio.com](https://code.visualstudio.com/docs/agent-customization/hooks) | Microsoft Corporation | Proprietary | inspiration-only |
 | [developers.openai.com](https://developers.openai.com/plugins/build/plugins) | OpenAI | Proprietary | inspiration-only |
+| [docs.docker.com](https://docs.docker.com/reference/dockerfile/) | — | not recorded | inspiration-only |
 | [docs.github.com](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-plugin-reference) | GitHub, Inc. | Proprietary | inspiration-only |
+| [docs.renovatebot.com](https://docs.renovatebot.com/modules/manager/gomod/) | — | not recorded | inspiration-only |
+| [CycloneDX/cyclonedx-gomod](https://github.com/CycloneDX/cyclonedx-gomod) | — | not recorded | inspiration-only |
 | [Myndex/apca-w3](https://github.com/Myndex/apca-w3) | Copyright © 2019-2023 Andrew Somers and/or Myndex™. All Rights Reserved. | W3C-20150513 | inspiration-only |
 | [Vinayak-Shukla-03/anti-ai-slop](https://github.com/Vinayak-Shukla-03/anti-ai-slop) | Copyright (c) 2026 Vinayak Shukla | MIT | inspiration-only |
 | [apljacob/travel-agent](https://github.com/apljacob/travel-agent) | Copyright (c) 2026 Jacob Cassar | CC-BY-NC-4.0 | structural-echo |
 | [arisng/github-copilot-fc](https://github.com/arisng/github-copilot-fc) | arisng | no licence | inspiration-only |
 | [astral-sh/ty](https://github.com/astral-sh/ty) | — | not recorded | inspiration-only |
 | [astral-sh/uv](https://github.com/astral-sh/uv) | — | not recorded | inspiration-only |
+| [cosmix/loom](https://github.com/cosmix/loom) | Copyright (c) 2026 Dimosthenis Kaponis | MIT | inspiration-only |
 | [dadav/helm-schema](https://github.com/dadav/helm-schema) | Copyright (c) 2023 dadav | MIT | inspiration-only |
 | [earendil-works/pi](https://github.com/earendil-works/pi) | — | not recorded | inspiration-only |
+| [eduardo-sl/go-agent-skills](https://github.com/eduardo-sl/go-agent-skills) | — | not recorded | inspiration-only |
 | [funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design) | Copyright (c) 2026 ungspirit | MIT | inspiration-only |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | Copyright GitHub, Inc. | MIT | inspiration-only |
 | [github/copilot-cli](https://github.com/github/copilot-cli) | — | not recorded | inspiration-only |
+| [google/osv-scanner](https://github.com/google/osv-scanner) | — | not recorded | inspiration-only |
 | [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | Copyright (c) 2014 - 2022 Knut Sveidqvist | MIT | inspiration-only |
 | [microsoft/apm](https://github.com/microsoft/apm) | — | not recorded | inspiration-only |
 | [nager/Nager.Date](https://github.com/nager/Nager.Date) | — | not recorded | inspiration-only |
@@ -166,18 +197,34 @@ Sources that shaped this work without imposing a condition — an idea, a struct
 | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | — | not recorded | inspiration-only |
 | [python/cpython](https://github.com/python/cpython) | — | not recorded | inspiration-only |
 | [python/peps](https://github.com/python/peps) | — | not recorded | inspiration-only |
+| [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) | Copyright (c) 2026 Samuel Berthe | MIT | inspiration-only |
+| [sayeed1999/agent-skills](https://github.com/sayeed1999/agent-skills) | Copyright (c) 2026 Md. Sayeed Rahman | MIT | inspiration-only |
+| [spf13/go-skills](https://github.com/spf13/go-skills) | Copyright (c) 2026 Steve Francia | MIT | inspiration-only |
+| [stretchr/testify](https://github.com/stretchr/testify) | — | not recorded | inspiration-only |
+| [trailofbits/skills](https://github.com/trailofbits/skills) | Trail of Bits | CC-BY-SA-4.0 | structural-echo |
+| [uber-go/guide](https://github.com/uber-go/guide) | — | not recorded | inspiration-only |
+| [xobotyi/cc-foundry](https://github.com/xobotyi/cc-foundry) | Copyright (c) 2026 Anton Zinovyev | MIT | inspiration-only |
 | [yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) | yetone/kill-ai-slop contributors | Apache-2.0 | inspiration-only |
+| [go.dev](https://go.dev/ref/mod) | — | not recorded | inspiration-only |
+| [golangci-lint.run](https://golangci-lint.run/docs/product/migration-guide/) | — | not recorded | inspiration-only |
+| [google.github.io](https://google.github.io/styleguide/go/guide) | — | not recorded | inspiration-only |
+| [goreleaser.com](https://goreleaser.com/customization/builds/go/) | — | not recorded | inspiration-only |
 | [guykawasaki.com](https://guykawasaki.com/the_102030_rule/) | Guy Kawasaki, *The 10/20/30 Rule of PowerPoint* | no licence | inspiration-only |
 | [helm.sh](https://helm.sh/docs/topics/charts/) | Copyright (c) 2017 Microsoft Corporation | MIT | inspiration-only |
 | [home-affairs.ec.europa.eu](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa_en) | — | not recorded | inspiration-only |
+| [kubernetes.io](https://kubernetes.io/docs/concepts/workloads/pods/pod-termination/) | — | not recorded | inspiration-only |
 | [learn.chatgpt.com](https://learn.chatgpt.com/docs/hooks) | — | not recorded | inspiration-only |
 | [mermaid.js.org](https://mermaid.js.org/intro/syntax-reference.html) | Copyright (c) 2014 - 2022 Knut Sveidqvist | MIT | inspiration-only |
 | [microsoft.github.io](https://microsoft.github.io/apm/producer/write-primitives/) | Microsoft Corporation | Proprietary | inspiration-only |
+| [onsi.github.io](https://onsi.github.io/ginkgo/) | — | not recorded | inspiration-only |
 | [openlibrary.org/isbn/9780273710516](https://openlibrary.org/isbn/9780273710516) | Barbara Minto, *The Pyramid Principle*, 3rd ed. (Pearson, 2009) | no licence | inspiration-only |
 | [openlibrary.org/isbn/9780321811981](https://openlibrary.org/isbn/9780321811981) | Garr Reynolds, *Presentation Zen*, 2nd ed. (New Riders, 2012) | no licence | inspiration-only |
 | [openlibrary.org/isbn/9780470632017](https://openlibrary.org/isbn/9780470632017) | Nancy Duarte, *Resonate* (Wiley, 2010) | no licence | inspiration-only |
+| [opentelemetry.io](https://opentelemetry.io/docs/specs/otel/context/env-carriers/) | — | not recorded | inspiration-only |
 | [packaging.python.org](https://packaging.python.org/en/latest/specifications/inline-script-metadata/) | — | not recorded | inspiration-only |
+| [pkg.go.dev](https://pkg.go.dev/flag) | — | not recorded | inspiration-only |
 | [platform.claude.com](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) | Anthropic | Proprietary | inspiration-only |
+| [pubs.opengroup.org](https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap11.html) | — | not recorded | inspiration-only |
 | [typing.python.org](https://typing.python.org/en/latest/spec/) | — | not recorded | inspiration-only |
 | [www.openholidaysapi.org](https://www.openholidaysapi.org/en/) | — | not recorded | inspiration-only |
 

@@ -4,6 +4,47 @@ What changed in the marketplace's Pi package, one section per package version, n
 
 ## 2026.12.26 (2026-12-23)
 
+### llmctl-go 2026.12.1 (2026-12-23)
+
+Commits in `packages/go` since the start of the package.
+
+##### Features
+
+- feat(go): add a command lifecycle reference for every Go program (`95684e8`)
+- feat(go): add the go-gopls skill and the format and build-gate hooks (`86c0c53`)
+- feat(go): add go-tooling, go-scripts and the go-version-bump prompt (`3bac5cd`)
+- feat(go): add the go-standards skill and the Go loader (`6969308`)
+
+##### Fixes
+
+- fix(go): map ENOEXEC to 126 and scan binaries with the pinned tool (`2d9be52`)
+- fix(go): apply review round 3 and the vetted upstream advice (`f1c10d3`)
+- fix(go): apply the review to go-tooling, go-scripts and the bump prompt (`0cc714a`)
+- fix(go): resolve build-gate paths from the git root (`6910c63`)
+
+##### Other changes
+
+- build(go): serve go.mod and go.work from gopls (`fc58cfa`)
+- refactor(go): drop the go-tooling templates and make the bump user-only (`c1dff90`)
+- refactor(go): remove the format and build-gate hooks (`b174c24`)
+- build(go): ship go-concurrency-lifecycle and the gopls language server (`071b744`)
+- refactor(go): cut go-standards to a core with a task index (`c95f630`)
+- build(go): add the manifest, upstream Go skills and the gopls MCP server (`816a55c`)
+
+#### Release notes
+
+##### #71 feat(go): add the llmctl-go package
+
+New `llmctl-go` package for Go projects:
+- Source standards (with a command lifecycle reference), tooling and single-file program skills, loaded by a path-scoped Go loader.
+- The gopls language server for `.go`, `go.mod` and `go.work` files.
+- A user-only `/go-version-bump` command.
+- The upstream `go-concurrency-lifecycle` skill.
+
+Install with `apm install siegenthalerroger/.llmctl/packages/go`. Needs `go` and `gopls` on PATH.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
 ### llmctl-python 2026.12.8 (2026-12-23)
 
 Commits in `packages/python` since llmctl-python@2026.12.7.

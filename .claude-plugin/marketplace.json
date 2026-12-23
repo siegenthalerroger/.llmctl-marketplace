@@ -24,6 +24,13 @@
       "source": "./plugins/llmctl-design"
     },
     {
+      "name": "llmctl-go",
+      "description": "Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.",
+      "version": "2026.12.1",
+      "category": "Development",
+      "source": "./plugins/llmctl-go"
+    },
+    {
       "name": "llmctl-ops",
       "description": "Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.",
       "version": "2026.12.6",

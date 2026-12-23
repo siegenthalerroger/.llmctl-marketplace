@@ -1,0 +1,15 @@
+{
+  "lspServers": {
+    "gopls": {
+      "command": "gopls",
+      "fileExtensions": {
+        ".go": "go",
+        ".mod": "go.mod",
+        ".work": "go.work"
+      },
+      "args": [
+        "serve"
+      ]
+    }
+  }
+}

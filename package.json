@@ -13,6 +13,7 @@
       "!plugins/llmctl-baseline/skills/reflect",
       "!plugins/llmctl-baseline/skills/setup-lsp",
       "!plugins/llmctl-baseline/skills/setup-mcp",
+      "!plugins/llmctl-go/skills/go-version-bump",
       "!plugins/llmctl-travel/skills/plan-trip"
     ],
     "prompts": [

@@ -1,0 +1,35 @@
+{
+  "name": "llmctl-go",
+  "version": "2026.12.1",
+  "description": "Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.",
+  "author": {
+    "name": "siegenthalerroger",
+    "url": "https://github.com/siegenthalerroger"
+  },
+  "license": "Apache-2.0 AND CC-BY-SA-4.0 AND MIT",
+  "homepage": "https://github.com/siegenthalerroger/.llmctl-marketplace",
+  "repository": "https://github.com/siegenthalerroger/.llmctl",
+  "keywords": [
+    "skills",
+    "go",
+    "golang",
+    "gopls",
+    "golangci-lint",
+    "govulncheck",
+    "modules"
+  ],
+  "displayName": "llmctl Go",
+  "lspServers": {
+    "gopls": {
+      "args": [
+        "serve"
+      ],
+      "command": "gopls",
+      "extensionToLanguage": {
+        ".go": "go",
+        ".mod": "go.mod",
+        ".work": "go.work"
+      }
+    }
+  }
+}

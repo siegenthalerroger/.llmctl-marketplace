@@ -15,6 +15,7 @@ Plugins for Claude Code, GitHub Copilot, Codex and Pi. Each plugin is a director
 
 - [llmctl-baseline](plugins/llmctl-baseline/): Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
 - [llmctl-design](plugins/llmctl-design/): Collaborative design work; direction-setting, colour, typography and presentation skills, plus layout, identity and data-visualisation practice.
+- [llmctl-go](plugins/llmctl-go/): Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.
 - [llmctl-ops](plugins/llmctl-ops/): Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.
 - [llmctl-product](plugins/llmctl-product/): Epic and feature PRD authoring, plus product-manager and UX-expert agents. Very Barebones!
 - [llmctl-python](plugins/llmctl-python/): Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
@@ -40,6 +41,10 @@ Plugins for Claude Code, GitHub Copilot, Codex and Pi. Each plugin is a director
 - [llmctl-design:designing-typography](plugins/llmctl-design/skills/designing-typography/SKILL.md): Sets type by deriving the scale, measure, leading and pairing from the medium, reading distance and content instead of a default face or ratio.
 - [llmctl-design:designing-visual-identities](plugins/llmctl-design/skills/designing-visual-identities/SKILL.md): Identity and logo design philosophy rooted in bold simplicity, systematic thinking, and cultural resonance.
 - [llmctl-design:visualising-data](plugins/llmctl-design/skills/visualising-data/SKILL.md): Data visualization and information graphics philosophy rooted in graphical integrity, data-ink efficiency, and editorial integration.
+- [llmctl-go:go-concurrency-lifecycle](plugins/llmctl-go/skills/go-concurrency-lifecycle/SKILL.md): Use for in-process Go concurrency ownership, cancellation, races, leaks, synchronization, and bounds.
+- [llmctl-go:go-scripts](plugins/llmctl-go/skills/go-scripts/SKILL.md): Single-file Go programs run with go run or the sh polyglot line: stdlib-only imports, invocation, the go run exit-code collapse, //go:build helper files inside a module, and the move into a module.
+- [llmctl-go:go-standards](plugins/llmctl-go/skills/go-standards/SKILL.md): Go source-text conventions: language level from the go directive, types and zero values, package and API boundaries, errors, resources, concurrency and context, logging, test policy and naming.
+- [llmctl-go:go-tooling](plugins/llmctl-go/skills/go-tooling/SKILL.md): Go project tooling: go.mod go and toolchain lines, the tool directive, golangci-lint v2, govulncheck, test and build flags, GoReleaser config, and task-runner and CI entry points.
 - [llmctl-ops:helm-charts](plugins/llmctl-ops/skills/helm-charts/SKILL.md): Helm chart structure, dependencies, library charts and failed installs or upgrades: Chart.yaml, subcharts, third-party charts, and why a release is not taking effect.
 - [llmctl-ops:helm-templates](plugins/llmctl-ops/skills/helm-templates/SKILL.md): Authors Helm chart templates: named templates in _helpers.tpl, Go template patterns (include, toYaml, nindent), whitespace control, Helm hooks and template linting and unit tests.
 - [llmctl-ops:helm-values](plugins/llmctl-ops/skills/helm-values/SKILL.md): Authors values.yaml in Helm charts with the helm-docs comment and helm-schema annotation every value needs, and generates values.schema.json and the README from them.
@@ -77,6 +82,7 @@ Plugins for Claude Code, GitHub Copilot, Codex and Pi. Each plugin is a director
 - [llmctl-baseline:/reflect](plugins/llmctl-baseline/commands/reflect.md): Reflects on the current conversation and folds what it taught back into the steering files that produced the behaviour, tracing a file installed from a plugin marketplace to the source it was packed from.
 - [llmctl-baseline:/setup-lsp](plugins/llmctl-baseline/commands/setup-lsp.md): Converts language server definitions — server names, a pasted LSP config or a path to one — into an apm.yml dependencies.lsp block.
 - [llmctl-baseline:/setup-mcp](plugins/llmctl-baseline/commands/setup-mcp.md): Converts MCP server definitions — pasted config or an mcp.json path — into an apm.yml dependencies.mcp block with every secret moved to a ${VAR} placeholder.
+- [llmctl-go:/go-version-bump](plugins/llmctl-go/commands/go-version-bump.md): Raises a Go module's go directive to a target release in its own commit, runs go fix and the check set.
 - [llmctl-travel:/plan-trip](plugins/llmctl-travel/commands/plan-trip.md): Starts a trip plan from a brief: intake, the destination timing check before dates are fixed, positioned options, logistics, itinerary and a dated reservation tracker.
 
 ## Optional
