@@ -1,14 +1,14 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-23T07:09:11.645972+00:00'
+  packed_at: '2026-12-24T08:25:25.161538+00:00'
   bundle_files:
-    .claude-plugin/plugin.json: d0cd5b89227359c94e8f983dbb5ad08454261d63799e9d45886167d6594a3ebe
+    .claude-plugin/plugin.json: d0f3be6ede70e7935f4b84347b173faa190ac5e381e6a988b9f8510c579490c9
     .lsp.json: d146d0dbb707bf1f98a64765a927058c9a48aa79a6ebc89c1621d1a1882d7540
     hooks.json: ba5be5e5028129cc5ceec97be678a9c71eb22a237d16a2c752006fbd4eb120ec
     hooks/scripts/ruff-format.py: 4a0a71851c6e0b345ab2c9bf874befa42b47ad496cf3edde3d28daa323884104
-    instructions/python.instructions.md: 6a835fbf31524f3ba9bd1f56940f211c9bd0e4baa7fb7ad4c0d27be88ed81ce2
-    plugin.json: d0cd5b89227359c94e8f983dbb5ad08454261d63799e9d45886167d6594a3ebe
+    instructions/python.instructions.md: d87a7367ffa945d4d11a159026fd8cdf376b701c8ffc9e8deeacba4b84ff6c5b
+    plugin.json: d0f3be6ede70e7935f4b84347b173faa190ac5e381e6a988b9f8510c579490c9
     skills/modern-python/LICENSE: 7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297
     skills/modern-python/SKILL.md: ef774b925eb1d1fc12e4f5ddc3f5ad925ecd795315827447228c70cc44c6170c
     skills/modern-python/agents/openai.yaml: f56c544187af5bd3c76f1cd082619644090ab7b6d8abe77d4d3115d39dced5c1
@@ -27,7 +27,7 @@ pack:
     skills/python-scripts/SKILL.md: 33486b8c85115e1207b9f587afd10532f278fcc4d85af8319feeb90d04e7e2b1
     skills/python-scripts/references/inline-metadata.md: 6716bdf65328ae8561e72c9553fe6360e8856981b2199a077aa8a780feafb64f
     skills/python-scripts/references/script-template.md: be9e7baeccdfc95eeb709605ea60227589e7b80558ec75d150841ad4db3dcf09
-    skills/python-standards/SKILL.md: 7b3f0e125ca01e936820ce90214c9d8509181aee1bb9593419fb50d23a9044cb
+    skills/python-standards/SKILL.md: 3557054b223e1432993d3a984cc7850f0f3de9164bce244b41e5c00c9d03f5f5
     skills/python-standards/references/design.md: fd58ed1e332c1f7fad22e9e788ed1be5c5c510bd7b91fc94cccd4d28828ba123
     skills/python-standards/references/language-level.md: 18284385d2093fbb167131a7aad436fff161a4cb05687be03e6a7ba95a0263f8
     skills/python-standards/references/runtime.md: ae4da813a83936e1a1ea4aff3794c498d97b393125e39bab91c59ece1bffc7f0

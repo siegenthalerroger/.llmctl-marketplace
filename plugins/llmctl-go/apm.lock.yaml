@@ -1,12 +1,12 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-23T07:12:48.592424+00:00'
+  packed_at: '2026-12-24T08:25:20.282604+00:00'
   bundle_files:
     .lsp.json: 31f71d8191e11f41fbbfebbb48f6948cd19df0b4c7b1ceb5a2b6fbecef910b34
     commands/go-version-bump.md: 3d4f9cffd1d0890aa7c78b5ee1add26c4d8ff8c744cd2803f24f68ca9a6bee65
     instructions/go.instructions.md: a97331c1f65c5896e3b43ca61586a05d4a02dea6d9eec8574e2c2ef9c26e7309
-    plugin.json: 965f3ad351b2b47da3966d43b596dfc1e426eb3cd40b06c1a4df05b7949640c8
+    plugin.json: 043b31e59355388e4d3d1c55c385fb6ba086ee08b2d507c1fc94c5c13266bf36
     skills/go-concurrency-lifecycle/LICENSE: cfcbcc1445506ef418c51e5c5a412deee7c088ce3d878a380c8a289393392b5e
     skills/go-concurrency-lifecycle/SKILL.md: cf48dad71bb2b122b0d313f5522e49d57b2168b078db2f9acd4191f08ed7b28d
     skills/go-concurrency-lifecycle/agents/openai.yaml: 856ed7a8368f663643c3b93cd8e73d44e41041986b6ea5a2cff3556c08533b25
@@ -24,7 +24,7 @@ pack:
     skills/go-standards/references/performance.md: 913019095fbc8748e5f8104e57acf27988ceb2683412b595bb55b27b3d46d054
     skills/go-standards/references/project-skills.md: fde0a202d805351bb7ebc675b83eeb7f92f012eea1becf4ca183abd238d4f59d
     skills/go-standards/references/runtime.md: 9d9046384bca39a3cd76267d37f15c9525bfd0e83104e4ec12e8a2b91e7338c4
-    skills/go-tooling/SKILL.md: 74c53876f5da9c6bcd4aa0fa344e5e70a011ce8685eeb2e45b742cff5bd30cc3
+    skills/go-tooling/SKILL.md: 0f1ea7f28a2394279be06e91a72f5052124d0e8fbbb61df2f1789849c582538d
     skills/go-tooling/references/bootstrap-and-layout.md: af4a172c821a19643649c0e740fea6583f134423ef8bec3242cedd60e07b66e0
     skills/go-tooling/references/build-and-release.md: 016a9effb0c2d5450142b6eea7a77a1d7d037790c227c2f8e0508f06036ae3c0
     skills/go-tooling/references/lint-and-format.md: 51ad32eb85b596ce759e86a60f4333744cd84f7793d4c2a03276a5c2d297a34b

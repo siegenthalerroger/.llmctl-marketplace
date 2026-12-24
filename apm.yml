@@ -37,7 +37,7 @@ marketplace:
       category: Design
     - name: llmctl-go
       source: ./plugins/llmctl-go
-      version: 2026.12.1
+      version: 2026.12.2
       description: Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.
       category: Development
     - name: llmctl-ops
@@ -52,7 +52,7 @@ marketplace:
       category: Product
     - name: llmctl-python
       source: ./plugins/llmctl-python
-      version: 2026.12.8
+      version: 2026.12.9
       description: Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
       category: Development
     - name: llmctl-travel

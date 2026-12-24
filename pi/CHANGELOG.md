@@ -4,6 +4,38 @@ What changed in the marketplace's Pi package, one section per package version, n
 
 ## 2026.12.27 (2026-12-24)
 
+### llmctl-python 2026.12.9 (2026-12-24)
+
+Commits in `packages/python` since llmctl-python@2026.12.8.
+
+##### Documentation
+
+- docs: point the Go and Python skills to git hooks for locally enforced checks (#159) (`be3639f`)
+
+#### Release notes
+
+##### #159 docs: point the Go and Python skills to git hooks for locally enforced checks
+
+The `go-tooling` and `python-standards` skills now tell the agent to use the project's own git hook runner (for example `lefthook.yml` or `.pre-commit-config.yaml`) when a project asks for formatting and lint checks to run on commit. Nothing is added to a project that does not ask for it.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+### llmctl-go 2026.12.2 (2026-12-24)
+
+Commits in `packages/go` since llmctl-go@2026.12.1.
+
+##### Documentation
+
+- docs: point the Go and Python skills to git hooks for locally enforced checks (#159) (`be3639f`)
+
+#### Release notes
+
+##### #159 docs: point the Go and Python skills to git hooks for locally enforced checks
+
+The `go-tooling` and `python-standards` skills now tell the agent to use the project's own git hook runner (for example `lefthook.yml` or `.pre-commit-config.yaml`) when a project asks for formatting and lint checks to run on commit. Nothing is added to a project that does not ask for it.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
 ### llmctl-baseline 2026.12.27 (2026-12-24)
 
 Commits in `packages/baseline` since llmctl-baseline@2026.12.26.

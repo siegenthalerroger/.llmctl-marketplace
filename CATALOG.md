@@ -8,10 +8,10 @@ A harness column is marked where the bundle carries the copy that harness reads:
 | --- | --- | --- | --- | --- |
 | [`llmctl-baseline`](#llmctl-baseline) | 2026.12.27 | 10 | 5 | 3 |
 | [`llmctl-design`](#llmctl-design) | 2026.12.6 | 7 | 0 | 0 |
-| [`llmctl-go`](#llmctl-go) | 2026.12.1 | 4 | 0 | 1 |
+| [`llmctl-go`](#llmctl-go) | 2026.12.2 | 4 | 0 | 1 |
 | [`llmctl-ops`](#llmctl-ops) | 2026.12.6 | 6 | 0 | 0 |
 | [`llmctl-product`](#llmctl-product) | 2026.12.8 | 2 | 2 | 0 |
-| [`llmctl-python`](#llmctl-python) | 2026.12.8 | 3 | 0 | 0 |
+| [`llmctl-python`](#llmctl-python) | 2026.12.9 | 3 | 0 | 0 |
 | [`llmctl-travel`](#llmctl-travel) | 2026.12.7 | 4 | 0 | 1 |
 | [`llmctl-workflow`](#llmctl-workflow) | 2026.12.9 | 5 | 1 | 0 |
 
@@ -94,7 +94,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-go
 
-2026.12.1. Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.
+2026.12.2. Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.
 
 ### Skills
 
@@ -168,7 +168,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-python
 
-2026.12.8. Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
+2026.12.9. Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
 
 ### Skills
 

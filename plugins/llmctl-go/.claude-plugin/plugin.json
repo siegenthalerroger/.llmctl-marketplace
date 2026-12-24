@@ -1,6 +1,6 @@
 {
   "name": "llmctl-go",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "description": "Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.",
   "author": {
     "name": "siegenthalerroger",

@@ -197,6 +197,22 @@ Commits in `packages/design` since llmctl-design@2026.9.2.
 
 ## llmctl-go
 
+### 2026.12.2 (2026-12-24)
+
+Commits in `packages/go` since llmctl-go@2026.12.1.
+
+##### Documentation
+
+- docs: point the Go and Python skills to git hooks for locally enforced checks (#159) (`be3639f`)
+
+#### Release notes
+
+##### #159 docs: point the Go and Python skills to git hooks for locally enforced checks
+
+The `go-tooling` and `python-standards` skills now tell the agent to use the project's own git hook runner (for example `lefthook.yml` or `.pre-commit-config.yaml`) when a project asks for formatting and lint checks to run on commit. Nothing is added to a project that does not ask for it.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
 ### 2026.12.1 (2026-12-23)
 
 Commits in `packages/go` since the start of the package.
@@ -394,6 +410,22 @@ Commits in `packages/product` since llmctl-product@2026.9.3.
 
 ## llmctl-python
 
+### 2026.12.9 (2026-12-24)
+
+Commits in `packages/python` since llmctl-python@2026.12.8.
+
+##### Documentation
+
+- docs: point the Go and Python skills to git hooks for locally enforced checks (#159) (`be3639f`)
+
+#### Release notes
+
+##### #159 docs: point the Go and Python skills to git hooks for locally enforced checks
+
+The `go-tooling` and `python-standards` skills now tell the agent to use the project's own git hook runner (for example `lefthook.yml` or `.pre-commit-config.yaml`) when a project asks for formatting and lint checks to run on commit. Nothing is added to a project that does not ask for it.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
 ### 2026.12.8 (2026-12-23)
 
 Commits in `packages/python` since llmctl-python@2026.12.7.
@@ -487,14 +519,6 @@ Commits in `packages/python` since llmctl-python@2026.12.1.
 ##### Fixes
 
 - fix: match Pi's lowercase write tool in the edit hooks (`ff26e8f`)
-
-### 2026.12.1 (2026-12-14)
-
-Commits in `packages/python` since llmctl-python@2026.9.4.
-
-##### Breaking changes
-
-- docs!: move every skill, agent and prompt description to the new shape (`8affa09`)
 
 ## llmctl-travel
 

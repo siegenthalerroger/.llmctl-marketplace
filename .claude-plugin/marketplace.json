@@ -26,7 +26,7 @@
     {
       "name": "llmctl-go",
       "description": "Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.",
-      "version": "2026.12.1",
+      "version": "2026.12.2",
       "category": "Development",
       "source": "./plugins/llmctl-go"
     },
@@ -47,7 +47,7 @@
     {
       "name": "llmctl-python",
       "description": "Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.",
-      "version": "2026.12.8",
+      "version": "2026.12.9",
       "category": "Development",
       "source": "./plugins/llmctl-python"
     },
