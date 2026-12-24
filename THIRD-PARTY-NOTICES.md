@@ -117,7 +117,7 @@ Each file above is a **modification** of its upstream. Where the upstream is Apa
 
 Each file above is a **modification** of its upstream. Where the upstream is Apache-2.0 or CC-BY-SA-4.0, this line is the statement of changes those licences require.
 
-## llmctl-python-2026.12.9
+## llmctl-python-2026.12.10
 
 ### Vendored dependencies
 

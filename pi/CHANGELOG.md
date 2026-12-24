@@ -4,6 +4,28 @@ What changed in the marketplace's Pi package, one section per package version, n
 
 ## 2026.12.27 (2026-12-24)
 
+### llmctl-python 2026.12.10 (2026-12-24)
+
+Commits in `packages/python` since llmctl-python@2026.12.9.
+
+##### Other changes
+
+- refactor(python): remove the ruff-format hook (#162) (`9c29a68`)
+
+#### Release notes
+
+##### #162 refactor(python): remove the ruff-format hook
+
+`llmctl-python` no longer formats a Python file after the assistant edits it. The edit-time hook is removed, so an edit made by the assistant is no longer reformatted with ruff.
+
+To keep formatting, do one of these in your own project:
+
+- Add a git hook with prek. Copy the `modern-python` skill's template, `templates/pre-commit-config.yaml`, to your repository root as `.pre-commit-config.yaml`. Replace every `<latest>` with a real release version first, since each `rev:` must be a pinned version. Trim the security hooks you do not want, then run `prek install` (install prek with `uv tool install prek`; the skill's `references/prek.md` lists the commands).
+- Turn on format-on-save in your editor, with ruff as the formatter.
+- Run `ruff format --check` in CI so unformatted code fails the build.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
 ### llmctl-python 2026.12.9 (2026-12-24)
 
 Commits in `packages/python` since llmctl-python@2026.12.8.

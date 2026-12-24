@@ -22,7 +22,6 @@
     "extensions": [
       "./pi/extensions/llmctl-baseline.ts",
       "./pi/extensions/llmctl-ops.ts",
-      "./pi/extensions/llmctl-python.ts",
       "./pi/extensions/llmctl-travel.ts",
       "./pi/extensions/llmctl-workflow.ts"
     ],

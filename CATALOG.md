@@ -11,7 +11,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 | [`llmctl-go`](#llmctl-go) | 2026.12.2 | 4 | 0 | 1 |
 | [`llmctl-ops`](#llmctl-ops) | 2026.12.6 | 6 | 0 | 0 |
 | [`llmctl-product`](#llmctl-product) | 2026.12.8 | 2 | 2 | 0 |
-| [`llmctl-python`](#llmctl-python) | 2026.12.9 | 3 | 0 | 0 |
+| [`llmctl-python`](#llmctl-python) | 2026.12.10 | 3 | 0 | 0 |
 | [`llmctl-travel`](#llmctl-travel) | 2026.12.7 | 4 | 0 | 1 |
 | [`llmctl-workflow`](#llmctl-workflow) | 2026.12.9 | 5 | 1 | 0 |
 
@@ -168,7 +168,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-python
 
-2026.12.9. Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
+2026.12.10. Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
 
 ### Skills
 
@@ -183,12 +183,6 @@ A harness column is marked where the bundle carries the copy that harness reads:
 | Instruction | What it does | Claude | Copilot | Codex | Pi |
 | --- | --- | --- | --- | --- | --- |
 | [`python`](plugins/llmctl-python/instructions/python.instructions.md) | Loads the Python standards core before editing .py or .pyi files, and the script or tooling skills only when the task needs them. Files matching `**/*.py, **/*.pyi, **/pyproject.toml`. |  | ✓ |  |  |
-
-### Hooks
-
-| Hook | What it does | Claude | Copilot | Codex | Pi |
-| --- | --- | --- | --- | --- | --- |
-| `PostToolUse: ruff-format.py` |  | ✓ | ✓ |  | ✓ |
 
 ## llmctl-travel
 
