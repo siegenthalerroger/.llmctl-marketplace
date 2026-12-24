@@ -1,13 +1,13 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-23T07:06:17.848758+00:00'
+  packed_at: '2026-12-24T11:26:43.325705+00:00'
   bundle_files:
-    agents/product-manager.agent.md: e6a6d89cf14288a58e9f947517189ded0a6874e530cae9bbb421327f499369b3
-    agents/ux-expert.agent.md: 7d99b15fdc4e2eefd69dc6d3a9b71b45ea057c774e4666f2d52f92ba218c417e
-    plugin.json: 6d9a5c673b90f37343e9f5cb48cefe04ab49cce0fdd573a4fca6785af8d0bd33
-    skills/prd-epic/SKILL.md: 3705623d239a4bd6b008d4dcbbcd7d33736f8a67d76505b352dd4faaedad5f49
-    skills/prd-feature/SKILL.md: 4f392b1428d531421c62d5e49aec32314baa6ae2b2cd935fa1f2a716d1e67e61
+    agents/product-manager.agent.md: f52f72fbf804c45bde96229ef3eec16df14695d212a86855c1541ee017e4f1cb
+    agents/ux-expert.agent.md: 349b8522091c7ba0b98647c2b17ffd0053042a80928ed99aff7afe323aa93061
+    plugin.json: a11bb65a7609010f2b63ddf4806654f8860d263601bd50fc84d61c1ff528c495
+    skills/prd-epic/SKILL.md: 31f3287d4397f37f8119266f548937a18a905bbef91d4043eec52d78a5df911d
+    skills/prd-feature/SKILL.md: 602afb06f527d9ed71b1fe4a6fcde14a77b2f6be11f00519441e8d060afbec71
   renderings: {}
 lockfile_version: '1'
 apm_version: 1.0.0

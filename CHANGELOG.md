@@ -4,6 +4,43 @@ What changed in each plugin, newest release first: the 8 most recent releases of
 
 ## llmctl-baseline
 
+### 2026.12.28 (2026-12-24)
+
+Commits in `packages/baseline` since llmctl-baseline@2026.12.27.
+
+##### Fixes
+
+- fix(tooling): tell a refused probe apart from a dead commit URL (`b92104e`)
+- fix: treat a web page as not trackable and drop its pins (`70cd731`)
+- fix(tooling): warn on a dead commit URL and allow unknown GitHub pages (`3c0903c`)
+- fix(tooling): report a YAML node shared with a provenance entry (`816be35`)
+- fix(baseline): declare each binding source once per file (`7ca80e1`)
+
+##### Documentation
+
+- docs: describe the tracking mapping and when a pin may move (`ee0948a`)
+
+##### Other changes
+
+- chore: seed provenance pins from commit dates (`6e2197b`)
+
+#### Release notes
+
+##### #167 feat(tooling)!: record the accepted upstream revision in provenance
+
+The drift audit now compares each upstream source with the revision a review last accepted, recorded in a `tracking` mapping on the provenance entry, and no longer infers it from commit dates. This changes behaviour in every workspace that runs this tooling:
+
+- **A source without a pin reports `unpinned`**, with the `bootstrap_*` recommendation, until a revision is accepted for it. A commit to the declaring file no longer turns a row `up_to_date`.
+- **Record a review with `llmctl-accept-source`**, taking `--revision` from the audit row that was reviewed, including when the review changed nothing. A commit that only moves pins still releases the package, so batch them per package.
+- **A web page is `not_trackable` and takes no pin**, under either provenance key. Every cited host stamps `Last-Modified` at deploy or cache time, so the header is no longer read, and a `revision` on a web source fails the `provenance` gate. A page that answers has the reason `web_page_reports_no_stable_revision` and the recommendation `none_source_reports_no_revision` (renamed from `none_source_reports_no_date`).
+- **`adaptedFrom` web sources are probed** like `authoritativeSpec` ones, so a page that is gone is reported under both keys. A source nothing can read, such as a book record, takes `tracking: {type: unknown}`.
+- **Removed:** `--allow-no-local-commit`, the `missing_local_commit` status, and the row fields `local`, `days_behind` and `upstream`. Rows gain `type`, `accepted`, `current`, `change_url` and `warning`, and the summary gains `unpinned` and `warnings`; the upstream commit date is available only with `--change-details`.
+- **First pins.** 65 GitHub sources across all eight packages carry a revision derived from commit dates, not from a review. For `go`, `ops`, `product`, `python`, `travel` and `workflow` that is the only change in this release.
+- **New `provenance` gate.** It fails on an unknown `type`, a type that contradicts the URL, a malformed revision, and a URL declared twice in one file. A github.com URL that is not a repository, tree or blob URL (an issue, a release page, a wiki page) fails this gate until it is declared `tracking: {type: unknown}`, which keeps it listed without a pin; it was a `fetch_failed` row before. A repository, tree or blob URL cannot be declared `unknown`.
+- A web source answering 401, 403, 429 or 5xx is `fetch_failed`, no longer `source_missing`.
+- **A URL that names a commit is still probed.** It stays `up_to_date` (`url_names_a_commit`), and a path or repository that is gone sets the row's `warning` to `source_does_not_answer: not_found`; a refusal or failed request sets `source_not_checked: …`. The text report marks such a row `WARNING:`.
+- A declaration that breaks its provider's rules (unknown type, a type that contradicts the URL, a malformed revision, an unsupported GitHub URL shape) is a `not_trackable` row with reason `invalid_declaration: …`, and no longer counts as failed. A URL declared twice in one file fails the gate but is still observed.
+
 ### 2026.12.27 (2026-12-24)
 
 Commits in `packages/baseline` since llmctl-baseline@2026.12.26.
@@ -108,24 +145,36 @@ No commits in `packages/baseline` since llmctl-baseline@2026.12.20. Re-packed fo
 - **Codex.** If you installed with a sparse checkout naming `plugins/llmctl-<name>-<version>`, change that entry to `plugins/llmctl-<name>` in `[marketplaces.llmctl-marketplace].sparse_paths` in Codex's `config.toml`, keep `.agents/plugins`, and run `codex plugin marketplace upgrade`. Without the change the upgrade fails with "plugin source path is not a directory", and a retry keeps the plugin on its old version.
 - **APM.** A consumer `apm.yml` that names a bundle here by `plugins/llmctl-<name>-<version>` needs that path changed. `apm update` rewrites it only when the project's `apm.lock.yaml` records the dependency as installed from this marketplace. Without such a lock entry, as in a fresh copy with only its `apm.yml`, both `apm install` and `apm update` fail on the old path: edit the dependency's `path` to `plugins/llmctl-<name>` and run `apm install`. A local path dependency always needs that edit.
 
-### 2026.12.20 (2026-12-20)
+## llmctl-design
 
-Commits in `packages/baseline` since llmctl-baseline@2026.12.19.
+### 2026.12.7 (2026-12-24)
 
-##### Documentation
+Commits in `packages/design` since llmctl-design@2026.12.6.
 
-- docs(baseline): cut the test log from the Pi extension observations (`315f5b3`)
+##### Breaking changes
+
+- feat(tooling)!: audit sources against their accepted revision (`4e48106`)
+
+##### Other changes
+
+- chore: seed provenance pins from commit dates (`6e2197b`)
 
 #### Release notes
 
-##### #131 docs(baseline): cut the test log from the Pi extension observations
+##### #167 feat(tooling)!: record the accepted upstream revision in provenance
 
-The Pi section of the hooks guide states its three findings without the test log.
+The drift audit now compares each upstream source with the revision a review last accepted, recorded in a `tracking` mapping on the provenance entry, and no longer infers it from commit dates. This changes behaviour in every workspace that runs this tooling:
 
----
-_Generated by [Claude Code](https://claude.ai/code)_
-
-## llmctl-design
+- **A source without a pin reports `unpinned`**, with the `bootstrap_*` recommendation, until a revision is accepted for it. A commit to the declaring file no longer turns a row `up_to_date`.
+- **Record a review with `llmctl-accept-source`**, taking `--revision` from the audit row that was reviewed, including when the review changed nothing. A commit that only moves pins still releases the package, so batch them per package.
+- **A web page is `not_trackable` and takes no pin**, under either provenance key. Every cited host stamps `Last-Modified` at deploy or cache time, so the header is no longer read, and a `revision` on a web source fails the `provenance` gate. A page that answers has the reason `web_page_reports_no_stable_revision` and the recommendation `none_source_reports_no_revision` (renamed from `none_source_reports_no_date`).
+- **`adaptedFrom` web sources are probed** like `authoritativeSpec` ones, so a page that is gone is reported under both keys. A source nothing can read, such as a book record, takes `tracking: {type: unknown}`.
+- **Removed:** `--allow-no-local-commit`, the `missing_local_commit` status, and the row fields `local`, `days_behind` and `upstream`. Rows gain `type`, `accepted`, `current`, `change_url` and `warning`, and the summary gains `unpinned` and `warnings`; the upstream commit date is available only with `--change-details`.
+- **First pins.** 65 GitHub sources across all eight packages carry a revision derived from commit dates, not from a review. For `go`, `ops`, `product`, `python`, `travel` and `workflow` that is the only change in this release.
+- **New `provenance` gate.** It fails on an unknown `type`, a type that contradicts the URL, a malformed revision, and a URL declared twice in one file. A github.com URL that is not a repository, tree or blob URL (an issue, a release page, a wiki page) fails this gate until it is declared `tracking: {type: unknown}`, which keeps it listed without a pin; it was a `fetch_failed` row before. A repository, tree or blob URL cannot be declared `unknown`.
+- A web source answering 401, 403, 429 or 5xx is `fetch_failed`, no longer `source_missing`.
+- **A URL that names a commit is still probed.** It stays `up_to_date` (`url_names_a_commit`), and a path or repository that is gone sets the row's `warning` to `source_does_not_answer: not_found`; a refusal or failed request sets `source_not_checked: …`. The text report marks such a row `WARNING:`.
+- A declaration that breaks its provider's rules (unknown type, a type that contradicts the URL, a malformed revision, an unsupported GitHub URL shape) is a `not_trackable` row with reason `invalid_declaration: …`, and no longer counts as failed. A URL declared twice in one file fails the gate but is still observed.
 
 ### 2026.12.6 (2026-12-23)
 
@@ -187,15 +236,36 @@ Commits in `packages/design` since llmctl-design@2026.10.1.
 - chore(design): drop the dependency comment the provenance already records (`808ceaa`)
 - build(design): vendor the depot skills now that the upstream is gone (`76fb604`)
 
-### 2026.10.1 (2026-10-14)
+## llmctl-go
 
-Commits in `packages/design` since llmctl-design@2026.9.2.
+### 2026.12.3 (2026-12-24)
+
+Commits in `packages/go` since llmctl-go@2026.12.2.
 
 ##### Fixes
 
-- fix(design): align provenance entries with the rules (`f5564c0`)
+- fix: treat a web page as not trackable and drop its pins (`70cd731`)
 
-## llmctl-go
+##### Other changes
+
+- chore: seed provenance pins from commit dates (`6e2197b`)
+
+#### Release notes
+
+##### #167 feat(tooling)!: record the accepted upstream revision in provenance
+
+The drift audit now compares each upstream source with the revision a review last accepted, recorded in a `tracking` mapping on the provenance entry, and no longer infers it from commit dates. This changes behaviour in every workspace that runs this tooling:
+
+- **A source without a pin reports `unpinned`**, with the `bootstrap_*` recommendation, until a revision is accepted for it. A commit to the declaring file no longer turns a row `up_to_date`.
+- **Record a review with `llmctl-accept-source`**, taking `--revision` from the audit row that was reviewed, including when the review changed nothing. A commit that only moves pins still releases the package, so batch them per package.
+- **A web page is `not_trackable` and takes no pin**, under either provenance key. Every cited host stamps `Last-Modified` at deploy or cache time, so the header is no longer read, and a `revision` on a web source fails the `provenance` gate. A page that answers has the reason `web_page_reports_no_stable_revision` and the recommendation `none_source_reports_no_revision` (renamed from `none_source_reports_no_date`).
+- **`adaptedFrom` web sources are probed** like `authoritativeSpec` ones, so a page that is gone is reported under both keys. A source nothing can read, such as a book record, takes `tracking: {type: unknown}`.
+- **Removed:** `--allow-no-local-commit`, the `missing_local_commit` status, and the row fields `local`, `days_behind` and `upstream`. Rows gain `type`, `accepted`, `current`, `change_url` and `warning`, and the summary gains `unpinned` and `warnings`; the upstream commit date is available only with `--change-details`.
+- **First pins.** 65 GitHub sources across all eight packages carry a revision derived from commit dates, not from a review. For `go`, `ops`, `product`, `python`, `travel` and `workflow` that is the only change in this release.
+- **New `provenance` gate.** It fails on an unknown `type`, a type that contradicts the URL, a malformed revision, and a URL declared twice in one file. A github.com URL that is not a repository, tree or blob URL (an issue, a release page, a wiki page) fails this gate until it is declared `tracking: {type: unknown}`, which keeps it listed without a pin; it was a `fetch_failed` row before. A repository, tree or blob URL cannot be declared `unknown`.
+- A web source answering 401, 403, 429 or 5xx is `fetch_failed`, no longer `source_missing`.
+- **A URL that names a commit is still probed.** It stays `up_to_date` (`url_names_a_commit`), and a path or repository that is gone sets the row's `warning` to `source_does_not_answer: not_found`; a refusal or failed request sets `source_not_checked: …`. The text report marks such a row `WARNING:`.
+- A declaration that breaks its provider's rules (unknown type, a type that contradicts the URL, a malformed revision, an unsupported GitHub URL shape) is a `not_trackable` row with reason `invalid_declaration: …`, and no longer counts as failed. A URL declared twice in one file fails the gate but is still observed.
 
 ### 2026.12.2 (2026-12-24)
 
@@ -255,6 +325,31 @@ Install with `apm install siegenthalerroger/.llmctl/packages/go`. Needs `go` and
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
 ## llmctl-ops
+
+### 2026.12.7 (2026-12-24)
+
+Commits in `packages/ops` since llmctl-ops@2026.12.6.
+
+##### Other changes
+
+- chore: seed provenance pins from commit dates (`6e2197b`)
+
+#### Release notes
+
+##### #167 feat(tooling)!: record the accepted upstream revision in provenance
+
+The drift audit now compares each upstream source with the revision a review last accepted, recorded in a `tracking` mapping on the provenance entry, and no longer infers it from commit dates. This changes behaviour in every workspace that runs this tooling:
+
+- **A source without a pin reports `unpinned`**, with the `bootstrap_*` recommendation, until a revision is accepted for it. A commit to the declaring file no longer turns a row `up_to_date`.
+- **Record a review with `llmctl-accept-source`**, taking `--revision` from the audit row that was reviewed, including when the review changed nothing. A commit that only moves pins still releases the package, so batch them per package.
+- **A web page is `not_trackable` and takes no pin**, under either provenance key. Every cited host stamps `Last-Modified` at deploy or cache time, so the header is no longer read, and a `revision` on a web source fails the `provenance` gate. A page that answers has the reason `web_page_reports_no_stable_revision` and the recommendation `none_source_reports_no_revision` (renamed from `none_source_reports_no_date`).
+- **`adaptedFrom` web sources are probed** like `authoritativeSpec` ones, so a page that is gone is reported under both keys. A source nothing can read, such as a book record, takes `tracking: {type: unknown}`.
+- **Removed:** `--allow-no-local-commit`, the `missing_local_commit` status, and the row fields `local`, `days_behind` and `upstream`. Rows gain `type`, `accepted`, `current`, `change_url` and `warning`, and the summary gains `unpinned` and `warnings`; the upstream commit date is available only with `--change-details`.
+- **First pins.** 65 GitHub sources across all eight packages carry a revision derived from commit dates, not from a review. For `go`, `ops`, `product`, `python`, `travel` and `workflow` that is the only change in this release.
+- **New `provenance` gate.** It fails on an unknown `type`, a type that contradicts the URL, a malformed revision, and a URL declared twice in one file. A github.com URL that is not a repository, tree or blob URL (an issue, a release page, a wiki page) fails this gate until it is declared `tracking: {type: unknown}`, which keeps it listed without a pin; it was a `fetch_failed` row before. A repository, tree or blob URL cannot be declared `unknown`.
+- A web source answering 401, 403, 429 or 5xx is `fetch_failed`, no longer `source_missing`.
+- **A URL that names a commit is still probed.** It stays `up_to_date` (`url_names_a_commit`), and a path or repository that is gone sets the row's `warning` to `source_does_not_answer: not_found`; a refusal or failed request sets `source_not_checked: …`. The text report marks such a row `WARNING:`.
+- A declaration that breaks its provider's rules (unknown type, a type that contradicts the URL, a malformed revision, an unsupported GitHub URL shape) is a `not_trackable` row with reason `invalid_declaration: …`, and no longer counts as failed. A URL declared twice in one file fails the gate but is still observed.
 
 ### 2026.12.6 (2026-12-23)
 
@@ -337,24 +432,32 @@ Commits in `packages/ops` since llmctl-ops@2026.9.4.
 
 - fix(ops): align the k8s-standards provenance entries with the rules (`dc4a008`)
 
-### 2026.9.4 (2026-09-25)
-
-Commits in `packages/ops` since llmctl-ops@2026.9.3.
-
-##### Breaking changes
-
-- feat!: build the marketplace catalogue from each package's apm.yml (`368d563`)
-
-##### Features
-
-- feat: publish author, homepage, repository and keywords per package (`2bb4739`)
-- feat: let each package set a plugin displayName (`0b83c8c`)
-
-##### Documentation
-
-- docs: reword the package descriptions and file baseline under Productivity (`87563f6`)
-
 ## llmctl-product
+
+### 2026.12.9 (2026-12-24)
+
+Commits in `packages/product` since llmctl-product@2026.12.8.
+
+##### Other changes
+
+- chore: seed provenance pins from commit dates (`6e2197b`)
+
+#### Release notes
+
+##### #167 feat(tooling)!: record the accepted upstream revision in provenance
+
+The drift audit now compares each upstream source with the revision a review last accepted, recorded in a `tracking` mapping on the provenance entry, and no longer infers it from commit dates. This changes behaviour in every workspace that runs this tooling:
+
+- **A source without a pin reports `unpinned`**, with the `bootstrap_*` recommendation, until a revision is accepted for it. A commit to the declaring file no longer turns a row `up_to_date`.
+- **Record a review with `llmctl-accept-source`**, taking `--revision` from the audit row that was reviewed, including when the review changed nothing. A commit that only moves pins still releases the package, so batch them per package.
+- **A web page is `not_trackable` and takes no pin**, under either provenance key. Every cited host stamps `Last-Modified` at deploy or cache time, so the header is no longer read, and a `revision` on a web source fails the `provenance` gate. A page that answers has the reason `web_page_reports_no_stable_revision` and the recommendation `none_source_reports_no_revision` (renamed from `none_source_reports_no_date`).
+- **`adaptedFrom` web sources are probed** like `authoritativeSpec` ones, so a page that is gone is reported under both keys. A source nothing can read, such as a book record, takes `tracking: {type: unknown}`.
+- **Removed:** `--allow-no-local-commit`, the `missing_local_commit` status, and the row fields `local`, `days_behind` and `upstream`. Rows gain `type`, `accepted`, `current`, `change_url` and `warning`, and the summary gains `unpinned` and `warnings`; the upstream commit date is available only with `--change-details`.
+- **First pins.** 65 GitHub sources across all eight packages carry a revision derived from commit dates, not from a review. For `go`, `ops`, `product`, `python`, `travel` and `workflow` that is the only change in this release.
+- **New `provenance` gate.** It fails on an unknown `type`, a type that contradicts the URL, a malformed revision, and a URL declared twice in one file. A github.com URL that is not a repository, tree or blob URL (an issue, a release page, a wiki page) fails this gate until it is declared `tracking: {type: unknown}`, which keeps it listed without a pin; it was a `fetch_failed` row before. A repository, tree or blob URL cannot be declared `unknown`.
+- A web source answering 401, 403, 429 or 5xx is `fetch_failed`, no longer `source_missing`.
+- **A URL that names a commit is still probed.** It stays `up_to_date` (`url_names_a_commit`), and a path or repository that is gone sets the row's `warning` to `source_does_not_answer: not_found`; a refusal or failed request sets `source_not_checked: …`. The text report marks such a row `WARNING:`.
+- A declaration that breaks its provider's rules (unknown type, a type that contradicts the URL, a malformed revision, an unsupported GitHub URL shape) is a `not_trackable` row with reason `invalid_declaration: …`, and no longer counts as failed. A URL declared twice in one file fails the gate but is still observed.
 
 ### 2026.12.8 (2026-12-23)
 
@@ -400,15 +503,36 @@ Commits in `packages/product` since llmctl-product@2026.12.1.
 
 - docs!: move every skill, agent and prompt description to the new shape (`8affa09`)
 
-### 2026.12.1 (2026-12-14)
-
-Commits in `packages/product` since llmctl-product@2026.9.3.
-
-##### Features
-
-- feat: render agent model, effort and tool limits for Copilot CLI and Pi (#44) (`e3f5f56`)
-
 ## llmctl-python
+
+### 2026.12.11 (2026-12-24)
+
+Commits in `packages/python` since llmctl-python@2026.12.10.
+
+##### Fixes
+
+- fix: treat a web page as not trackable and drop its pins (`70cd731`)
+
+##### Other changes
+
+- chore: seed provenance pins from commit dates (`6e2197b`)
+
+#### Release notes
+
+##### #167 feat(tooling)!: record the accepted upstream revision in provenance
+
+The drift audit now compares each upstream source with the revision a review last accepted, recorded in a `tracking` mapping on the provenance entry, and no longer infers it from commit dates. This changes behaviour in every workspace that runs this tooling:
+
+- **A source without a pin reports `unpinned`**, with the `bootstrap_*` recommendation, until a revision is accepted for it. A commit to the declaring file no longer turns a row `up_to_date`.
+- **Record a review with `llmctl-accept-source`**, taking `--revision` from the audit row that was reviewed, including when the review changed nothing. A commit that only moves pins still releases the package, so batch them per package.
+- **A web page is `not_trackable` and takes no pin**, under either provenance key. Every cited host stamps `Last-Modified` at deploy or cache time, so the header is no longer read, and a `revision` on a web source fails the `provenance` gate. A page that answers has the reason `web_page_reports_no_stable_revision` and the recommendation `none_source_reports_no_revision` (renamed from `none_source_reports_no_date`).
+- **`adaptedFrom` web sources are probed** like `authoritativeSpec` ones, so a page that is gone is reported under both keys. A source nothing can read, such as a book record, takes `tracking: {type: unknown}`.
+- **Removed:** `--allow-no-local-commit`, the `missing_local_commit` status, and the row fields `local`, `days_behind` and `upstream`. Rows gain `type`, `accepted`, `current`, `change_url` and `warning`, and the summary gains `unpinned` and `warnings`; the upstream commit date is available only with `--change-details`.
+- **First pins.** 65 GitHub sources across all eight packages carry a revision derived from commit dates, not from a review. For `go`, `ops`, `product`, `python`, `travel` and `workflow` that is the only change in this release.
+- **New `provenance` gate.** It fails on an unknown `type`, a type that contradicts the URL, a malformed revision, and a URL declared twice in one file. A github.com URL that is not a repository, tree or blob URL (an issue, a release page, a wiki page) fails this gate until it is declared `tracking: {type: unknown}`, which keeps it listed without a pin; it was a `fetch_failed` row before. A repository, tree or blob URL cannot be declared `unknown`.
+- A web source answering 401, 403, 429 or 5xx is `fetch_failed`, no longer `source_missing`.
+- **A URL that names a commit is still probed.** It stays `up_to_date` (`url_names_a_commit`), and a path or repository that is gone sets the row's `warning` to `source_does_not_answer: not_found`; a refusal or failed request sets `source_not_checked: …`. The text report marks such a row `WARNING:`.
+- A declaration that breaks its provider's rules (unknown type, a type that contradicts the URL, a malformed revision, an unsupported GitHub URL shape) is a `not_trackable` row with reason `invalid_declaration: …`, and no longer counts as failed. A URL declared twice in one file fails the gate but is still observed.
 
 ### 2026.12.10 (2026-12-24)
 
@@ -526,11 +650,36 @@ https://claude.ai/code/session_011tUCM2mif7FUmXU66u5VqQ
 ---
 _Generated by [Claude Code](https://claude.ai/code)_
 
-### 2026.12.3 (2026-12-14)
-
-No commits in `packages/python` since llmctl-python@2026.12.2. Re-packed for packer layout 2 (it was 1) with no content change: the files the packer writes into every bundle beside the package's own content changed shape, and a plugin host only picks up a bundle whose version moved; the package's content did not change.
-
 ## llmctl-travel
+
+### 2026.12.8 (2026-12-24)
+
+Commits in `packages/travel` since llmctl-travel@2026.12.7.
+
+##### Fixes
+
+- fix: treat a web page as not trackable and drop its pins (`70cd731`)
+
+##### Other changes
+
+- chore: seed provenance pins from commit dates (`6e2197b`)
+
+#### Release notes
+
+##### #167 feat(tooling)!: record the accepted upstream revision in provenance
+
+The drift audit now compares each upstream source with the revision a review last accepted, recorded in a `tracking` mapping on the provenance entry, and no longer infers it from commit dates. This changes behaviour in every workspace that runs this tooling:
+
+- **A source without a pin reports `unpinned`**, with the `bootstrap_*` recommendation, until a revision is accepted for it. A commit to the declaring file no longer turns a row `up_to_date`.
+- **Record a review with `llmctl-accept-source`**, taking `--revision` from the audit row that was reviewed, including when the review changed nothing. A commit that only moves pins still releases the package, so batch them per package.
+- **A web page is `not_trackable` and takes no pin**, under either provenance key. Every cited host stamps `Last-Modified` at deploy or cache time, so the header is no longer read, and a `revision` on a web source fails the `provenance` gate. A page that answers has the reason `web_page_reports_no_stable_revision` and the recommendation `none_source_reports_no_revision` (renamed from `none_source_reports_no_date`).
+- **`adaptedFrom` web sources are probed** like `authoritativeSpec` ones, so a page that is gone is reported under both keys. A source nothing can read, such as a book record, takes `tracking: {type: unknown}`.
+- **Removed:** `--allow-no-local-commit`, the `missing_local_commit` status, and the row fields `local`, `days_behind` and `upstream`. Rows gain `type`, `accepted`, `current`, `change_url` and `warning`, and the summary gains `unpinned` and `warnings`; the upstream commit date is available only with `--change-details`.
+- **First pins.** 65 GitHub sources across all eight packages carry a revision derived from commit dates, not from a review. For `go`, `ops`, `product`, `python`, `travel` and `workflow` that is the only change in this release.
+- **New `provenance` gate.** It fails on an unknown `type`, a type that contradicts the URL, a malformed revision, and a URL declared twice in one file. A github.com URL that is not a repository, tree or blob URL (an issue, a release page, a wiki page) fails this gate until it is declared `tracking: {type: unknown}`, which keeps it listed without a pin; it was a `fetch_failed` row before. A repository, tree or blob URL cannot be declared `unknown`.
+- A web source answering 401, 403, 429 or 5xx is `fetch_failed`, no longer `source_missing`.
+- **A URL that names a commit is still probed.** It stays `up_to_date` (`url_names_a_commit`), and a path or repository that is gone sets the row's `warning` to `source_does_not_answer: not_found`; a refusal or failed request sets `source_not_checked: …`. The text report marks such a row `WARNING:`.
+- A declaration that breaks its provider's rules (unknown type, a type that contradicts the URL, a malformed revision, an unsupported GitHub URL shape) is a `not_trackable` row with reason `invalid_declaration: …`, and no longer counts as failed. A URL declared twice in one file fails the gate but is still observed.
 
 ### 2026.12.7 (2026-12-23)
 
@@ -598,24 +747,32 @@ Commits in `packages/travel` since llmctl-travel@2026.9.4.
 
 - fix(travel): pass plan-trip its brief on every harness (`9f06a43`)
 
-### 2026.9.4 (2026-09-25)
-
-Commits in `packages/travel` since llmctl-travel@2026.9.3.
-
-##### Breaking changes
-
-- feat!: build the marketplace catalogue from each package's apm.yml (`368d563`)
-
-##### Features
-
-- feat: publish author, homepage, repository and keywords per package (`2bb4739`)
-- feat: let each package set a plugin displayName (`0b83c8c`)
-
-##### Documentation
-
-- docs: reword the package descriptions and file baseline under Productivity (`87563f6`)
-
 ## llmctl-workflow
+
+### 2026.12.10 (2026-12-24)
+
+Commits in `packages/workflow` since llmctl-workflow@2026.12.9.
+
+##### Other changes
+
+- chore: seed provenance pins from commit dates (`6e2197b`)
+
+#### Release notes
+
+##### #167 feat(tooling)!: record the accepted upstream revision in provenance
+
+The drift audit now compares each upstream source with the revision a review last accepted, recorded in a `tracking` mapping on the provenance entry, and no longer infers it from commit dates. This changes behaviour in every workspace that runs this tooling:
+
+- **A source without a pin reports `unpinned`**, with the `bootstrap_*` recommendation, until a revision is accepted for it. A commit to the declaring file no longer turns a row `up_to_date`.
+- **Record a review with `llmctl-accept-source`**, taking `--revision` from the audit row that was reviewed, including when the review changed nothing. A commit that only moves pins still releases the package, so batch them per package.
+- **A web page is `not_trackable` and takes no pin**, under either provenance key. Every cited host stamps `Last-Modified` at deploy or cache time, so the header is no longer read, and a `revision` on a web source fails the `provenance` gate. A page that answers has the reason `web_page_reports_no_stable_revision` and the recommendation `none_source_reports_no_revision` (renamed from `none_source_reports_no_date`).
+- **`adaptedFrom` web sources are probed** like `authoritativeSpec` ones, so a page that is gone is reported under both keys. A source nothing can read, such as a book record, takes `tracking: {type: unknown}`.
+- **Removed:** `--allow-no-local-commit`, the `missing_local_commit` status, and the row fields `local`, `days_behind` and `upstream`. Rows gain `type`, `accepted`, `current`, `change_url` and `warning`, and the summary gains `unpinned` and `warnings`; the upstream commit date is available only with `--change-details`.
+- **First pins.** 65 GitHub sources across all eight packages carry a revision derived from commit dates, not from a review. For `go`, `ops`, `product`, `python`, `travel` and `workflow` that is the only change in this release.
+- **New `provenance` gate.** It fails on an unknown `type`, a type that contradicts the URL, a malformed revision, and a URL declared twice in one file. A github.com URL that is not a repository, tree or blob URL (an issue, a release page, a wiki page) fails this gate until it is declared `tracking: {type: unknown}`, which keeps it listed without a pin; it was a `fetch_failed` row before. A repository, tree or blob URL cannot be declared `unknown`.
+- A web source answering 401, 403, 429 or 5xx is `fetch_failed`, no longer `source_missing`.
+- **A URL that names a commit is still probed.** It stays `up_to_date` (`url_names_a_commit`), and a path or repository that is gone sets the row's `warning` to `source_does_not_answer: not_found`; a refusal or failed request sets `source_not_checked: …`. The text report marks such a row `WARNING:`.
+- A declaration that breaks its provider's rules (unknown type, a type that contradicts the URL, a malformed revision, an unsupported GitHub URL shape) is a `not_trackable` row with reason `invalid_declaration: …`, and no longer counts as failed. A URL declared twice in one file fails the gate but is still observed.
 
 ### 2026.12.9 (2026-12-23)
 
@@ -704,11 +861,3 @@ _Generated by [Claude Code](https://claude.ai/code)_
 ### 2026.12.3 (2026-12-14)
 
 No commits in `packages/workflow` since llmctl-workflow@2026.12.2. Re-packed for packer layout 2 (it was 1) with no content change: the files the packer writes into every bundle beside the package's own content changed shape, and a plugin host only picks up a bundle whose version moved; the package's content did not change.
-
-### 2026.12.2 (2026-12-14)
-
-Commits in `packages/workflow` since llmctl-workflow@2026.12.1.
-
-##### Breaking changes
-
-- docs!: move every skill, agent and prompt description to the new shape (`8affa09`)

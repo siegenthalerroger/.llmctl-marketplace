@@ -1,14 +1,14 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-23T07:06:12.024922+00:00'
+  packed_at: '2026-12-24T11:26:34.353735+00:00'
   bundle_files:
-    plugin.json: 2fd8b27dde43d42a65af89ee4b8d3d245fc022436e84a4c8714d49e6ed46014f
-    skills/building-presentations/SKILL.md: 70febe1107fc0936cc2a40bc2a857451357ade1712c024e12a225240f9e2d695
+    plugin.json: 7edbc59934aa53c059054c1ebdca616795a187d6cf5261f056806eefa5e0e712
+    skills/building-presentations/SKILL.md: 95787bf566b1366c4ff8819bc09ab24c030224d353dce675fa4124ebfb33ca7b
     skills/building-presentations/references/structures.md: 8b55784330928d1d0d8476a704a34a5c8ed2072937e16d08611f0ae4e086c810
-    skills/choosing-design-direction/SKILL.md: 7927b369ecc59d2694407961ca912a541bafbbcbd189e41088f229f81779b979
+    skills/choosing-design-direction/SKILL.md: db7845b8321e7dfd8f98308d98c9041c3c50465a037059acc04fbb5b956db815
     skills/choosing-design-direction/references/ai-tells.md: 38b60016d9e46a0be44de88a4a3fd3a897776c1b665687583c1079d820450357
-    skills/deriving-colour-palettes/SKILL.md: d7028a659a062ae1cc1080e901afa1613af47608f8a7a135ca6ced58752adabb
+    skills/deriving-colour-palettes/SKILL.md: d20fb72951476e81eae2f497ae2c41f3e6f6b9c7207b2c31b788fdd418bf5b3c
     skills/deriving-colour-palettes/references/data-encoding.md: 9578d597c11319166cd5e5ed31675bdbd9839b16a7f1e96279cf33c88977fd0a
     skills/deriving-colour-palettes/references/implementation.md: 6934ca5474b12d0b0722c562f8c6be1ac7148c0a3aceed4fe231219d6936f767
     skills/deriving-colour-palettes/scripts/check-contrast.py: 0675294fa0506afc07eb971d6dbbbac955ed90803c25ffef142542c244a80784

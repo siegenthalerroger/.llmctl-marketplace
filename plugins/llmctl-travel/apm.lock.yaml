@@ -1,23 +1,23 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-23T07:06:24.176750+00:00'
+  packed_at: '2026-12-24T11:26:49.184404+00:00'
   bundle_files:
     .mcp.json: 3d36449bec02673f6453a8f084f6149c54732251e028d0dd72969e64d0c5af9f
     commands/plan-trip.md: e929e5d4e012fb52bb05f548c6a5fc771071e2eea19917881644f2eaff6b7276
-    plugin.json: 95e8a814d4d943d3c20cd7621ef5d69d0cfb48ad23412e14307ba4611da88d61
-    skills/destination-calendar/SKILL.md: de43b5cd13dba74132b1b899560155fcb9969c4924fe123a6a9418feac04bdc1
+    plugin.json: cd3aa68c7fe016d226f9896df7ba8e2e98f8bc65fa6ab219af00b1432429b696
+    skills/destination-calendar/SKILL.md: 5f87e635bec521761f9654900c4dc0408a7909cdc7987002106b865f6bf7d37c
     skills/destination-calendar/references/event-classes.md: 146a52956c2deb52043c0389afee8ead79e14e55f0e401e64cc0479146b2673c
     skills/destination-calendar/references/search-protocol.md: bfc7886f118453651b59376d655d61a9efa422e57b00150116ac95b84d65f283
     skills/destination-calendar/references/verdict.md: fb0948393a2f8d1982b0c584846f636baeec90083398860a2f2bfdd80c73e909
     skills/destination-calendar/scripts/destination_calendar.py: b118ba5e52bdc977fdb6d525b8b5ed60abc9b4085ed4bf1bb5f2bca0fd3f6aea
-    skills/itinerary-authoring/SKILL.md: 88581d18a9b61cc7eddec055eb1162d5f18567f34b9d2fb8f626a6596c921567
+    skills/itinerary-authoring/SKILL.md: 67b3e555b8b42b82a52fade71b0ab0f6e5cf9139904a2eda4f865d62480abfc7
     skills/itinerary-authoring/references/day-structure.md: 51a4fe0118cb737b812924d2b90dc98112407b554732d80609e77b7dee667e48
     skills/itinerary-authoring/references/lead-times.md: 380021bb46a90bd9da3ed17d8a2d042c0790e74a072d04b2238c25d61bb5dd7c
     skills/travel-entry-requirements/SKILL.md: cc3f63127a0a2e17075fce72ab099102b9f75907191e574619db7dc8cb94b8f1
     skills/travel-entry-requirements/references/official-sources.md: 97ee8da867b7afaee9eb0ac9ca2659a3e0dac48c2bb7e643bf8d21cdb50ed904
     skills/travel-entry-requirements/scripts/schengen_window.py: acb2f0d18dac3e84b9788c9b8ee813ad27dca3e1a63525612bc438e8af296bb3
-    skills/trip-planning/SKILL.md: 4f9f01ba36aa73c6002eb30237a0b38b7a0efed95eb2ff0102aa84125bd84c19
+    skills/trip-planning/SKILL.md: c55dc49fa4e474e0f8d5a9d837635d0d4dd568f18b9647045315174892226d53
     skills/trip-planning/references/booking-authority.md: fe69125318c339398bd0b83b610d10df12a6c1302784fe956413af30ced95ea8
     skills/trip-planning/references/deliverable.md: cf5fc245ff362e3d7c19e143c6e8da63f332372f7c4ea68d93513d579150dfb8
     skills/trip-planning/references/intake.md: ffa81e5bbb1a85af3ffe3f99bcd86793d9f7cf771cccbde55c1813351311f659

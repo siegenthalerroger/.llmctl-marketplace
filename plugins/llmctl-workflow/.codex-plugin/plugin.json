@@ -1,6 +1,6 @@
 {
   "name": "llmctl-workflow",
-  "version": "2026.12.9",
+  "version": "2026.12.10",
   "description": "Consistent code delivery from AI agents. Test-driven development, git worktrees, merge-conflict resolution, receiving code review and lint pipelines, plus a code-reviewer agent.",
   "author": {
     "name": "siegenthalerroger",

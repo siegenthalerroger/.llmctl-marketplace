@@ -1,20 +1,20 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-23T07:06:15.449887+00:00'
+  packed_at: '2026-12-24T11:26:40.970524+00:00'
   bundle_files:
     .lsp.json: 5efd7856a5803fa8e4227b45ce9a8c4311f0eee55c2a4114f3f3b5c63b33a318
     .mcp.json: aa1f61e98e478e28662eeeff7915ed73bf3cfa611f17025d3b4602545417bff6
     instructions/helm.instructions.md: a8945f225170d42e3fc907a2145d2dbb426291876aab75cb062f4a651faf7d58
     instructions/k8s.instructions.md: ebc8c9cd289a85bf272842a91eef230fc96864510b33909e5f0591dce675285c
     instructions/tf.instructions.md: 304971eb9e0f55ea5e52ff4c04f4968a041162dc68db4d22b090416d7d90674a
-    plugin.json: b9405477e7fcaf9b5cc3cdbb72ff65fb48e1f1f8ecf12760523dcd605404566a
+    plugin.json: 3a5ea10b729ca4cd1a3d8b573d55c87bd4b53b09640b393137f677b96bce5856
     skills/helm-charts/SKILL.md: f665bf552276bead333b38457bb537997282a6641d339dfee4b2eef220a961fb
     skills/helm-templates/SKILL.md: 6f63f9da8952a6e3b1316f9db3fe03e53f5831131967799f2116d55463a075a7
-    skills/helm-values/SKILL.md: d9c19f2382a829e528030891286c0c0013ba6ad0632fdbe7996cbb4badcb1fae
+    skills/helm-values/SKILL.md: c5c73ffcf70469e050f263eabbf3694e721e67ec05c9df39d9319e90ba2bc76e
     skills/helm-values/references/helm-docs-comments.md: 7b09e6ec85f3b2f1340c3e89566e1ed0d96e7ed2f8c6f8cdfd8bf28e96bb9138
     skills/helm-values/references/helm-schema-annotations.md: d2a9f6b818b9f64490ada9e8f82de89e17bb3e06abd188c43256481a17d5213e
-    skills/k8s-standards/SKILL.md: 686ad1324349162822127cd95fc7d699bc555e6f9acb77c43f5add84f58e6d2d
+    skills/k8s-standards/SKILL.md: 5f9f5b05821e0f87fe52f936b61d33a40c0354f902c4f64f61382ae204a53232
     skills/terraform-skill/LICENSE: a53c0d83ddc48483ed6d7946b27a5e5430f1cb247320ad33e00016e7bebe2437
     skills/terraform-skill/SKILL.md: 70c0038375d3738b4ecfca1016add39ef48a206cbed653c9a1cb336026a5e384
     skills/terraform-skill/references/ci-cd-workflows.md: 3ebb9a1d1e88c1f321381a0c179b9f9701e5dc0376bd6fac889feac4dd2de6c4

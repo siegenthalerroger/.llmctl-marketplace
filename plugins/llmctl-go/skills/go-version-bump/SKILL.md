@@ -3,7 +3,7 @@ name: go-version-bump
 description: "Raises a Go module's go directive to a target release in its own commit, runs go fix and the check set."
 disable-model-invocation: true
 argument-hint: "target Go release, e.g. 1.27.5"
-metadata: {"provenance": {"adaptedFrom": [{"fidelity": "inspiration-only", "license": "MIT", "took": "The rule that a modernizer is not adopted above the go directive, the rule that a declined suggestion is not raised again in the same run, and the one-commit-per-change split, reworded for this prompt's steps.", "url": "https://github.com/eduardo-sl/go-agent-skills"}]}}
+metadata: {"provenance": {"adaptedFrom": [{"fidelity": "inspiration-only", "license": "MIT", "took": "The rule that a modernizer is not adopted above the go directive, the rule that a declined suggestion is not raised again in the same run, and the one-commit-per-change split, reworded for this prompt's steps.", "tracking": {"revision": "e25b517bbd0c11db35f75a83a14f18848c1abdb0"}, "url": "https://github.com/eduardo-sl/go-agent-skills"}]}}
 ---
 
 Goal: raise the `go` directive of the Go module in the working directory to the release `$ARGUMENTS`, in a commit of its own, and report what was adopted and what was deferred.

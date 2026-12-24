@@ -1,12 +1,12 @@
 pack:
   format: claude-plugin
   target: claude
-  packed_at: '2026-12-24T08:25:20.282604+00:00'
+  packed_at: '2026-12-24T11:26:37.592753+00:00'
   bundle_files:
     .lsp.json: 31f71d8191e11f41fbbfebbb48f6948cd19df0b4c7b1ceb5a2b6fbecef910b34
-    commands/go-version-bump.md: 3d4f9cffd1d0890aa7c78b5ee1add26c4d8ff8c744cd2803f24f68ca9a6bee65
+    commands/go-version-bump.md: 97aa868013f00d2289bd4731df9ff4f88e775f51f254a3d84c7efaaa982ff4d4
     instructions/go.instructions.md: a97331c1f65c5896e3b43ca61586a05d4a02dea6d9eec8574e2c2ef9c26e7309
-    plugin.json: 043b31e59355388e4d3d1c55c385fb6ba086ee08b2d507c1fc94c5c13266bf36
+    plugin.json: d26290fb97fe2c36e9dab2fe90070e514b81588f8d0866264690859cc084fa47
     skills/go-concurrency-lifecycle/LICENSE: cfcbcc1445506ef418c51e5c5a412deee7c088ce3d878a380c8a289393392b5e
     skills/go-concurrency-lifecycle/SKILL.md: cf48dad71bb2b122b0d313f5522e49d57b2168b078db2f9acd4191f08ed7b28d
     skills/go-concurrency-lifecycle/agents/openai.yaml: 856ed7a8368f663643c3b93cd8e73d44e41041986b6ea5a2cff3556c08533b25
@@ -17,20 +17,20 @@ pack:
     skills/go-concurrency-lifecycle/skill.json: b5452500b4794e0a8bb6e1a5c0055a1de2cf5e5e922bf9f2e6825cf130e91f11
     skills/go-scripts/SKILL.md: 367f6f3221f340ae1c158363f1f28ce1d79f8695d87bcfbe69557bdf637ad9aa
     skills/go-scripts/references/script-template.md: f60db174923014b18e21ddcb850eb870faaa79c8709072b06fddcc84818a5336
-    skills/go-standards/SKILL.md: e21893d734aa2234bbd4a1480302a38f7accb324ed546c2e3c74f693b4671475
+    skills/go-standards/SKILL.md: b62d2851119d713b80ac6481b673422d19c28aa8b16444b15247c307110cd5c1
     skills/go-standards/references/commands.md: be972449248aafdb7a444a5c46cae33310ab9bd9dee6dc17a76b52c26721af5b
     skills/go-standards/references/design.md: c47a767b7fa2b6a3a42ec8bca6b2436bab0ea13814967f97e4c95a09657ef8a1
     skills/go-standards/references/idioms.md: df73e45a342b85e7e21f895759651ce72a2e2be74dad86db029d4aa09478b409
     skills/go-standards/references/performance.md: 913019095fbc8748e5f8104e57acf27988ceb2683412b595bb55b27b3d46d054
     skills/go-standards/references/project-skills.md: fde0a202d805351bb7ebc675b83eeb7f92f012eea1becf4ca183abd238d4f59d
     skills/go-standards/references/runtime.md: 9d9046384bca39a3cd76267d37f15c9525bfd0e83104e4ec12e8a2b91e7338c4
-    skills/go-tooling/SKILL.md: 0f1ea7f28a2394279be06e91a72f5052124d0e8fbbb61df2f1789849c582538d
+    skills/go-tooling/SKILL.md: bffd2d81ea1ac71ae1db111dde75df5498291ccaec00ed1f9c1c694fb138920c
     skills/go-tooling/references/bootstrap-and-layout.md: af4a172c821a19643649c0e740fea6583f134423ef8bec3242cedd60e07b66e0
-    skills/go-tooling/references/build-and-release.md: 016a9effb0c2d5450142b6eea7a77a1d7d037790c227c2f8e0508f06036ae3c0
+    skills/go-tooling/references/build-and-release.md: 8ed397bb31c6caf781597a1b163061ef803b63d4d4a89341a5ae5d129ffbb045
     skills/go-tooling/references/lint-and-format.md: 51ad32eb85b596ce759e86a60f4333744cd84f7793d4c2a03276a5c2d297a34b
     skills/go-tooling/references/modules.md: ee4a709f32f1bd6ec1cb1aaebfb71774bacb9b191099a2a202c118aaac6b33ac
-    skills/go-tooling/references/security-and-supply-chain.md: 9fda88bbb4a274bb560be254f85a2a13ecad65eb6c3528b71fe279a9625dd56e
-    skills/go-tooling/references/testing.md: 40730ef1d516d0a933b95ca583505e7152860fbed481ba8d0bd252a16650fb61
+    skills/go-tooling/references/security-and-supply-chain.md: 64c63c78a60957840140165b8e94de091ef7440418c140e6fc18bef8e06e0d76
+    skills/go-tooling/references/testing.md: e06e0d942e7230b55ecba448ddd33bcaf9904aef6e9aef5c3d429250dbe4dd91
   renderings: {}
 lockfile_version: '4'
 apm_version: 1.0.0

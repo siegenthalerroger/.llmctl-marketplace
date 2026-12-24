@@ -1,6 +1,6 @@
 {
   "name": "llmctl-python",
-  "version": "2026.12.10",
+  "version": "2026.12.11",
   "description": "Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.",
   "author": {
     "name": "siegenthalerroger",

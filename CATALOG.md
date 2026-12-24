@@ -6,18 +6,18 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 | Plugin | Version | Skills | Agents | Prompts |
 | --- | --- | --- | --- | --- |
-| [`llmctl-baseline`](#llmctl-baseline) | 2026.12.27 | 10 | 5 | 3 |
-| [`llmctl-design`](#llmctl-design) | 2026.12.6 | 7 | 0 | 0 |
-| [`llmctl-go`](#llmctl-go) | 2026.12.2 | 4 | 0 | 1 |
-| [`llmctl-ops`](#llmctl-ops) | 2026.12.6 | 6 | 0 | 0 |
-| [`llmctl-product`](#llmctl-product) | 2026.12.8 | 2 | 2 | 0 |
-| [`llmctl-python`](#llmctl-python) | 2026.12.10 | 3 | 0 | 0 |
-| [`llmctl-travel`](#llmctl-travel) | 2026.12.7 | 4 | 0 | 1 |
-| [`llmctl-workflow`](#llmctl-workflow) | 2026.12.9 | 5 | 1 | 0 |
+| [`llmctl-baseline`](#llmctl-baseline) | 2026.12.28 | 10 | 5 | 3 |
+| [`llmctl-design`](#llmctl-design) | 2026.12.7 | 7 | 0 | 0 |
+| [`llmctl-go`](#llmctl-go) | 2026.12.3 | 4 | 0 | 1 |
+| [`llmctl-ops`](#llmctl-ops) | 2026.12.7 | 6 | 0 | 0 |
+| [`llmctl-product`](#llmctl-product) | 2026.12.9 | 2 | 2 | 0 |
+| [`llmctl-python`](#llmctl-python) | 2026.12.11 | 3 | 0 | 0 |
+| [`llmctl-travel`](#llmctl-travel) | 2026.12.8 | 4 | 0 | 1 |
+| [`llmctl-workflow`](#llmctl-workflow) | 2026.12.10 | 5 | 1 | 0 |
 
 ## llmctl-baseline
 
-2026.12.27. Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
+2026.12.28. Baseline for efficient and effective AI agent usage. Encourage usage of sub-agents, adopt a more concise output style, and more. Comes with domain-neutral planning, exploration and execution agents, research, troubleshooting, and diagramming steering.
 
 ### Skills
 
@@ -78,7 +78,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-design
 
-2026.12.6. Collaborative design work; direction-setting, colour, typography and presentation skills, plus layout, identity and data-visualisation practice.
+2026.12.7. Collaborative design work; direction-setting, colour, typography and presentation skills, plus layout, identity and data-visualisation practice.
 
 ### Skills
 
@@ -94,7 +94,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-go
 
-2026.12.2. Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.
+2026.12.3. Ensure modern idiomatic Go with source-authoring standards, single-file program discipline, current module and golangci-lint v2 tooling, and the gopls language server.
 
 ### Skills
 
@@ -119,7 +119,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-ops
 
-2026.12.6. Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.
+2026.12.7. Confidently hand off infrastructure work. Helm, Kubernetes and OpenTofu/Terraform skills, path-scoped conventions, and cloud and IaC documentation connectors.
 
 ### Skills
 
@@ -150,7 +150,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-product
 
-2026.12.8. Epic and feature PRD authoring, plus product-manager and UX-expert agents. Very Barebones!
+2026.12.9. Epic and feature PRD authoring, plus product-manager and UX-expert agents. Very Barebones!
 
 ### Skills
 
@@ -168,7 +168,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-python
 
-2026.12.10. Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
+2026.12.11. Ensure modern pythonic development with source-authoring standards, single-file script discipline, and modern uv, ruff and ty project tooling.
 
 ### Skills
 
@@ -186,7 +186,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-travel
 
-2026.12.7. Take the busy-work out of travel planning. Destination timing checks against holidays and major events, entry requirements, itineraries, and flight, hotel, ferry and stay search connectors.
+2026.12.8. Take the busy-work out of travel planning. Destination timing checks against holidays and major events, entry requirements, itineraries, and flight, hotel, ferry and stay search connectors.
 
 ### Skills
 
@@ -216,7 +216,7 @@ A harness column is marked where the bundle carries the copy that harness reads:
 
 ## llmctl-workflow
 
-2026.12.9. Consistent code delivery from AI agents. Test-driven development, git worktrees, merge-conflict resolution, receiving code review and lint pipelines, plus a code-reviewer agent.
+2026.12.10. Consistent code delivery from AI agents. Test-driven development, git worktrees, merge-conflict resolution, receiving code review and lint pipelines, plus a code-reviewer agent.
 
 ### Skills
 

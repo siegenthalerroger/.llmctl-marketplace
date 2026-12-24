@@ -19,7 +19,6 @@ metadata:
       - "https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-mcp-servers"
       - "https://learn.chatgpt.com/docs/extend/mcp"
       - "https://microsoft.github.io/apm/consumer/install-mcp-servers/"
-      - "https://microsoft.github.io/apm/producer/write-primitives/"
       # LSP servers — .lsp.json, lspServers, Copilot lsp.json, apm.yml dependencies.lsp
       - "https://code.claude.com/docs/en/plugins-reference"
       - "https://code.claude.com/docs/en/plugins/code-intelligence"
@@ -43,9 +42,15 @@ metadata:
       - "https://code.claude.com/docs/en/plugins/marketplace-reference"
       - "https://code.claude.com/docs/en/plugins/install"
       - "https://claude.com/docs/plugins/platform-support"
-      - "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/packages.md"
-      - "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/extensions.md"
-      - "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/mcp.md"
+      - url: "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/packages.md"
+        tracking:
+          revision: "bec1e0f5a4957218a36a251811523c0ac2f8bf86"
+      - url: "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/extensions.md"
+        tracking:
+          revision: "c97567e53d3e830e6ac56f58bf06f77370065674"
+      - url: "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/mcp.md"
+        tracking:
+          revision: "d3a56cf94743e892ca007158314b821290b034b3"
       - "https://microsoft.github.io/apm/producer/build-a-plugin/"
       - "https://microsoft.github.io/apm/reference/package-types/"
       - "https://microsoft.github.io/apm/reference/targets-matrix/"
